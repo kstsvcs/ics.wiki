@@ -1,1 +1,1 @@
-Welcome to the ics wiki!
+Welcome to the ICS wiki!
