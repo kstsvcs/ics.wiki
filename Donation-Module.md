@@ -8,3 +8,12 @@ To receive Laxmi
 ### Data entry for donations:
 Dummy donations are created in **donation_record** table. The donor name is later matched and the donation is shifted from the **donation_record** to the **donation** table.
 
+### Creating users for accepting donations:
+1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
+-- mark the Pune centre as MainCentre<br.
+update centre set type='MainCentre' where name='Pune'; 
+2. Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. <br>
+insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
+3. Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
+4. Login with the above generated login id. Create an individual and from the role/gridlist page assign him to the role 'Receiver'.
+5. Similarly create another individual and assign him to the role 'DonationManager'.
