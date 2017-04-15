@@ -7,7 +7,7 @@ To receive Laxmi
 
 <p>As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is generated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.</p>
 
-### Creating users for accepting donations:
+### Creating users for the Donation module:
 1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
 -- mark the Pune centre as MainCentre<br>
 update centre set type='MainCentre' where name='Pune'; 
