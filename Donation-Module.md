@@ -10,7 +10,7 @@ Dummy donations are created in **donation_record** table. The donor name is late
 
 ### Creating users for accepting donations:
 1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
--- mark the Pune centre as MainCentre<br.
+-- mark the Pune centre as MainCentre<br>
 update centre set type='MainCentre' where name='Pune'; 
 2. Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. <br>
 insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
