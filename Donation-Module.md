@@ -15,4 +15,4 @@ update centre set type='MainCentre' where name='Pune';
 insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
 3. Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
 4. Login with the above generated login id. Create an individual and from the role/gridlist page assign him to the role 'Receiver'.
-5. Similarly create another individual and assign him to the role 'DonationManager'.
+5. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively. 
