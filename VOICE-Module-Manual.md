@@ -1,6 +1,5 @@
-**This doc is in markdown language
 
-# A. ROLE structure
+# A. ROLE Structure
 This module is operated by 3 roles(login authenticated role).
 Three Roles are 1.VoiceAdmin(ROLE_VOICE_ADMIN),2.EventAdmin(ROLE_EVENT_ADMIN),3.VoiceCounselorAdmin(ROLE_COUNSELOR_ADMIN).
 Apart from this each of them has some individual roles(normal roles)
@@ -8,7 +7,7 @@ Apart from this each of them has some individual roles(normal roles)
 *  Normal roles for EventAdmin--> **VOICE,EventAdmin**
 *  Normal roles for VoiceCounselorAdmin--> **VOICE**
 
-# B.UseCases of different Roles
+# B.UseCases of Different Roles
  1. VoiceAdmin(_ROLE_VOICE_ADMIN_)-> Mainly assign/create centre to other User
  2. EventAdmin(_ROLE_EVENT_ADMIN_) -> creation of event, view event report,handling eventregistration.
      There are two type of eventregistration
