@@ -82,28 +82,28 @@ i. IndividualRole - **ItemAdmin** ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN*
   2. PurchaseManagement - This will open 2 tables regarding invoice with item details for purchased items.
 
      a) 1st table(Purchase Invoice List) :+1:  It gives invoice details of purchasing items.Data model is as follows 
-        * InvoiceNo :+1: 
-        * Date :+1: 
-        * Vendor :+1: 
-        * ItemTotal :+1: 
-        * Extra :+1: 
-        * Discount :+1: 
-        * InvoiceAmount :+1: 
-        * Department :+1: 
-        * Comments :+1: 
-        * Mode :+1: 
-        * PaymentReference :+1: 
-        * Status :+1: 
+        * InvoiceNo :+1: Invoice No(String).If not provided will auto generate
+        * Date :+1: Purchase date .eg. 12-12-2017(using date picker you can choose date)
+        * Vendor :+1:  Vendor name(String)
+        * ItemTotal :+1: float data type
+        * Extra :+1: if there is any extra amount(float data type).
+        * Discount :+1: if there is any discount(float data type).
+        * InvoiceAmount :+1: will auto calculate(float data type)
+        * Department :+1: Department name(String)
+        * Comments :+1: data type string
+        * Mode :+1: Payment Mode(String) eg. CASH,NEFT,RTGS etc
+        * PaymentReference :+1: auto generated(data type string)
+        * Status :+1: invoice status(String). eg. DRAFT,PREPARED,CANCELLED etc
 
      b) 2nd table(Purchase Line Item(s)) :+1: It gives item details for a specific invoice.Data model is as follows
-        * ItemName :+1: 
-        * Qty :+1: 
-        * Unit :+1: 
-        * TotalWithoutTax :+1: 
-        * TaxRate :+1: 
-        * Rate :+1: 
-        * TotalWithTax :+1: 
-        * Description :+1: 
+        * ItemName :+1: Item name(string)
+        * Qty :+1: item quantity(Big Dwcimal)
+        * Unit :+1: Item unit(String) eg. KG,L,ML etc
+        * TotalWithoutTax :+1: total item amount without tax.(Big Decimal)
+        * TaxRate :+1: Tax rate per item(Big Decimal)
+        * Rate :+1: Rate per item(Big Decimal)
+        * TotalWithTax :+1: Total item amount with tax(Big Decimal)
+        * Description :+1: about item(String)
 
   3. SalesManagement - This will open 2 tables regarding invoice with item details for sales items.
      
@@ -146,7 +146,7 @@ _How to add item by ItemAdmin and what is its effect?_
 **2. Through bulk upload** : First make a file(.csv) with columns itemname,category,brand,othername,description,rate. Now click on choose file(present below the item list table) -> select your file(.csv) -> click upload.
 
 _How to update item details by ItemAdmin ?_
-  `Ans` : Some specific attribute( itemname,category,brand,othername,description,rate) can be updated by itemAdmin.To update a item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> mke your changes -> click save . This change will reflect to the same item of other departments which are managed by itemDmin.
+  `Ans` : Some specific attribute( itemname,category,brand,othername,description,rate) can be updated by itemAdmin.To update a item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> make your changes -> click save . This change will reflect to the same item of other departments which are managed by itemDmin.
 
 _How to delete item by ItemAdmin ?_
   `Ans` : select an item first then click delete(left bottom corner of item list table with a dustbin icon) button.
@@ -159,6 +159,9 @@ _How to export item details to excel by ItemAdmin ?_
 ### _For POSAdmin_ -
         POSAdmin can add,delete,update items only if the items of his department is not managed by ItemAdmin.If items are managed by ItemAdmin then, POSAdmin can only update some attribute(rate,stock) of a item. Most important role of POSAdmin is to purchase and sales of items. After all he can set some configuration and show item related report.Some Important Use cases are given --
 
+### This are the functionality of ITEM MANAGEMENT tab
+***
+
 _How to add item by POSAdmin and what is its effect?_
 `Ans` : POSAdmin  can add items only if items are not managed by ItemAdmin for his epartment. By two ways POSAdmin can ad item 1.Using add button in the Item list table. 2. Through bulk upload.
 
@@ -167,22 +170,34 @@ _How to add item by POSAdmin and what is its effect?_
 **2. Through bulk upload** : First make a file(.csv) with columns itemname,category,brand,othername,description,rate,stock,worth,expiryDate,location,Threshold. Now click on choose file(present below the item list table) -> select your file(.csv) -> click upload.
 
 _How to update item details by POSAdmin?_
+
   `Ans` : If items are managed by ItemAdmin then only rate and stock can be upadated by POSAdmin for rest of the changes contact ItenADmin. To update an item first select an item/row of the table item List -> click edit(pen like right side of + sign) button -> mke your changes -> click save .
 
 _How to delete item by ItemAdmin ?_
+
   `Ans` : If items are managed by ItemAdmin then POSAdmin can not delete item. Else select an item first then click delete(left bottom corner of item list table with a dustbin icon) button.
 
 _How to export item details to excel by ItemAdmin ?_
+
  `Ans` : click on export button present below the item list table. it will download an file(.rar) extract this file you will get the excel sheet.
 
+### This are the functionality of PURCHASE MANAGEMENT tab
+***
+
+
 _How to purchase item / create invoice by POSAdmin ?_
+
  `Ans` : Three ways are there - 1. Using purchseEntry button(present top left corner of the page) 2.Manually by creating invoice and adding lineitems using buttons of Purchase Invoice List and Purchase Line Item(s) respectively. 3. Through bulk upload.
 
- **1.  Using purchseEntry button** : Either you can create new invoice or add item in an existing invoice with status Draft.To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table.
-It will open a dialog with following options in two sections -- To,Department,Item,Unit,TotalWithoutTax,TaxRate,Quantity.
-To - Raised for which person.Put name of that person
+ **1.  Using purchseEntry button** : This will create invoice and invoice item at once.Either you can create new invoice or add item in an existing invoice with status Draft.
 
-Department - Issued by which department. Choose department from dropdown
+creating new invoice and adding items to it--
+**To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table.
+It will open a dialog with following options in two sections -- To,Department,Item,Unit,TotalWithoutTax,TaxRate,Quantity.
+
+To - Raised for which person.Put name of that person.
+
+Department - Issued by which department. Choose department from dropdown.
 
 Item - Enter a few letter of an item it will so related items,choose one,on choose it will show details in the bottom table.
 
@@ -194,5 +209,103 @@ Taxrate - if applicable put taxRate,immediate change will occur to the rate and 
 
 Quantity - Give quantity of the item,immediate change will occur to the rate and totalPerItem of the bottom table.press enter to add this item to the bottom table row.
 
-`**Note :**` You can modify rate and orderQty at bottom table. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
+How to add items in an existing invoice ?
+
+`Ans : ` This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice ,first select an invoice from Purchase Invoice List table then click purchaseEntry button. It will open a dialog same as creating new invoice above with existing invoice details(invoiceno,date).Rest of the process are same as above used for creating new invoice.it is to be noted that if you add an item that is already present in the existing invoice,then rate,totalAmount everything will be calculated based on newly added item details and qty will be increased.
+
+`**Note :**` You can modify rate and orderQty at bottom table cell. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
+
+ **2.  Using table buttons create invoice and lineitems separately** :
+   
+   First you need to create an invoice using buttons in the Purchase Invoice List table then add item to that invoice using buttons in the Purchase Line Item(s). Item can be added to the invoice till the status of invoice remains 'DRAFT'.
+
+  steps to follow to create invoice - click on add(+) button present in the 'Purchase Invoice List' table  -> then fill editable fields-> click save(square button appear after click add(+) button). To know meaning the attributes/columns go to  data model section above.
+ After completing above steps,select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Sales Line Item(s)' table  -> then fill itemName(item should be  present to that department,if not it will create new item if permission granted for that department,to know how to add item to a department go to item management section of this doc) and other details -> click save(square button appear after click add(+) button). To know meaning of the attributes/columns go to  data model section for this table.
+
+**Note ** :+1: Amount for line items will be calculated depending on provided input details - if totalWithoutTax and tax rate is provided then after adding tax to that total totalWithTax and rate will be calculated. else if totalWithTax and taxrate is provided then after deducting tax from that total totalWithoutTax and rate will be calculated. else if only rate is provided then totalwithTax will be calculated as quantity*rate.
+
+### This are the functionality of SALES MANAGEMENT tab
+***
+
+
+_How to sale item / create sales invoice by POSAdmin ?_
+
+ `Ans` : Three ways are there - 1. Using salesEntry button(present top left corner of the page) 2.Manually by creating invoice and adding lineitems using buttons of Sales Invoice List and SalesLine Item(s) respectively. 3. Through bulk upload.
+
+ **1.  Using salesEntry button** : This will create invoice and invoice item at once. Here either you can create new invoice or add item in an existing invoice( if status is Draft).
+
+creating new invoice and adding items to it--
+**To create a new invoice click on salesEntry button without selecting any rows of SalesInvoice List table.
+It will open a dialog with following options in two sections -- To,Department,Item,Unit,Quantity.
+
+**To** - Raised for which person.Put name of that person
+
+**Department** - Issued by which department. Choose department from dropdown
+
+**Item** - Enter a few letter of an item it will so related items,choose one,on choose it will show details in the bottom table.
+
+**Unit** - choose unit.
+
+**Quantity** - Give quantity of the item,immediate change will occur to the rate and totalPerItem of the bottom table.press enter to add this item to the bottom table row.
+
+
+
+How to add items in an existing invoice ?
+**This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice ,first select an invoice from Sales Invoice List table then click salesEntry button. It will open a dialog same as creating new invoice above with existing invoice details(invoiceno,date).Rest of the process are same as above used for creating new invoice.it is to be noted that if you add an item that is already present in the existing invoice,then rate,totalAmount everything will be calculated based on newly added item details and qty will be increased.
+
+`**Note :**` The rate shows in bottom table for the item is calculated with tax. If overhead percentage 
+ applicable then it will add to rate automatically. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
  
+**2.  Using table buttons create invoice and lineitems separately** :
+   
+   First you need to create an invoice using buttons in the Sales Invoice List table then add item to that invoice using buttons in the Sales Line Item(s). Item can be added to the invoice till the status of invoice remain 'DRAFT'.
+
+  steps to follow to create invoice - click on add(+) button present in the 'Sales Invoice List' table  -> then fill editable fields-> click save(square button appear after click add(+) button). To know meaning the attributes/columns go to  data model section above.
+ After completing above steps,select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Sales Line Item(s)' table  -> then fill itemName(item should be  present to that department,if not it will create new item if permission granted for that department,to know how to add item to a department go to item management section of this doc) and other details -> click save(square button appear after click add(+) button). To know meaning the attributes/columns go to  data model section above.
+
+**Note** :+1: Amount for line items will be calculated depending on provided input details - if totalWithoutTax and tax rate is provided then after adding tax to that total totalWithTax and rate will be calculated. else if totalWithTax and taxrate is provided then after deducting tax from that total totalWithoutTax and rate will be calculated. else if only rate is provided then totalwithTax will be calculated as quantity*rate. For all cases it will add over head percentage to the rate if applicable.
+
+**3.  Through bulk upload** : Make two file(.csv) one is for invoice upload and another is for uploading items for those invoice. Column details are provided above upload button of the page.
+
+
+# _**Some Important FAQs :**_   
+ How to print purchase invoice ?
+
+Ans : After selecting an invoice click print(present below the 'Purchase Invoice List' table) button -> click print.
+
+How to print sales invoice ?
+
+Ans : After selecting an invoice click print(present below the 'Sales Invoice List' table) button -> click print.
+
+How to change the status of an purchase invoice from 'DRAFT' to 'PREPARE'?
+
+Ans : After selecting an invoice click prepare(present below the 'Purchase Invoice List' table).
+
+How to pay for an invoice ?
+Ans : select the invoice first -> then click submit (present below the 'Purchase Invoice List' table) -> enter payment details -> ok
+
+How to cancel an invoice and what happens if cancel an invoice ?
+ Ans : To cancel an invoice select it first and then click (present below the 'Purchase Invoice List' table).
+
+How to submit an invoice and what happens if submit an invoice ?
+
+Ans : select an invoice to submit,then click submit(present below the 'Purchase Invoice List' table). invoice cal be submitted only if it is in 'PREPARED' status
+
+How to transfer a all items of an invoice directly to other department for sale ?
+Ans :  First select the invoice ,then click send (present below the 'Purchase Invoice List' table).All the items in that invoice will be transferred to the chosen department at the time of creating invoice.
+
+How to settle an invoice against cash advance ?
+Ans :  select the invoice -> click settleAgnstCashAdv (present below the 'Purchase Invoice List' table).
+
+How to update amount of an invoice ?
+ Ans : select an invoice first -> click updateAmount -> dialog will open, fill details -> ok.
+
+How to change the status of an Sales invoice from 'DRAFT' to 'PREPARE'?
+
+Ans : After selecting an invoice click prepare(present below the 'Sales Invoice List' table).
+
+What is use of 'Hold' button in Purchase invoice ?
+Ans : 
+
+
+
