@@ -14,7 +14,7 @@ The other three roles are for the marriage board authorities.
 * Candidate registers in the marriage board. His record is saved with domainClassName in Attribute table and objectClassName in the AttributeValue table as 'TempProfile'.
 * The candidate is either approved or denied by the user with either the role ROLE_MB_SECRETARY or ROLE_MB_ADMIN through pendingApprovals page. His record from the AttributeValue table is deleted and if he is approved then it is added to the MbProfile table. A mail is sent to the candidate with his login id and password.
 * The candidate logs in with the id and password received by mail and completes his profile and submits it to the marriage board.
-* User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN marks the profile either as 'COMPLETE' or 'INCOMPLETE'.
+* User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN marks the profile either as 'COMPLETE' or 'INCOMPLETE' which is saved as the candidateStatus in the mbProfile domain.
 ***
 ## Reports
 * Reports are not displayed to the user with the role ROLE_MB_MEMBER.  
