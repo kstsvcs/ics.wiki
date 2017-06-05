@@ -3,18 +3,18 @@
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..
 ***
 ## Roles related to marriage board:
-* ROLE_MB_CANDIDATE
-* ROLE_MB_MEMBER
-* ROLE_MB_SECRETARY
-* ROLE_MB_ADMIN
-ROLE_MB_CANDIDATE is assigned to the candidates who register in the marriage board. 
-The other three roles are for the marriage board authorities.
+* ROLE_MB_CANDIDATE: The candidate who avails of the marriage board facility.
+* ROLE_MB_MEMBER: Marriage board authority who can access the records assigned to him.
+* ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.
+* ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.
 ***
 ## Workflow
 * Candidate registers in the marriage board. His record is saved with domainClassName in Attribute table and objectClassName in the AttributeValue table as 'TempProfile'.
-* The candidate is either approved or denied by the user with either the role ROLE_MB_SECRETARY or ROLE_MB_ADMIN through pendingApprovals page. His record from the AttributeValue table is deleted and if he is approved then it is added to the MbProfile table. A mail is sent to the candidate with his login id and password.
-* The candidate logs in with the id and password received by mail and completes his profile and submits it to the marriage board.
-* User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN marks the profile either as 'COMPLETE' or 'INCOMPLETE' which is saved as the candidateStatus in the mbProfile domain.
+* The candidate is either approved or denied by the user with either the role ROLE_MB_SECRETARY or ROLE_MB_ADMIN through pendingApprovals page. His record from the AttributeValue table is deleted and if he is approved then it is added to the MbProfile table. A mail is sent to the candidate with his login id and password. His profileStatus in MbProfile domain is marked as 'STARTED'.
+* The candidate logs in with the id and password received by mail and completes his profile and submits it to the marriage board. His profileStatus in the MbProfile domain becomes 'SUBMITTED'.
+* User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN sees the profileStatus on the manage page as 'SUBMITTED' and views the profile and marks it either as 'COMPLETE' or 'INCOMPLETE' which is saved as the profileStatus in the mbProfile domain.
+* If the profileStatus is 'INCOMPLETE', a mail is sent to the candidate and he has to login and complete his profile and submit it again.
+* If the profileStatus is 'COMPLETE', 
 ***
 ## Reports
 * Reports are not displayed to the user with the role ROLE_MB_MEMBER.  
