@@ -12,7 +12,7 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 * Candidate registers in the marriage board. His record is saved with domainClassName in Attribute table and objectClassName in the AttributeValue table as 'TempProfile'.
 * The candidate is either approved or denied by the user with either the role ROLE_MB_SECRETARY or ROLE_MB_ADMIN through pendingApprovals page. His record from the AttributeValue table is deleted and if he is approved then it is added to the MbProfile table. A mail is sent to the candidate with his login id and password. His profileStatus in MbProfile domain is marked as 'STARTED'.
 * The candidate logs in with the id and password received by mail and completes his profile and submits it to the marriage board. His profileStatus in the MbProfile domain becomes 'SUBMITTED'.
-* User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN sees the profileStatus on the manage page as 'SUBMITTED' and views the profile and marks it either as 'COMPLETE' or 'INCOMPLETE' which is saved as the profileStatus in the mbProfile domain.
+* User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN sees the profileStatus on the manage page as 'SUBMITTED' and views the profile and marks it as 'COMPLETE' or 'INCOMPLETE' or 'DUPLICATE' or 'REJECTED' which is saved as the profileStatus in the mbProfile domain. He may also delete the profile.
 * If the profileStatus is 'INCOMPLETE', a mail is sent to the candidate and he has to login and complete his profile and submit it again.
 * If the profileStatus is 'COMPLETE', 
 ***
