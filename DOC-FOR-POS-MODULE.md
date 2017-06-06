@@ -15,9 +15,9 @@ This role is useful only if items of some departments managed by third person th
 Note: From system/coding(for programmer) point of view two types of role has to be assigned : 
 i. IndividualRole - **ItemAdmin** ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN**
 
-### PosAdmin --
+### PosAdmin -- Mainly responsible for purchasing and selling items across departments. POSAdmin can manage(add,update,delete) items if the running department is not managed by ItemAdmin, but rate and stock can be updated in any condition. Download some report and configure some setting(eg. whether overhead percentage is applicable or not) for item is also allowed to POSAdmin.
 
-### Admin --
+### Admin -- Mapping POSadmin departments to a specific ItemAdmin
 
 # **DataModel**
  __Data model for ItemAdmin__ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for 
@@ -107,31 +107,43 @@ i. IndividualRole - **ItemAdmin** ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN*
 
   3. SalesManagement - This will open 2 tables regarding invoice with item details for sales items.
      
-     a) 1st table(Purchase Invoice List) :+1:  It gives invoice details of purchasing items.Data model is as follows 
+     a) 1st table(Sales Invoice List) :+1:  It gives invoice details of selling items.Data model is as follows 
         
-        * Number :+1: 
-        * Date :+1: 
-        * To :+1: 
-        * ToDepartment :+1: 
-        * ItemTotal :+1: 
-        * Extra :+1: 
-        * Discount :+1: 
-        * Amount :+1: 
-        * Comments :+1: 
+        * Number :+1: Invoice No(String)
+        * Date :+1: selling date(date) eg. 12-12-2017
+        * To :+1: person to whom items sold(String)
+        * ToDepartment :+1: Raised for which department(Department)
+        * ItemTotal :+1: total amount without tax (New Bigdecimal)
+        * Extra :+1: if applicable (New Bigdecimal)
+        * Discount :+1: if applicable (New Bigdecimal)
+        * Amount :+1: total amount with tax. (New Bigdecimal)
+        * Comments :+1: about selling details(String)
 
-     b) 2nd table(Purchase Line Item(s)) :It gives item details for a specific invoice.Data model is as follows
+     b) 2nd table(Sales Line Item(s)) :It gives item details for a specific invoice.Data model is as follows
         
-        * ItemName :+1: 
-        * Qty :+1: 
-        * Unit :+1: 
-        * TotalWithoutTax :+1: 
-        * TaxRate :+1: 
-        * Rate :+1: 
-        * TotalWithTax :+1: 
-        * Description :+1: 
+        * ItemName :+1: Name of the Item. (String)
+        * Qty :+1: Quantity of item. (New Bigdecimal)
+        * Unit :+1: Item unit. eg. KG,L,PACKET
+        * TotalWithoutTax :+1: total amount without tax with overhead added if applicable.(New Bigdecimal)
+        * TaxRate :+1: tax rate. (New Bigdecimal)
+        * Rate :+1: rate per item (New Bigdecimal)
+        * TotalWithTax :+1: total amount with tax with overhead added if applicable.(New Bigdecimal)
+        * Description :+1: about item details
 
-  4. Report - 
-  5. Configuration - 
+  4. Report - POSAdmin has access to the folling reports
+* Price List
+* Vendor Report
+* Sales Report
+* Consumption Report
+* Item Purchase Report
+* Item Sale Report
+* Item Sale Consolidated Report
+* Item Purchase-Sale Report
+* Payment Report
+* Generate Purchase List
+* Purchase Sales Total Amount
+
+  5. Configuration - Configure  overhead percentage : if value is >0 then overhead will be applied to a sales item,if 0 then not applicable.
 
   # **Use Cases :**
  ### _For ItemAdmin_-
