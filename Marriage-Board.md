@@ -16,7 +16,7 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 * If the profileStatus is 'INCOMPLETE', a mail is sent to the candidate and he has to login and complete his profile and submit it again.
 * When the profileStatus is 'COMPLETE', the workflowStatus is marked as 'UNASSIGNED'. 
 * User with role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN assigns the profile to marriage board authority through the manage page using 'Assign' button at the bottom of the grid. Once the profile is assigned, its workflowStatus becomes 'AVAILABLE'.
-
+* A marriage board authority selects the profile in the grid on the manage page and click on the 'Match history' button on the bottom of the grid. The search page is displayed on which a suitable prospect can be searched using the criteria. Prospects grid is displayed at the bottom of the page. One or multiple prospects can be suggested to the candidate. There is also an option to suggest the candidate to the prospect in the same process.
 ***
 ## Reports
 * Reports are not displayed to the user with the role ROLE_MB_MEMBER.  
