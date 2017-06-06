@@ -14,7 +14,9 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 * The candidate logs in with the id and password received by mail and completes his profile and submits it to the marriage board. His profileStatus in the MbProfile domain becomes 'SUBMITTED'.
 * User with the role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN sees the profileStatus on the manage page as 'SUBMITTED' and views the profile and marks it as 'COMPLETE' or 'INCOMPLETE' or 'DUPLICATE' or 'REJECTED' which is saved as the profileStatus in the mbProfile domain. He may also delete the profile.
 * If the profileStatus is 'INCOMPLETE', a mail is sent to the candidate and he has to login and complete his profile and submit it again.
-* If the profileStatus is 'COMPLETE', 
+* When the profileStatus is 'COMPLETE', the workflowStatus is marked as 'UNASSIGNED'. 
+* User with role either ROLE_MB_SECRETARY or ROLE_MB_ADMIN assigns the profile to marriage board authority through the manage page using 'Assign' button at the bottom of the grid. Once the profile is assigned, its workflowStatus becomes 'AVAILABLE'.
+
 ***
 ## Reports
 * Reports are not displayed to the user with the role ROLE_MB_MEMBER.  
