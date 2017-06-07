@@ -1,8 +1,11 @@
 # Marriage Board   
+#### Topics covered
 [Purpose](#purpose)   
 [Roles related to marriage board](#roles)   
-[Workflow](#workflow)
-[Inactivity Consequences](#inactivity)
+[Workflow](#workflow)   
+[Inactivity Consequences](#inactivity)   
+[Reports](#reports)   
+[Personal Dashboard](#personalDashboard)
 ## [Purpose](#purpose) 
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..
 ***
