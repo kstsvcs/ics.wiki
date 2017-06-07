@@ -1,4 +1,8 @@
-# Marriage Board
+# Marriage Board   
+[Purpose](#purpose)   
+[Roles related to marriage board](#roles)   
+[Workflow](#workflow)
+[Inactivity Consequences](#inactivity)
 ## [Purpose](#purpose) 
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..
 ***
@@ -26,7 +30,7 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 * The candidate may choose to proceed with or decline the prospect. In case the candidate chooses to proceed, the same set of steps are repeated with the next candidateStatus values as 'BOY GIRL MEET', 'PARENTS MEET', 'PROPOSAL AGREED' and workflowStatus values as 'PROPOSED', 'BOYGIRLMEET', 'PARENTSMEET', 'PROPOSALAGREED', 'ANNOUNCE', 'MARRIEDTHRUMB'.
 * The marriage board authority can choose to change the workflowStatus of a profile by selecting a profile on the manage page and clicking the 'Status' button at the bottom of the grid.
 ***
-## [Inactivity consequences](#inactivity)
+## [Inactivity Consequences](#inactivity)
 * If a candidate registers with the marriage board and is provided with a login id and password, if he does not complete his profile within thirty days of receiving the login id and password, a reminder is sent to him/her after ten, twenty and twenty-eight days and finally if after thirty days the profileStatus of the record in the MbProfile domain is set to 'DELETED'.
 * If a prospect is suggested to a candidate and he/she does not take any action within fifteen days, then a reminder is sent to him/her after five, ten and thirteen days and finally if no action is taken then the prospect is autodeclined with the candidateReason as 'No action taken by candidate within reasonable permissible time' after fifteen days. If the candidate proceeds with a prospect and the prospect does not take any action within fifteen days then a reminder is sent to him/her after five, ten and thirteen days and finally the candidate is autodeclined with the candidateReason of prospect as 'No action taken by prospect within reasonable permissible time'.
 ***
