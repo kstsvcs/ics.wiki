@@ -1,7 +1,7 @@
 # Marriage Board   
 #### Topics covered
 [Purpose](#purpose)   
-[Roles Related to Marriage Board](#roles)   
+[Roles Related to Marriage Board](#roles-related-to-marriage-board)   
 [Workflow](#workflow)   
 [Inactivity Consequences](#inactivity-consequences)   
 [Reports](#reports)   
