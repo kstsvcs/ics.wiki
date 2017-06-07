@@ -3,9 +3,9 @@
 [Purpose](#purpose)   
 [Roles](#roles)   
 [Workflow](#workflow)   
-[Inactivity Consequences](#inactivityconsequences)   
+[Inactivity Consequences](#inactivity-consequences)   
 [Reports](#reports)   
-[Personal Dashboard](#personaldashboard)
+[Personal Dashboard](#personal-dashboard)
 ***
 ## [Purpose](#purpose) 
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..
