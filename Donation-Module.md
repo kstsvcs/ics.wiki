@@ -1,5 +1,5 @@
 # Donation Module
-#### Topics
+#### Topics covered
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
 [Creating users for the Donation module](#creating-users-for-the-donation-module)
