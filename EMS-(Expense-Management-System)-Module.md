@@ -152,7 +152,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
           * Raise New Request - To raise a request go to expense management tab -> click Raise new request -> fill the form -> submit.
    Details of the form :+1: 
   
-          * Draft Request - a filled in form at saved state not submitted,which can be submitted in future.
+          * Draft Request - A filled in EAR form at saved state, not submitted,which can be submitted in future.
           * Submitted Request - Show all submitted EAR
           * Approved Request - Show all approved EAR
           * Rejected Request - If EAR is rejected by VH, it will show here
@@ -242,11 +242,16 @@ Ans :+1: Check your budget is less than the EAR amount or not? If so update budg
 Q. How to update budget and who has the permission ?
 Ans :+1: Finance head can update budget for all cost centers in a center.
 
+Q. How to create ERR request by HOD?
+Ans :+1:  Goto Expense Reimbursement -> click File report -> choose no of expense items -> select an Invoice-> click settle -> Fill expense details -> click Submit
+
 Q. How to approve EAR by Vertical Head(VH) ?
-Ans :+1: 
+Ans :+1:  Goto Expense Approval -> click Submitted request -> click one EAR request -> check details and put a comment -> click Submit
 
 Q. Q. How to approve ERR by Vertical Head(VH) ?
-Ans :+1: 
+Ans :+1:  Goto Expense Reimbursement -> click Submitted request -> click one ERR request -> check details and put a comment -> click Submit
 
 Q. When EAR is auto approved at the time of EAR creation ?
 Ans :+1: 
+
+Q. 
