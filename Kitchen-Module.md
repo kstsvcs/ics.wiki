@@ -1,2 +1,5 @@
 # Kitchen Module
-#### Topics
+#### Topics covered
+[Purpose](#purpose)
+***
+[Purpose](#purpose)
