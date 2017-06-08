@@ -18,7 +18,14 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 * ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.
 ***
 ## [Creating users with Roles](#creating-users-with-roles)
-* Login with the role ROLE_ADMIN.
+* The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,
+-- mark the Pune centre as MainCentre
+update centre set type='MainCentre' where name='Pune';
+* Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. 
+insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
+* Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
+* To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
+* Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver' and a department.
 ## [Workflow](#workflow)
 * Candidate registers in the marriage board. His record is saved with domainClassName in Attribute table and objectClassName in the AttributeValue table as 'TempProfile'.
 * The candidate is either approved or denied by the user with either the role ROLE_MB_SECRETARY or ROLE_MB_ADMIN through pendingApprovals page. His record from the AttributeValue table is deleted and if he is approved then it is added to the MbProfile table. A mail is sent to the candidate with his login id and password. His profileStatus in MbProfile domain is marked as 'STARTED'.
