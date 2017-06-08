@@ -1,7 +1,8 @@
 # Marriage Board   
 #### Topics covered
 [Purpose](#purpose)   
-[Roles Related to Marriage Board](#roles-related-to-marriage-board)   
+[Roles Related to Marriage Board](#roles-related-to-marriage-board)  
+[Creating users with Roles](#Creating-users-with-Roles)   
 [Workflow](#workflow)   
 [Inactivity Consequences](#inactivity-consequences)   
 [Reports](#reports)   
@@ -16,6 +17,7 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 * ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.
 * ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.
 ***
+## [Creating users with Roles](#Creating-users-with-Roles)
 ## [Workflow](#workflow)
 * Candidate registers in the marriage board. His record is saved with domainClassName in Attribute table and objectClassName in the AttributeValue table as 'TempProfile'.
 * The candidate is either approved or denied by the user with either the role ROLE_MB_SECRETARY or ROLE_MB_ADMIN through pendingApprovals page. His record from the AttributeValue table is deleted and if he is approved then it is added to the MbProfile table. A mail is sent to the candidate with his login id and password. His profileStatus in MbProfile domain is marked as 'STARTED'.
