@@ -2,4 +2,4 @@
 #### Topics covered
 [Purpose](#purpose)
 ***
-[Purpose](#purpose)
+## [Purpose](#purpose)
