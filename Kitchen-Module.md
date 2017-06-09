@@ -14,7 +14,7 @@ One or multiple recipes can be uploaded through csv file via the Recipe List pag
 ### Print a Recipe
 A recipe can be printed by selecting a recipe from the grid and clicking on the Print link at the bottom of the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 ***
-##Items
+## Items
 CRUD of items can be done through item/index page reachable by clicking on 'Item Management' tab.
 ***
 
