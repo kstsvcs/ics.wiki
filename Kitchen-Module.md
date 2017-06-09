@@ -1,4 +1,3 @@
-# Kitchen Module
 #### Topics covered
 [Purpose](#purpose)   
 [Categories](#categories)   
