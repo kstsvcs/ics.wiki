@@ -1,24 +1,28 @@
 # Kitchen Module
 #### Topics covered
-[Purpose](#purpose)
+[Purpose](#purpose)   
+[Categories](#categories)   
+[Recipes](#recipes)   
+   [Upload a Recipe](#upload-a-recipe)   
+[Items](#items)
 ***
 ## [Purpose](#purpose)
 Keep record of what, when, how and how much to cook.
 ***
-## Categories 
+## [Categories](#categories) 
 * CRUD can be done through recipe/categoryGridList page reachable by clicking on the Recipe Management tab -> CategoryList link in the menu bar
 * Category Color codes list can be viewed on the page item/listCategoryColorCodes reachable by clicking 'Category ColorCodes' link on the menu bar on the 'Create Category ColorCode' page.
 * Color codes can be assigned to categories through the page item/createCategoryColorCode reachable by clicking the link 'New ColorCode' on the menu bar on the 'Category ColorCodes List' page.
 ***
-## Recipes
-### Upload a Recipe
+## [Recipes](#recipes)
+### [Upload a Recipe](#upload-a-recipe)
 One or multiple recipes can be uploaded through csv file via the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 ### Print a Recipe
 A recipe can be printed by 
 * Selecting a recipe from the grid and clicking on the Print link at the bottom of the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 * Clicking on the PRINT button at the bottom of the showRecipeGrid page reachable by clicking on a recipe name in the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 ***
-## Items
+## [Items](#items)
 CRUD of items can be done through item/index page reachable by clicking on 'Item Management' tab.
 ***
 
