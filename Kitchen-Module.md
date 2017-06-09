@@ -49,5 +49,7 @@ Category of individuals having meals in the temple.
 * CRUD can be performed through the individualCategory/list page which is reachable by clicking 'Menu Management' tab -> 'IndividualCategory' link on the menu bar of menuChart/menuChartGrid page. 
 * Schedule of the meals for individual categories can be added/modified by clicking on the 'Meal Schedule' button at the bottom of the grid of the above (individualCategory/list) page.
 ### [Consumption](#consumption)
+Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari.
+* Consumption is to be specified for each recipe. It can be added through the Consumption grid on the recipe/recipe page while editing a recipe as given in the '[Edit a Recipe](#edit-a-recipe)' section.
 ### [MealCount](#mealcount)
 ### [Menu Chart](#menu-chart)
