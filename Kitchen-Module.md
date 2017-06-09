@@ -11,7 +11,7 @@
 --[Meal](#meal)   
 --[Individual Category](#individual-category)  
 --[Consumption](#consumption)   
---[MealCount](#mealcount)   
+--[IndividualCategory MealCount](#individualcategory-mealcount)   
 --[Menu Chart](#menu-chart)
 ***
 ## [Purpose](#purpose)
@@ -49,7 +49,10 @@ Category of individuals having meals in the temple.
 * CRUD can be performed through the individualCategory/list page which is reachable by clicking 'Menu Management' tab -> 'IndividualCategory' link on the menu bar of menuChart/menuChartGrid page. 
 * Schedule of the meals for individual categories can be added/modified by clicking on the 'Meal Schedule' button at the bottom of the grid of the above (individualCategory/list) page.
 ### [Consumption](#consumption)
-Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari.
+Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.
 * Consumption is to be specified for each recipe. It can be added through the Consumption grid on the recipe/recipe page while editing a recipe as given in the '[Edit a Recipe](#edit-a-recipe)' section.
-### [MealCount](#mealcount)
+* Consumption for individual categories can also be uploaded as a csv file through the same page.
+### [IndividualCategory MealCount](#individualcategory-mealcount)
+Contributes towards deciding how much to cook when.
+* Meal date, individual category, meal and number of persons for each individual category can be CRUD from the individualCategoryMealCount/list page reachable from 'Menu Management' tab -> 'MealCount' link on the menu bar of menuChart/menuChartGrid page.
 ### [Menu Chart](#menu-chart)
