@@ -3,7 +3,10 @@
 [Purpose](#purpose)   
 [Categories](#categories)   
 [Recipes](#recipes)   
-   [Upload a Recipe](#upload-a-recipe)   
+--[Upload a Recipe](#upload-a-recipe)   
+--[Edit a Recipe](#edit-a-recipe)   
+--[Print a Recipe](#print-a-recipe)   
+--[Delete a Recipe](#delete-a-recipe)   
 [Items](#items)
 ***
 ## [Purpose](#purpose)
@@ -17,10 +20,14 @@ Keep record of what, when, how and how much to cook.
 ## [Recipes](#recipes)
 ### [Upload a Recipe](#upload-a-recipe)
 One or multiple recipes can be uploaded through csv file via the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
-### Print a Recipe
+### [Edit a Recipe](#edit-a-recipe)
+Recipe can be edited by clicking on the Edit button on the menu bar of the showRecipeGrid page reachable by clicking on a recipe name in the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
+### [Print a Recipe](#print-a-recipe)
 A recipe can be printed by 
 * Selecting a recipe from the grid and clicking on the Print link at the bottom of the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 * Clicking on the PRINT button at the bottom of the showRecipeGrid page reachable by clicking on a recipe name in the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
+### [Delete a Recipe](#delete-a-recipe)
+Recipe can be deleted by clicking on the Delete link on the menu bar of the edit page mentioned in the '[Edit a Recipe](#edit-a-recipe)' section.
 ***
 ## [Items](#items)
 CRUD of items can be done through item/index page reachable by clicking on 'Item Management' tab.
