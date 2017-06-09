@@ -56,3 +56,4 @@ Refers to the consumption of a particular item (for ex. khichadi) by an individu
 Contributes towards deciding how much to cook when.
 * Meal date, individual category, meal and number of persons for each individual category can be CRUD from the individualCategoryMealCount/list page reachable from 'Menu Management' tab -> 'MealCount' link on the menu bar of menuChart/menuChartGrid page.
 ### [Menu Chart](#menu-chart)
+Takes care of what to cook on a particular date.
