@@ -1,4 +1,3 @@
-# Donation Module
 #### Topics covered
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
