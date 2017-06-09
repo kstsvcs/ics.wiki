@@ -1,4 +1,3 @@
-# Marriage Board   
 #### Topics covered
 [Purpose](#purpose)   
 [Roles Related to Marriage Board](#roles-related-to-marriage-board)  
