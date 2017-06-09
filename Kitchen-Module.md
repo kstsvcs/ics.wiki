@@ -8,8 +8,11 @@
 --[Delete a Recipe](#delete-a-recipe)   
 [Items](#items)   
 [Menu Management](#menu-management)   
+--[Meal](#meal)   
 --[Individual Category](#individual-category)  
 --[Consumption](#consumption)   
+--[MealCount](#mealcount)   
+--[Menu Chart](#menu-chart)
 ***
 ## [Purpose](#purpose)
 Take care of what, when, how and how much to cook.
@@ -37,5 +40,14 @@ Recipe can be deleted by clicking on the Delete link on the menu bar of the edit
 CRUD of items can be done through item/index page reachable by clicking on 'Item Management' tab.
 ***
 ## [Menu Management](#menu-management)
+### [Meal](#meal)
+Takes care of when to cook.   
+Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc. 
+* CRUD of meals can be done through the meal/list page reachable by clicking on the 'Menu Management' tab -> Meal link on the menu bar of menuChart/menuChartGrid page.
 ### [Individual Category](#individual-category)
+Category of individuals having meals in the temple. 
+* CRUD can be performed through the individualCategory/list page which is reachable by clicking 'Menu Management' tab -> 'IndividualCategory' link on the menu bar of menuChart/menuChartGrid page. 
+* Schedule of the meals for individual categories can be added/modified by clicking on the 'Meal Schedule' button at the bottom of the grid of the above (individualCategory/list) page.
 ### [Consumption](#consumption)
+### [MealCount](#mealcount)
+### [Menu Chart](#menu-chart)
