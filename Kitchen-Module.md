@@ -16,14 +16,14 @@
 ***
 ## [Purpose](#purpose)
 Take care of what, when, how and how much to cook.   
-    [Top](#top)
+    <div align="right"> [Top&uarr;](#top) </div>
 ***
 ## [Categories](#categories) 
 * A recipe can belong to one or many categories. A category can have multiple recipes.
 * CRUD of categories can be done through recipe/categoryGridList page reachable by clicking on the Recipe Management tab -> CategoryList link in the menu bar
 * Category Color codes list can be viewed on the page item/listCategoryColorCodes reachable by clicking 'Category ColorCodes' link on the menu bar on the 'Create Category ColorCode' page.
 * Color codes can be assigned to categories through the page item/createCategoryColorCode reachable by clicking the link 'New ColorCode' on the menu bar on the 'Category ColorCodes List' page.   
-    `[Top](#top)`[Top](#top)
+ <div align="right"> [Top&uarr;](#top) </div>
 ***
 ## [Recipes](#recipes)
 Takes care of how to cook!
@@ -37,10 +37,11 @@ A recipe can be printed by
 * Clicking on the PRINT button at the bottom of the showRecipeGrid page reachable by clicking on a recipe name in the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 ### [Delete a Recipe](#delete-a-recipe)
 Recipe can be deleted by clicking on the Delete link on the menu bar of the edit page mentioned in the '[Edit a Recipe](#edit-a-recipe)' section.   
-    [Top](#top)
+<div align="right"> [Top&uarr;](#top) </div>
 ***
 ## [Items](#items)
-CRUD of items can be done through item/index page reachable by clicking on 'Item Management' tab.
+CRUD of items can be done through item/index page reachable by clicking on 'Item Management' tab.   
+<div align="right"> [Top&uarr;](#top) </div>
 ***
 ## [Menu Management](#menu-management)
 ### [Meal](#meal)
