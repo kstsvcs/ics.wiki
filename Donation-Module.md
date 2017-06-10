@@ -23,4 +23,5 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 3. Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
 4. To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role   as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
 5. Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver' and a department.
-6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department. 
+6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department.    
+    <div align="right"> [Top&uarr;](#topics-covered) </div>
