@@ -23,7 +23,7 @@ Take care of what, when, how and how much to cook.
 * CRUD of categories can be done through recipe/categoryGridList page reachable by clicking on the Recipe Management tab -> CategoryList link in the menu bar
 * Category Color codes list can be viewed on the page item/listCategoryColorCodes reachable by clicking 'Category ColorCodes' link on the menu bar on the 'Create Category ColorCode' page.
 * Color codes can be assigned to categories through the page item/createCategoryColorCode reachable by clicking the link 'New ColorCode' on the menu bar on the 'Category ColorCodes List' page.   
-    [Top](#top)
+    `[Top](#top)`[Top](#top)
 ***
 ## [Recipes](#recipes)
 Takes care of how to cook!
