@@ -11,7 +11,7 @@
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..   
 [Top&uarr;](#top)   
 ***
-## [Roles Related to Marriage Board](#roles)
+## [Roles Related to Marriage Board](#roles-related-to-marriage-board)
 * ROLE_MB_CANDIDATE: The candidate who avails of the marriage board facility.
 * ROLE_MB_MEMBER: Marriage board authority who can access the records assigned to him.
 * ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.
