@@ -23,7 +23,7 @@ Take care of what, when, how and how much to cook.
 * CRUD of categories can be done through recipe/categoryGridList page reachable by clicking on the Recipe Management tab -> CategoryList link in the menu bar
 * Category Color codes list can be viewed on the page item/listCategoryColorCodes reachable by clicking 'Category ColorCodes' link on the menu bar on the 'Create Category ColorCode' page.
 * Color codes can be assigned to categories through the page item/createCategoryColorCode reachable by clicking the link 'New ColorCode' on the menu bar on the 'Category ColorCodes List' page.   
-    <div align="right"> [Top&uarr;](#top) </div>
+    [Top&uarr;](#top)   
 ***
 ## [Recipes](#recipes)
 Takes care of how to cook!
@@ -51,20 +51,20 @@ CRUD of items can be done through item/index page reachable by clicking on 'Item
 Takes care of when to cook.   
 Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc. 
 * CRUD of meals can be done through the meal/list page reachable by clicking on the 'Menu Management' tab -> Meal link on the menu bar of menuChart/menuChartGrid page.   
-    <div align="right"> [Top&uarr;](#top) </div>
+    [Top&uarr;](#top)
 ### [Individual Category](#individual-category)
 Category of individuals having meals in the temple. 
 * CRUD can be performed through the individualCategory/list page which is reachable by clicking 'Menu Management' tab -> 'IndividualCategory' link on the menu bar of menuChart/menuChartGrid page. 
 * Schedule of the meals for individual categories can be added/modified by clicking on the 'Meal Schedule' button at the bottom of the grid of the above (individualCategory/list) page.   
-    <div align="right"> [Top&uarr;](#top) </div>
+    [Top&uarr;](#top)
 ### [Consumption](#consumption)
 Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.
 * Consumption is to be specified for each recipe. It can be added through the Consumption grid on the recipe/recipe page while editing a recipe as given in the '[Edit a Recipe](#edit-a-recipe)' section.
 * Consumption for individual categories can also be uploaded as a csv file through the same page.   
-    <div align="right"> [Top&uarr;](#top) </div>
+    [Top&uarr;](#top)>
 ### [IndividualCategory MealCount](#individualcategory-mealcount)
 Contributes towards deciding how much to cook when.
 * Meal date, individual category, meal and number of persons for each individual category can be CRUD from the individualCategoryMealCount/list page reachable from 'Menu Management' tab -> 'MealCount' link on the menu bar of menuChart/menuChartGrid page.   
-    <div align="right"> [Top&uarr;](#top) </div>
+     [Top&uarr;](#top)
 ### [Menu Chart](#menu-chart)
 Takes care of what to cook on a particular date.
