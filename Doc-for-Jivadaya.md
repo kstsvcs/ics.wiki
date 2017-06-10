@@ -52,43 +52,57 @@ Note : you can place new order with an existing unsettled challan, then you have
 ## Important FAQs : 
 
 Q. How to issue books by jivadaya Admin ?
-Ans: First you need to crate an order. To create an order go to order management tab -> click new button present bottom of the Book order list table. enter distributor name, if distributor is already present then it will show distributors list, select the distributor,form will be auto completed. If not present then fill all the fields except icsid -> Submit. Now select the created order in the Book order list table and then click issue/quickissue ,a challan will be created either in Draft or Prepared status. You can add items(books) in the bottom table(Book Order Line Item(s) List),for that select the order then click add('+' present below Book Order Line Item(s) List table) -> fill book deatails ->save(present right side of '+' sign). You can also add books through Challan Management tab.
+
+Ans :+1:  First you need to crate an order. To create an order go to order management tab -> click new button present bottom of the Book order list table. enter distributor name, if distributor is already present then it will show distributors list, select the distributor,form will be auto completed. If not present then fill all the fields except icsid -> Submit. Now select the created order in the Book order list table and then click issue/quickissue ,a challan will be created either in Draft or Prepared status. You can add items(books) in the bottom table(Book Order Line Item(s) List),for that select the order then click add('+' present below Book Order Line Item(s) List table) -> fill book deatails ->save(present right side of '+' sign). You can also add books through Challan Management tab.
 
 Q. How to prepare a challan ?
-Ans : Go to Order management tab -> Select the order and click prepare. Only challan with status Draft can be prepared.
+
+Ans :+1:  Go to Order management tab -> Select the order and click prepare. Only challan with status Draft can be prepared.
 
 Q. What is the use of quickIssue and settle?
-Ans : If you want to settle(if total amount paid) challan at the time of issue order
+
+Ans :+1:  If you want to settle(if total amount paid) challan at the time of issue order
 
 Q. How to pay for a challan ?
-Ans : Go to challan Management tab -> select a challan -> click pay -> Fill payment details(For Cash bank details not required) -> Submit.
+
+Ans :+1:  Go to challan Management tab -> select a challan -> click pay -> Fill payment details(For Cash bank details not required) -> Submit.
 
 Q. Can I pay challan amount in more than one installment ?
-Ans : Yes
+
+Ans :+1:   Yes
 
 Q. How to settle a challan ?
-Ans : Go to challan management tab -> select the challan first -> click settle -> dialog will open -> enter payment detail for due amount if any, put returned book quantity if any then click once  out side of the current edit field -> click settle.
+
+Ans :+1:  Go to challan management tab -> select the challan first -> click settle -> dialog will open -> enter payment detail for due amount if any, put returned book quantity if any then click once  out side of the current edit field -> click settle.
 
 Q. How can I see all payment records for a challan.
-Ans: Go to Challan management tab -> select the challan you want to see payment ref for -> Third table(Payments) from top will show all payment record for the selected challan.
+
+Ans :+1:  Go to Challan management tab -> select the challan you want to see payment ref for -> Third table(Payments) from top will show all payment record for the selected challan.
 
 Q. How to download book scores for a particular day ?
-Ans : Go to scores tab -> click print -> choose a day ->click Ok.
+
+Ans :+1:  Go to scores tab -> click print -> choose a day ->click Ok.
 
 Q. How to see Profit Report ?
-Ans : Go to Report tab -> click Profit Report.
+
+Ans :+1:  Go to Report tab -> click Profit Report.
 
 Q. How to see Payment Report Report ?
-Ans : Go to Report tab -> click Payment Report Report.
+
+Ans :+1:  Go to Report tab -> click Payment Report Report.
 
 Q. How to see Book Sold Report ?
-Ans : Go to Report tab -> click Book Sold Report.
+
+Ans :+1:  Go to Report tab -> click Book Sold Report.
 
 Q. How to see Daily Settlement Report  ?
-Ans : Go to Report tab -> click Daily Settlement Report.
+
+Ans :+1:  Go to Report tab -> click Daily Settlement Report.
 
 Q. How to see All Distributor Report ?
-Ans : Go to Report tab -> click All Distributor Report.
+
+Ans :+1:  Go to Report tab -> click All Distributor Report.
 
 Q. How to see Unsettled Challan Details Report ?
-Ans : Go to Report tab -> click Unsettled Challan Details Report.
+
+Ans :+1:  Go to Report tab -> click Unsettled Challan Details Report.
