@@ -37,7 +37,7 @@ Recipe can be edited by clicking on the Edit button on the menu bar of the showR
 A recipe can be printed by 
 * Selecting a recipe from the grid and clicking on the Print link at the bottom of the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.
 * Clicking on the PRINT button at the bottom of the showRecipeGrid page reachable by clicking on a recipe name in the grid on the Recipe List page reachable by clicking on the Recipe Management tab -> RecipeList link in the menu bar.   
-    <div align="right"> [Top&uarr;](#top) </div>
+    [Top&uarr;](#top)
 ### [Delete a Recipe](#delete-a-recipe)
 Recipe can be deleted by clicking on the Delete link on the menu bar of the edit page mentioned in the '[Edit a Recipe](#edit-a-recipe)' section.   
     <div align="right"> [Top&uarr;](#top) </div>
@@ -61,7 +61,7 @@ Category of individuals having meals in the temple.
 Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.
 * Consumption is to be specified for each recipe. It can be added through the Consumption grid on the recipe/recipe page while editing a recipe as given in the '[Edit a Recipe](#edit-a-recipe)' section.
 * Consumption for individual categories can also be uploaded as a csv file through the same page.   
-    [Top&uarr;](#top)>
+    [Top&uarr;](#top)
 ### [IndividualCategory MealCount](#individualcategory-mealcount)
 Contributes towards deciding how much to cook when.
 * Meal date, individual category, meal and number of persons for each individual category can be CRUD from the individualCategoryMealCount/list page reachable from 'Menu Management' tab -> 'MealCount' link on the menu bar of menuChart/menuChartGrid page.   
