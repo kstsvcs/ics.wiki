@@ -18,7 +18,10 @@
 ----[Reset Sheet](#reset-sheet)   
 ----[Add Blank Menu Charts](#add-blank-menu-charts)   
 ----[Print Menu Chart](#print-menu-chart)   
-----[Total Items](#total-items)
+----[Total Items](#total-items)   
+[Reports](#reports)   
+--[Consumption Report](#consumption-report)   
+--[Item Count Report](#item-count-report)
 ***
 ## [Purpose](#purpose)
 Take care of what, when, how and how much to cook.   
@@ -100,4 +103,16 @@ Takes care of what to cook on a particular date. Menu Chart grid can be viewed o
 ##### [Total Items](#total-items)
 * Select a menu chart and click on the 'Total Items' button at the bottom of the grid.
 * 'Total count menu chart' dialog is displayed which shows the total items and price per item required for each recipe in each meal for the menu chart. Total price for each meal and the grand total for the day are also displayed.   
-    [Top&uarr;](#top)
+    [Top&uarr;](#top)   
+***   
+## [Reports](#reports)   
+Following reports are available:
+### [Consumption Report](#consumption-report)
+Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result.   
+[Top&uarr;](#top)   
+### [Item Count Report](#item-count-report)   
+Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report.  
+[Top&uarr;](#top)   
+*** 
+
+
