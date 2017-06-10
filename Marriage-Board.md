@@ -9,14 +9,14 @@
 ***
 ## [Purpose](#purpose) 
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..   
-[Top](#top)   
+[Top&uarr;](#top)   
 ***
 ## [Roles Related to Marriage Board](#roles)
 * ROLE_MB_CANDIDATE: The candidate who avails of the marriage board facility.
 * ROLE_MB_MEMBER: Marriage board authority who can access the records assigned to him.
 * ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.
 * ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.   
-[Top](#top)   
+[Top&uarr;](#top)   
 ***
 ## [Creating users with Roles](#creating-users-with-roles)
 * The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,
@@ -28,7 +28,7 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 * To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
 * Login with the above generated login id. Create an individual and from the role/gridlist page assign him to the role 'ROLE_MB_ADMIN'.
 * Login with the above user with role ROLE_MB_ADMIN. Click on the 'MB MANAGEMENT' tab. Click on the '+' button on the bottom of the grid. 'Add record' dialog will pop up. Enter the details and submit. User with specified name, role, centre  and contact details will get created and listed in the grid. LoginId will be generated which will be the same as the password.   
-[Top](#top)   
+[Top&uarr;](#top)   
 ***
 ## [Workflow](#workflow)
 * Candidate registers in the marriage board. His record is saved with domainClassName in Attribute table and objectClassName in the AttributeValue table as 'TempProfile'.
@@ -47,21 +47,21 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 * If the marriage board authority approves the candidate request, the mbStatus in the MbProfileMatch for that record is set to 'FULL PROFILE' and the candidate can see it on the Prospects List grid on the Prospects page when he/she logs in. The candidate can now view the full profile of the prospect.
 * The candidate may choose to proceed with or decline the prospect. In case the candidate chooses to proceed, the same set of steps are repeated with the next candidateStatus values as 'BOY GIRL MEET', 'PARENTS MEET', 'PROPOSAL AGREED' and workflowStatus values as 'PROPOSED', 'BOYGIRLMEET', 'PARENTSMEET', 'PROPOSALAGREED', 'ANNOUNCE', 'MARRIEDTHRUMB'.
 * The marriage board authority can choose to change the workflowStatus of a profile by selecting a profile on the manage page and clicking the 'Status' button at the bottom of the grid.   
-[Top](#top)   
+[Top&uarr;](#top)   
 ***
 ## [Inactivity Consequences](#inactivityconsequences)
 * If a candidate registers with the marriage board and is provided with a login id and password, if he does not complete his profile within thirty days of receiving the login id and password, a reminder is sent to him/her after ten, twenty and twenty-eight days and finally if after thirty days the profileStatus of the record in the MbProfile domain is set to 'DELETED'.
 * If a prospect is suggested to a candidate and he/she does not take any action within fifteen days, then a reminder is sent to him/her after five, ten and thirteen days and finally if no action is taken then the prospect is autodeclined with the candidateReason as 'No action taken by candidate within reasonable permissible time' after fifteen days. If the candidate proceeds with a prospect and the prospect does not take any action within fifteen days then a reminder is sent to him/her after five, ten and thirteen days and finally the candidate is autodeclined with the candidateReason of prospect as 'No action taken by prospect within reasonable permissible time'.   
-[Top](#top)   
+[Top&uarr;](#top)   
 ***
 ## [Reports](#reports)
 * Reports are not displayed to the user with the role ROLE_MB_MEMBER.  
 * Users with the role ROLE_MB_SECRETARY can view all reports with the data of his centre.  
 * Users with the role ROLE_MB_ADMIN can view all reports with the data of all centres.   
-[Top](#top)   
+[Top&uarr;](#top)   
 ***
 ## [Personal Dashboard](#personaldashboard)
 * 'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.  
 * Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.  
 * Users with the role ROLE_MB_ADMIN can view all grids with the data of all centres.   
-[Top](#top)  
+[Top&uarr;](#top)  
