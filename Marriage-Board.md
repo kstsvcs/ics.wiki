@@ -64,4 +64,5 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 * 'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.  
 * Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.  
 * Users with the role ROLE_MB_ADMIN can view all grids with the data of all centres.   
-[Top&uarr;](#top)  
+[Top&uarr;](#top)   
+***
