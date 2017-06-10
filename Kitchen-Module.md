@@ -12,7 +12,10 @@
 --[Individual Category](#individual-category)  
 --[Consumption](#consumption)   
 --[IndividualCategory MealCount](#individualcategory-mealcount)   
---[Menu Chart](#menu-chart)   
+--[Menu Chart](#menu-chart)
+----[Weekly View](#weekly-view)  
+----[Add/Update Sheet](#add/Update-sheet)
+----[Reset Sheet](#reset-sheet) 
 ----[Print Menu Chart](#print-menu-chart)   
 ----[Total Items](#total-items)
 ***
@@ -70,14 +73,14 @@ Contributes towards deciding how much to cook when.
      [Top&uarr;](#top)
 ### [Menu Chart](#menu-chart)
 Takes care of what to cook on a particular date. Menu Chart grid can be viewed on the menuChartGrid page which appears on clicking the 'Menu Management' tab. 
-##### Weekly View
+##### [Weekly View](#weekly-view)
 * Menu Chart grid displays weekly view. The menu charts of a particular week can be viewed by clicking on the 'Date for Weekly View' button and specifying any date of the week in the dialog which appears.
 * Menu charts for the current week can be viewed by clicking on the 'Current Week' button. Similarly, menu charts for next week and previous week of the current week can be viewed by clicking on the corresponding buttons.
-##### Add/Update Sheet
+##### [Add/Update Sheet](#add/Update-sheet)
 * MenuChart can be added by clicking on the 'Add/Update Sheet' link at the bottom of the grid on the menuChartGrid page which appears on clicking the 'Menu Management' tab. On the 'Add/Update Sheet' dialog, enter the date, event, ekadashi, and the items for the meals. Click on Save button. Menu chart for the date specified will be added. It will be highlighted with a yellow background color if it is ekadashi. 
 * Freehand cooking: In case if the user wants to add a recipe on the fly, he can click on the 'Freehand Cooking' button and add the recipe. This recipe can then be used to populate the menu chart sheet.
 * Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.
-##### Reset Sheet
+##### [Reset Sheet](#reset-sheet)
 * Select a sheet and click on the Reset button at the bottom of the grid.
 ##### Add Blank Menu Charts
 * Blank menu charts can be added through the menuChart/addBlankMenuCharts page by specifying the 'From date' and 'To date' and clicking on Submit button.
