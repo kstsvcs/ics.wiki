@@ -14,8 +14,9 @@
 --[IndividualCategory MealCount](#individualcategory-mealcount)   
 --[Menu Chart](#menu-chart)
 ----[Weekly View](#weekly-view)  
-----[Add/Update Sheet](#add/Update-sheet)
-----[Reset Sheet](#reset-sheet) 
+----[Add/Update Sheet](#addupdate-sheet)   
+----[Reset Sheet](#reset-sheet)   
+----[Add Blank Menu Charts](#add-blank-menu-charts)   
 ----[Print Menu Chart](#print-menu-chart)   
 ----[Total Items](#total-items)
 ***
@@ -82,7 +83,7 @@ Takes care of what to cook on a particular date. Menu Chart grid can be viewed o
 * Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.
 ##### [Reset Sheet](#reset-sheet)
 * Select a sheet and click on the Reset button at the bottom of the grid.
-##### Add Blank Menu Charts
+##### [Add Blank Menu Charts](#add-blank-menu-charts)
 * Blank menu charts can be added through the menuChart/addBlankMenuCharts page by specifying the 'From date' and 'To date' and clicking on Submit button.
 ##### [Meal Count](#meal-count)
 * Select a menu chart and click on the 'Meal Count' button at the bottom of the grid. The Meal Count dialog will appear. This dialog displays the Individual categories, number of devotees for each Individual category, each item in the menu chart consumed by each Individual category and the total quantity of each item required to be cooked. The individual categories who take that particular meal on that day are displayed depending on the Meal [Schedule](#schedule) mentioned earlier. Number of devotees for each individual category is to be entered. Item per devotee is displayed from the [Consumption](#consumption) mentioned above. It is displayed as 0.1 by default if the consumption for the recipe for the individual category is not set. It can be modified on this dialog. The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee.
