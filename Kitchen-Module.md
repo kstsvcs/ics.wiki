@@ -12,7 +12,9 @@
 --[Individual Category](#individual-category)  
 --[Consumption](#consumption)   
 --[IndividualCategory MealCount](#individualcategory-mealcount)   
---[Menu Chart](#menu-chart)
+--[Menu Chart](#menu-chart)   
+--[Print Menu Chart](#print-menu-chart)   
+--[Total Items](#total-items)
 ***
 ## [Purpose](#purpose)
 Take care of what, when, how and how much to cook.   
@@ -55,7 +57,7 @@ Various meals are served in the temple at different times of the day - for ex. b
 ### [Individual Category](#individual-category)
 Category of individuals having meals in the temple. 
 * CRUD can be performed through the individualCategory/list page which is reachable by clicking 'Menu Management' tab -> 'IndividualCategory' link on the menu bar of menuChart/menuChartGrid page. 
-* Schedule of the meals for individual categories can be added/modified by clicking on the 'Meal Schedule' button at the bottom of the grid of the above (individualCategory/list) page.   
+* [Schedule](#schedule) of the meals for individual categories can be added/modified by clicking on the 'Meal Schedule' button at the bottom of the grid of the above (individualCategory/list) page.   
     [Top&uarr;](#top)
 ### [Consumption](#consumption)
 Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.
@@ -68,3 +70,17 @@ Contributes towards deciding how much to cook when.
      [Top&uarr;](#top)
 ### [Menu Chart](#menu-chart)
 Takes care of what to cook on a particular date.
+#### Add/Update Sheet
+* MenuChart can be added by clicking on the 'Add/Update Sheet' link at the bottom of the grid on the menuChartGrid page which appears on clicking the 'Menu Management' tab. On the 'Add/Update Sheet' dialog, enter the date, event, ekadashi, and the items for the meals. Click on Save button. Menu chart for the date specified will be added. It will be highlighted with a yellow background color if it is ekadashi. 
+* Freehand cooking: In case if the user wants to add a recipe on the fly, he can click on the 'Freehand Cooking' button and add the recipe. This recipe can then be used to populate the menu chart sheet.
+* Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.
+#### Reset Sheet
+* Select a sheet and click on the Reset button at the bottom of the grid.
+#### [Meal Count](#meal-count)
+* Select a menu chart and click on the 'Meal Count' button at the bottom of the grid. The Meal Count dialog will appear. This dialog displays the Individual categories, number of devotees for each Individual category, each item in the menu chart consumed by each Individual category and the total quantity of each item required to be cooked. The individual categories who take that particular meal on that day are displayed depending on the Meal [Schedule](#schedule) mentioned earlier. Number of devotees for each individual category is to be entered. Item per devotee is displayed from the [Consumption](#consumption) mentioned above. It is displayed as 0.1 by default if the consumption for the recipe for the individual category is not set. It can be modified on this dialog. The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee.
+#### [Print Menu Chart](#print-menu-chart)
+* Select a menu chart and click on the Print button at the bottom of the grid.
+* The values in the [Meal Count](#meal-count) dialog mentioned above (except the consumption) for each meal along with the recipe of each item in the meals are displayed in the 'Print Menu Chart' dialog and printed on clicking the Print button on the dialog.
+#### [Total Items](#total-items)
+* Select a menu chart and click on the 'Total Items' button at the bottom of the grid.
+* 'Total count menu chart' dialog is displayed which shows the total items and price per item required for each recipe in each meal for the menu chart. Total price for each meal and the grand total for the day are also displayed.
