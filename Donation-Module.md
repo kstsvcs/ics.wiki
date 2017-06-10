@@ -12,7 +12,7 @@ To receive Laxmi
 2. **Offline**: Receipt books are issued to collectors who collect donations. The receipt books along with donations are handed over to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.
 
 <p>As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is generated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.</p>   
-    <div align="right"> [Top](#topics-covered) </div>   
+   
 ***  
 ## [Creating users for the Donation module](#creating-users-for-the-donation-module)
 1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
@@ -24,4 +24,4 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 4. To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role   as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
 5. Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver' and a department.
 6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department.   
-    <div align="right"> [Top](#topics-covered) </div>
+
