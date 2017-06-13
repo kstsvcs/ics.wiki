@@ -10,10 +10,75 @@ Jivadaya Admin running the department create a new order. Then issue this order 
 Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Clerk(ROLE_JIVADAYA_CLERK) 3. Jivadaya User(ROLE_JIVADAYA_USER)
 
 ## Data Model : 
+ **Individual tab --** It shows Individual list table,data model of this table as follows 
+ _Individual List table ::_
+  * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
+  * Legal Name -(String) Individual's real Name.
+  * Initiated Name -(String) initiated name(if any) of an Individual
+  * DoB -(Date) date of birth of an individual.
+  * Address -(String) Address of an individual.
+  * Phone -(String) Mobile No of an individual
+  * Email -(String) Email id of an individual
+  * Relationship - (Relationship) relation with family  or any individual.
+  * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
+  * Status - (String) present status of an individual. eg. Active,Inactive.
+  * Category -
+
+**Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.
+ _Book List table ::_ 
+  * Name -(String)
+  * Author -
+  * Publisher -
+  * Category -
+  * Type -
+  * Language -
+  * Alias -
+  * Cost Price -
+  * Sell Price
+  * Stock -
+  * Reorder Level -
+  * Point -
+  * Code -
+
+_BookStock List table ::_
+  * Stock date -
+  * Quantity -
+  * Price -
+
+**Order Management tab --** It shows 2 tables one is order details and other is order item detils,data model of these tables as follows.
+ _BookOrder List table ::_ 
+  * Team -
+  * Comments -
+  * Order No -
+  * Order Date -
+  * Status -
+  * Challan -
+  * IcsId
+  * PlacedBy
+  
+_Book Order Line Item(s) List table ::_ 
+  * Name -
+  * Quantity -
+
+**Inward Entry tab --** It shows 2 tables one inward invoice and other is Invoice Line Item(s),data model of these tables as follows.
+_Inward invoice table ::_ 
+  * Invoice No -
+  * Date -
+  * Supplier - 
+  * Invoice Amount -
+  * Status -
+  * Comments -
+  * Due Date -
+  * Payment Reference -
+  
+_Invoice Line Item(s) table ::_ 
+  * Book Name -
+  * Quantity -
+  * Rate -
 
 ## Use Cases : 
   ### For role Jivadaya Admin : 
-    On logging it gives 10 menus - 1. Individual 2.Book Master 3. Order Management 4.Inward Entry 5.Challan Management 6. Campaign Management 7.Scores 8. Reports 9. DashBoard 10. Search.
+    On logging it gives 10 menus/tabs - 1. Individual 2.Book Master 3. Order Management 4. Inward Entry 5. Challan Management 6. Campaign Management 7. Scores 8. Reports 9. DashBoard 10. Search.
 
        
    1. Individual :+1: it shows all individuals of the logged in department. You can add new individual using 'create' button.
@@ -45,7 +110,7 @@ Note : you can place new order with an existing unsettled challan, then you have
 
 10. Search :+1: 
 
-### For role Jivadaya Clerk : 
+### For role Jivadaya Clerk : Same as jivadaya admin, only some operation are not allowed here. eg. order , challan can not be deleted here..
 
 ### For role Jivadaya User :
 
@@ -106,3 +171,29 @@ Ans :+1:  Go to Report tab -> click All Distributor Report.
 Q. How to see Unsettled Challan Details Report ?
 
 Ans :+1:  Go to Report tab -> click Unsettled Challan Details Report.
+
+Q. How to upload book stock in bulk ?
+
+Ans :+1:  Go to Book Master tab -> click choose file present bottom of the page -> select your file(.csv) with appropriate columns -> click upload.
+check stock in the top table to see changes.
+
+Q. How to find individual by his PAN ?
+Ans :+1:  Go to Individual tab -> click search button present below the Individual table -> enter PAN No -> click search.
+
+Q. How to order book in bulk for a particular distributor using file(.csv) ?
+Ans :+1: Go to Order management tab -> enter icsid of the distributor and click choose file for 'upload book order in bulk' present bottom of the page -> select your file(.csv) with appropriate columns -> click upload. To get order file format download the excel file by clicking 'DownloadOrderTemplate' button present beside home button
+
+Q. How to Upload challan settlement in bulk for a particular challanin using file(.csv) ?
+Ans :+1: Go to Order management tab -> enter challan ref no and click choose file for 'Upload challan settlement in bulk' present bottom of the page -> select your file(.csv) with appropriate columns -> click upload.
+
+Q.How to reject an book Order ?
+Ans :+1:  Go to Order management tab -> select an order with status 'In-Progress' -> click reject. Only order with status Draft can be rejected.
+
+Q. What happens if I quick issue an order ?
+
+Ans :+1: It will directly create a challan with prepared status without going to challan management tab.
+
+Q. What happens if I cancel a challan.
+Ans :+1: Status of that challan will be cancelled and can not be used further, only Draft challan can be cancelled.
+
+Q.
