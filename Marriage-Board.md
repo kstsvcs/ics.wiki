@@ -6,6 +6,7 @@
 [Inactivity Consequences](#inactivity-consequences)   
 [Reports](#reports)   
 [Personal Dashboard](#personal-dashboard)
+[Customise Candidate Default Sample Picture](#customise-candidate-default-sample-picture)
 ***
 ## [Purpose](#purpose) 
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..   
@@ -64,5 +65,9 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 * 'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.  
 * Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.  
 * Users with the role ROLE_MB_ADMIN can view all grids with the data of all centres.   
+[Top&uarr;](#top)   
+***
+## [Customise Candidate Default Sample Picture](#customise-candidate-default-sample-picture)
+The candidate's default sample picture can be customised through the page mb/configuration.
 [Top&uarr;](#top)   
 ***
