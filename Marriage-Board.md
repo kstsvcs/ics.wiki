@@ -5,7 +5,7 @@
 [Workflow](#workflow)   
 [Inactivity Consequences](#inactivity-consequences)   
 [Reports](#reports)   
-[Personal Dashboard](#personal-dashboard)
+[Personal Dashboard](#personal-dashboard)   
 [Customise Candidate Default Sample Picture](#customise-candidate-default-sample-picture)
 ***
 ## [Purpose](#purpose) 
