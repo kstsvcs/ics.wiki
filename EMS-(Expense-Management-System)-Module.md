@@ -21,7 +21,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
 
 ## Roles : 
 
-**HOD,VH,CostCategoryOwner,Finance Head,HR ** -
+**HOD,VH,CostCategoryOwner,Finance Head,Accountant,HR ** -
 
  ### HOD(ROLE_CC_OWNER) :+1:  HOD running the department raises **EAR (Expense Approval Request)**.
 
@@ -144,6 +144,9 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
   ### For Finance Head :- 
         Managing department(costcenter) and vertical(costcentregruop). Configuring budget and budget plan and handling some lock to grant access permission for other users.
   
+ ### For Accountant :- 
+        Issuing FMA advance,advance,creation of voucher, configure ledger head,bounce check,handling directIDT and incomplete settlement,
+
   ### For HOD :- HOD running the department raises **EAR (Expense Approval Request) **.Submit file report(ERR),processing salary of the employee.
      On logging it gives 4 menus 
 
@@ -254,4 +257,17 @@ Ans :+1:  Goto Expense Reimbursement -> click Submitted request -> click one ERR
 Q. When EAR is auto approved at the time of EAR creation ?
 Ans :+1: 
 
-Q. 
+Q. What is the process to issue loan to the individual?
+Ans :+1: First HOD will create a loanEAR and submit it to VH for approval for the individual. Then if VH approve that loan/advance , Accountant(ROLE_ACC_USER) will create a voucher for that loan and issue the load by making this voucher ready.
+**step 1:**
+create loanEAR by HOD :-1: 
+  Goto Expense Management tab -> click HR -> click HR Management ->Now select the individual from top table(volunteers) and click **LoanEAR ** button(present below that table) -> fill amount and other details -> submit
+
+** step 2: ** 
+Approve by VH :-1: 
+ Go to Expense Management tab -> click Expense Approval -> click Submitted Request -> click requested loanEAR from the list that you want to approve -> put comments -> select Approve and click **Submit **button.
+
+** Step 3: ** 
+ Issue loan by creating voucher and make it ready by Accountant :-1: 
+Goto Expense management -> Click Open FMA Advance -> select row for that loan from top table and click **advance **button(present just below the table) -> fill details(comments,Paymentmode etc) -> Submit. 
+This will create a voucher. Now to make it ready click on Voucher tab -> select the row for the voucher from the top table(Voucher List) -> click ready button(present just below the table) -> fill payment details -> Submit
