@@ -17,7 +17,7 @@ i. IndividualRole - **ItemAdmin** ii. IcsRole/authority  - **POS_ROLE_ITEMADMIN*
 
 ### PosAdmin -- Mainly responsible for purchasing and selling items across departments. POSAdmin can manage(add,update,delete) items if the running department is not managed by ItemAdmin, but rate and stock can be updated in any condition. Download some report and configure some setting(eg. whether overhead percentage is applicable or not) for item is also allowed to POSAdmin.
 
-### Admin -- Mapping POSadmin departments to a specific ItemAdmin. First login with ROLE_ADMIN -> goto URL and put ### _http://localhost:8080/ics/helper/configItemDeptMapping_ ->It will open a grid for mapping department.
+### Admin -- Mapping POSadmin departments to a specific ItemAdmin. First login with ROLE_ADMIN -> goto URL and put _http://localhost:8080/ics/helper/configItemDeptMapping_ ->It will open a grid for mapping department.
 
 # **DataModel**
  __Data model for ItemAdmin__ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for 
