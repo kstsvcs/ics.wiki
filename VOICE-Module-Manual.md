@@ -7,7 +7,9 @@ Apart from this each of them has some individual roles(normal roles)
 *  Normal roles for EventAdmin--> **VOICE,EventAdmin**
 *  Normal roles for VoiceCounselorAdmin--> **VOICE**
 
-# B.UseCases of Different Roles
+# B. Data Model:
+
+# C.UseCases of Different Roles
  1. VoiceAdmin(_ROLE_VOICE_ADMIN_)-> Mainly assign/create centre to other User
  2. EventAdmin(_ROLE_EVENT_ADMIN_) -> creation of event, view event report,handling eventregistration.
      There are two type of eventregistration
@@ -28,4 +30,9 @@ Apart from this each of them has some individual roles(normal roles)
   3. VoiceCounselorAdmin(ROLE_COUNSELOR_ADMIN)-> can assign roles(mainly counsellor role) to other users/individuals under 
      his centre.
 
-       
+_##    Important FAQs_ : 
+ Q. How to add relationship for a counsellee by Counsellor ?
+ Ans :+1: Go to Counsellee Management tab -> Click on the name of counsellee from the top table -> click edit button -> click add new relation -> fill relationship details (choose 'other' option if relationshipgroup is not availabe in the list and give the  new relationshipgroup name in the coming text box.) -> submit
+
+Q. How to transfer a counsellee to other counsellor ?
+Ans :+1:  Go to Counsellee Management tab -> select one counsellee ->click delete counselleeinfo  -> choose transfer to other counsellor ->choose new counsellor -> click delete.
