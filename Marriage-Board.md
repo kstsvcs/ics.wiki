@@ -20,7 +20,7 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 [Top&uarr;](#top)   
 ***
 ## [Creating users with Roles](#creating-users-with-roles)
-* The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,
+* The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,   
 -- mark the Pune centre as MainCentre   
 update centre set type='MainCentre' where name='Pune';
 * Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre.   
