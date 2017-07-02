@@ -21,9 +21,9 @@ We at Marriage Board are Committed to Finding you the suitable Krishna Counsciou
 ***
 ## [Creating users with Roles](#creating-users-with-roles)
 * The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,
--- mark the Pune centre as MainCentre
+-- mark the Pune centre as MainCentre   
 update centre set type='MainCentre' where name='Pune';
-* Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. 
+* Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre.   
 insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
 * Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
 * To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
