@@ -135,9 +135,13 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
    *
    *
 
-### Invoice domain mapping :+1:  attribute **code **is used to store **HSN **and **taxrate **is used for **GST**.
+### Invoice domain mapping :+1:  
 
-### Invoice domain mapping :+1:  **bloodGroup **is used for **GSTIN**
+attribute **code **is used to store **HSN **and **taxrate **is used for **GST**.
+
+### Invoice domain mapping :+1:
+
+  **bloodGroup **is used for **GSTIN**
 
 ## Use Cases :  
 
