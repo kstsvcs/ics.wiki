@@ -135,6 +135,9 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
    *
    *
 
+### Invoice domain mapping -> attribute **code **is used to store **HSN **and **taxrate **is used for **GST**.
+
+### Invoice domain mapping -> blloodGroup is used for GSTIN
 
 ## Use Cases :  
 
@@ -150,7 +153,9 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
   ### For HOD :- HOD running the department raises **EAR (Expense Approval Request) **.Submit file report(ERR),processing salary of the employee.
      On logging it gives 4 menus 
 
-     1. Expense Approval -
+     1. Invoices -> sow all invoice created at the time of ERR submission.Invoice is created automatically for each ERR line item with invoice available after submission of ERR.Then HoD can manually add line items for each invoice. To add line item for an invoice go to expense management tab -> click invoices -> select an invoice for top table(invoice list) -> click add items -> fill item(multiple item u can add) details ->submit.
+                    
+     2. Expense Approval -
 
           * Raise New Request - To raise a request go to expense management tab -> click Raise new request -> fill the form -> submit.
    Details of the form :+1: 
@@ -161,7 +166,7 @@ HOD running the department raises **EAR (Expense Approval Request)**. Vertical H
           * Rejected Request - If EAR is rejected by VH, it will show here
           * Escalated Request - Request for increasing EAR amount
 
-     2. Expense Reimbursement - 
+     3. Expense Reimbursement - 
 
           * File Report - It keeps records of all expense details for the approved EAR. Actually this is used to settle.To file report for an approved EAR go to click on file report -> It will show all unsettled Expense with no of expense items-> choose no of items -> select a row you want to settle -> fill your expenses each line for each item in your bill -> Submit
 
@@ -174,14 +179,14 @@ Note: amount can not be more than EAR approved amount.
           * Settled Reports - Show all settled report
        
 
-     3. Dashboard - 
+     4. Dashboard - 
    
         * Expense Summary - show details of Budget Summary,Budget Upload Details,Manual Updates List,Budget updates by EMS Process,Donationsummary List,Donations List.
         * Budget Summary - 
         * Statement - 
         * Month Wise Year Budget - 
      
-     4. Help -  
+     5. Help -  
 
  **HR Management** - On click this tab it shows 4 tables......
 
