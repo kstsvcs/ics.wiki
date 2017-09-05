@@ -147,6 +147,7 @@ attribute **code **is used to store **HSN **and **taxrate **is used for **GST**.
 
   ### For Cost Category Owner :- 
         Can only view all Expense Management related data. Such as all vertical and departments(Cost Centers) assign to the vertical. Expense details are also available but no edit/modification is allowed to this role.
+**Note : ** Introduced new role CostCategoryOwner for creating DirectIDT across all costCenters under that costCategory.Here in the form, fromCostCenter will show all costcenter of the costCategory in which yhe person loggedin.
 
   ### For Finance Head :- 
         Managing department(costcenter) and vertical(costcentregruop). Configuring budget and budget plan and handling some lock to grant access permission for other users.
