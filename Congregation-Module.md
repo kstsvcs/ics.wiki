@@ -46,3 +46,12 @@
 3. Select a counsellee from the counsellee list.
 4. Click on the Delete Counsellee button.
 5. Select the Reason on the Delete Counsellee dialog and click on the Delete button.
+
+### Local Contacts
+1. Login with the login id assigned to the CongregationCounselor.
+2. Click on the Local Contacts tab.
+3. Add, Edit, Delete, Export and Upload local contacts using the buttons below the Contact List grid.
+
+### Events
+1. Login with the login id assigned to the CongregationCounselor.
+2. Click on the Events tab.
