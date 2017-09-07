@@ -56,7 +56,7 @@
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Events tab.
 3. Add, Update, Delete an event using the buttons below the Events List grid.
-# Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
+#### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
 
 Add Event Participants:
 4. Select the Event in the Events List grid.
