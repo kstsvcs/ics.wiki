@@ -59,9 +59,9 @@
 Add Event Participants:
 4. Select the Event in the Events List grid.
 5. a. ByIcsid: Click on the ByIcsid button below the Participants list for Event grid.
-	Enter comma separated ics ids in the text area on the dialog and click submit. Participants will be added in the grid.
+	Enter comma separated ics ids in the text area on the dialog and click submit. Participants will be added in the grid.   
    b. ByRole: Click on the ByRole button below the Participants list for Event grid.
-	Select the participants by selecting the role(s) in the text area on the dialog and click submit. Participants will be added in the grid.
+	Select the participants by selecting the role(s) in the text area on the dialog and click submit. Participants will be added in the grid.   
    c. Invite all councellees: Click on the ByRole button below the Participants list for Event grid.
 	Check the 'Invite all councellees' check box on the dialog and click submit. Participants will be added in the grid. The participants not to be invited can be deleted from the grid.
 
