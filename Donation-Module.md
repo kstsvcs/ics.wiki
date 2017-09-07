@@ -11,7 +11,7 @@ To receive Laxmi
 1. **Online**: When the donor gives donaiton directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.
 2. **Offline**: Receipt books are issued to collectors who collect donations. The receipt books along with donations are handed over to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.
 
-As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is generated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.    
+As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.    
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
@@ -56,6 +56,6 @@ _Department and Cost Center both should be selected if the scheme has to be visi
 #### Linking the donor
 1. Click on the LinkDonor button on the 'Show Donation' page.
 2. On the 'Link Donor' page, enter the details and click on update.
-#### Matching donor
+#### Matching the donor
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.
