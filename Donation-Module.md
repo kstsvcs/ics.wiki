@@ -38,5 +38,24 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 1. Login with a user with role DonationAdmin.
 2. Click on the Advanced tab and click on 'Scheme Master' under 'Master Data Management' in the left menu.
 3. Click on 'New Scheme' button on the menu bar.
-4. Enter the details and click on create. 
+4. Enter the details and click on create.   
 _Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._
+***
+## Accepting Donations by Donation Executive
+1. Login with a user with the role Donation Executive.
+2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
+3. Enter the details and create a donation record.
+4. On the DonationRecord list page, the donation record will be listed with member as the dummy donor (individual with role ACKDONOR).
+### Linking/Matching the Donor by Donation Admin
+1. Login with a user with role DonationAdmin.
+2. Click on the 'Donation Record' tab. The donation record entered by the donation executive will be listed in the grid.
+3. Select the donation record and click on the CreateDonationReceipt button. Donation will get created.
+4. Click on the Donation tab.
+5. Click on the 'Donation List' button on the menu bar.
+6. Select the donation created. Donation details will be displayed on the 'Show Donation' page.
+#### Linking the donor
+1. Click on the LinkDonor button on the 'Show Donation' page.
+2. On the 'Link Donor' page, enter the details and click on update.
+#### Matching donor
+1. Click on the MatchDonor button on the 'Show Donation' page.
+2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.
