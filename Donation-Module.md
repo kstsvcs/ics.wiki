@@ -41,8 +41,8 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 4. Enter the details and click on create.   
 _Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._
 ***
-## Accepting Donations by Donation Executive
-1. Login with a user with the role Donation Executive.
+## Accepting Donations
+1. Login with a user with the role Donation Executive (or Donation Admin).
 2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
 3. Enter the details and create a donation record.
 4. On the DonationRecord list page, the donation record will be listed with member as the dummy donor (individual with role ACKDONOR).
