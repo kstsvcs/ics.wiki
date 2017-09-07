@@ -100,6 +100,13 @@ b. Click on the ByIcsid button below the 'IndividualSeva List' grid, enter comma
 The Individuals will be displayed in the 'IndividualSeva List' grid.
 #### Export IndividualSeva List
 Select the seva from the Seva List grid and click on the Export button below the 'IndividualSeva List' grid.
+#### Send SMS
+1. Select the course, select the individuals and click on the SMS button.
+2. Enter text, cc if required and click on the send button on the dialog.
+3. Balance can be checked by clicking on the CheckBalance button on the dialog.
+#### Send Email 
+1. Select the course, select the individuals and and click on the Email button.
+2. Enter data in the fields and click on the send button on the dialog.
 ***
 ### Events
 1. Login with the login id assigned to the CongregationCounselor.
