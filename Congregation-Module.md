@@ -69,7 +69,20 @@ a. Click on the + button below the 'Individual List for Course' grid, enter the 
 b. Click on the ByIcsid button below the 'Individual List for Course' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
 c. Bulk Upload: Click on the 'Choose File' button below the 'Individual List for Course' grid, select the file and click UploadIndCourse button.   
 The Individuals will be displayed in the 'Individual List for Course' grid.
-#### 
+#### Send SMS
+1. Select the course, select the individuals and click on the SMS button.
+2. Enter text, cc if required and click on the send button on the dialog.
+3. Balance can be checked by clicking on the CheckBalance button on the dialog.
+#### Send Email 
+1. Select the course, select the individuals and and click on the Email button.
+2. Enter data in the fields and click on the send button on the dialog.
+#### Mark Absent
+Select the course, select the individuals and and click on the 'Mark Absent' button.
+#### Pay
+1. Select the course, select the individuals and and click on the Pay button.
+2. Enter details on the dialog and click on Submit button.
+#### Export
+Select the course and click on Export button.
 ***
 ### Events
 1. Login with the login id assigned to the CongregationCounselor.
