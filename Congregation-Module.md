@@ -84,6 +84,23 @@ Select the course, select the individuals and and click on the 'Mark Absent' but
 #### Export
 Select the course and click on Export button.
 ***
+### Seva
+1. Login with the login id assigned to the CongregationCounselor.
+2. Click on the Seva tab.
+3. Add, Update, Delete a seva using the buttons below the Seva List grid.
+4. Sevas can also be uploaded in bulk.
+Bulk Upload: Click on the 'Choose File' button below the 'IndividualSeva List' grid, select the file and click 'Upload Seva' button.   
+#### Export Seva List
+Select the seva from the Seva List grid and click on the Export button below the grid.
+#### Add Seva Individuals
+Select the seva from the Seva List grid   
+Individuals can be added in two ways:   
+a. Click on the + button below the 'IndividualSeva List' grid, enter the details on the dialog and click Submit.   
+b. Click on the ByIcsid button below the 'IndividualSeva List' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
+The Individuals will be displayed in the 'IndividualSeva List' grid.
+#### Export IndividualSeva List
+Select the seva from the Seva List grid and click on the Export button below the 'IndividualSeva List' grid.
+***
 ### Events
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Events tab.
