@@ -96,4 +96,4 @@ Select the Event Participants and click on the Abs button below the grid.
 #### Export Event Participant list
 Select the Event and click on the Export button.
 #### Details for the Event
-
+Details for the Event can be added, edited and deleted by selecting the event from the Event List grid and clicking on the add, edit and delete buttons below the 'Details for the Event' grid respectively.
