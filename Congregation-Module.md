@@ -5,10 +5,14 @@
 4. Click on the Individual tab. Type % in the LegalName search text box in the grid and press enter.
 5. From the list, select the individual whom you want to assign the counsellor role and click on the MarkAsCounselor button. The individual will be assigned the CongregationCounselor role and assigned a login id.
 
+***
+
 ### Viewing Counsellor
 1. Login with a user with the role CongregationCounselorAdmin.
 2. Click on the Devotees tab.
 3. Select a counsellor from the Counsellor list. The Counsellee list for the selected counsellor will be displayed in the grid below.
+
+***
 
 ### Assigning Counsellees to the Counsellor
 1. Login with the login id assigned to the CongregationCounselor.
@@ -20,19 +24,19 @@
 7. Select the counsellee from the DQ Pending List and click on the MatchRecord button.
 8. On the Match Results page, click on the matching individual.
 9. Now login as the CongregationCounselor. The counsellee will appear in the counsellee list.
-
+***
 ### Marking a counsellee as secretary
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the MarkAsSecretary button.
-
+***
 ### Marking a counsellee as donation coordinator
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the MarkAsDonationCoordinator button.
-
+***
 ### Updating Counsellee Information
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
