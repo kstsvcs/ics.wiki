@@ -58,8 +58,8 @@
 3. Add, Update, Delete an event using the buttons below the Events List grid.
 #### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
 
-Add Event Participants:
-4. Select the Event in the Events List grid.
+Add Event Participants:   
+4. Select the Event in the Events List grid.   
 5. a. ByIcsid: Click on the ByIcsid button below the Participants list for Event grid.
 	Enter comma separated ics ids in the text area on the dialog and click submit. Participants will be added in the grid.   
    b. ByRole: Click on the ByRole button below the Participants list for Event grid.
