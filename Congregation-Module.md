@@ -56,10 +56,25 @@
 2. Click on the Local Contacts tab.
 3. Add, Edit, Delete, Export and Upload local contacts using the buttons below the Contact List grid.
 ***
+### Course
+1. Login with the login id assigned to the CongregationCounselor.
+2. Click on the Course tab.
+3. Add, Update, Delete a course using the buttons below the Course List grid.
+#### Add Prerequisites for the course
+Select the course from the Course List grid and click on the PreReq button under the grid.
+#### Add Course Individuals
+Select the course from the Course List grid   
+Individuals can be added in three ways:   
+a. Click on the + button below the 'Individual List for Course' grid, enter the details on the dialog and click Submit.   
+b. Click on the ByIcsid button below the 'Individual List for Course' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
+c. Bulk Upload: Click on the 'Choose File' button below the 'Individual List for Course' grid, select the file and click UploadIndCourse button.   
+The Individuals will be displayed in the 'Individual List for Course' grid.
+#### 
+***
 ### Events
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Events tab.
-3. Add, Update, Delete an event using the buttons below the Events List grid.
+3. Add, Update, Delete an event using the buttons below the Event List grid.
 
 #### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
 
