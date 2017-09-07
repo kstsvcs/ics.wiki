@@ -27,3 +27,13 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department.   
     [Top&uarr;](#topics-covered)   
 ***
+## Creating a Cost Category and Cost Center
+1. Login with a user with role AccountsAdmin.
+2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.
+3. Click on 'New CostCategory' button and create a new cost category.
+4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.
+5. Fill in the details and create a cost center.
+***
+## Creating Scheme
+1. Login with a user with role AccountsAdmin.
+2. 
