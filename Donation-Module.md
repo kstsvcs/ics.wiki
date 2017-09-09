@@ -41,7 +41,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 ### FundsDepositor
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system
 ***
-Receipt Book Master
+## Receipt Book Master
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
 3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details and click on Create button.
