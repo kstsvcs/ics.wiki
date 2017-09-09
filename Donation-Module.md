@@ -29,7 +29,7 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 ***
 ## Roles and Rights
 ### Donation Admin
-Master data configuration, corrections in the donation, creating and linking donor, matching donor
+Master data configuration, corrections in the donation, creating and linking donor, matching donor, issuing receipt books
 ### Donation Manager
 Linking donation, matching donor
 ### Individual Admin (Data Clean)
@@ -40,6 +40,12 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 (Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)
 ### FundsDepositor
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system
+***
+Receipt Book Master
+1. Login as Donation Admin
+2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
+3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details and click on Create button.
+(Bulk donation entry is not possible if number of receipts on the receipt book > 25).
 ***
 ## Creating a Cost Category and Cost Center
 1. Login with a user with role AccountsAdmin.
