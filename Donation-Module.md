@@ -27,6 +27,20 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department.   
     [Top&uarr;](#topics-covered)   
 ***
+## Roles and Rights
+### Donation Admin
+Master data configuration, corrections in the donation, creating and linking donor, matching donor
+### Donation Manager
+Linking donation, matching donor
+### Individual Admin (Data Clean)
+Pending DQ, Create Individual, Merge Individuals
+### Receiver
+Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing
+### FundsReceiver
+(Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)
+### FundsDepositor
+(Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system
+***
 ## Creating a Cost Category and Cost Center
 1. Login with a user with role AccountsAdmin.
 2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.
