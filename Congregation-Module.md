@@ -1,3 +1,5 @@
+#### [Top](#top)ics covered
+[Purpose](#purpose)   
 ### Creating Counselor Admin and Marking an Individual as a Counsellor
 1. Login as ics admin and create two individuals.
 2. Go to role/gridlist page and assign the role CongregationCounselorAdmin to one individual.
