@@ -49,14 +49,14 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 (Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)
 ### FundsDepositor
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
-<div align="right"> [Top&uarr;](#topics-covered) </div>
+<div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Receipt Book Master](#receipt-book-master)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
 3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details and click on Create button.
 (Bulk donation entry is not possible if number of receipts on the receipt book > 25).   
-<div align="right"> [Top&uarr;](#topics-covered) </div>
+<div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
 1. Login with a user with role AccountsAdmin.
@@ -64,7 +64,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 3. Click on 'New CostCategory' button and create a new cost category.
 4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.
 5. Fill in the details and create a cost center.   
-<div align="right"> [Top&uarr;](#topics-covered) </div>
+<div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Creating Scheme](#creating-scheme)
 1. Login with a user with role DonationAdmin.
@@ -72,7 +72,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 3. Click on 'New Scheme' button on the menu bar.
 4. Enter the details and click on create.   
 _Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
-<div align="right"> [Top&uarr;](#topics-covered) </div>
+<div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)
 ### [Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)
@@ -94,4 +94,5 @@ When the donation executive receives a donation, he follows the following steps:
 2. On the 'Link Donor' page, enter the details and click on update.
 #### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
-2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.
+2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
