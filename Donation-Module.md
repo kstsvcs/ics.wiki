@@ -1,7 +1,12 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
-[Creating users for the Donation module](#creating-users-for-the-donation-module)
+[Creating users for the Donation module](#creating-users-for-the-donation-module)   
+[Roles and Rights](#roles-and-rights)   
+Receipt Book Master   
+Creating a Cost Category and Cost Center   
+Creating Scheme   
+Accepting Donations by Donation Executive
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
@@ -27,7 +32,7 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department.   
     [Top&uarr;](#topics-covered)   
 ***
-## Roles and Rights
+## [Roles and Rights](#roles-and-rights)
 ### Donation Admin
 Master data configuration, corrections in the donation, creating and linking donor, matching donor, issuing receipt books
 ### Donation Manager
