@@ -3,10 +3,14 @@
 [Accepting Donations](#accepting-donations)   
 [Creating users for the Donation module](#creating-users-for-the-donation-module)   
 [Roles and Rights](#roles-and-rights)   
-Receipt Book Master   
-Creating a Cost Category and Cost Center   
-Creating Scheme   
-Accepting Donations by Donation Executive
+[Receipt Book Master](#receipt-book-master)   
+[Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
+[Creating Scheme](#creating-scheme)   
+[Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)   
+--[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
+--[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
+----[Linking the Donor](#linking-the-donor)   
+----[Matching the Donor](#matching-the-donor)
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
@@ -46,43 +50,44 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 ### FundsDepositor
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system
 ***
-## Receipt Book Master
+## [Receipt Book Master](#receipt-book-master)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
 3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details and click on Create button.
 (Bulk donation entry is not possible if number of receipts on the receipt book > 25).
 ***
-## Creating a Cost Category and Cost Center
+## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
 1. Login with a user with role AccountsAdmin.
 2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.
 3. Click on 'New CostCategory' button and create a new cost category.
 4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.
 5. Fill in the details and create a cost center.
 ***
-## Creating Scheme
+## [Creating Scheme](#creating-scheme)
 1. Login with a user with role DonationAdmin.
 2. Click on the Advanced tab and click on 'Scheme Master' under 'Master Data Management' in the left menu.
 3. Click on 'New Scheme' button on the menu bar.
 4. Enter the details and click on create.   
 _Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._
 ***
-## Accepting Donations by Donation Executive
+## [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)
+### [Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)
 When the donation executive receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin).
 2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
 3. Enter the details and create a donation record.
 4. On the DonationRecord list page, the donation record will be listed with member as the dummy donor (individual with role ACKDONOR).
 5. The Donation Executive then goes to the Donation Admin who creates a donation receipt.
-### Creating donation receipt by Donation Admin
+### [Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)
 1. Login with a user with role DonationAdmin.
 2. Click on the 'Donation Record' tab. The donation record entered by the donation executive will be listed in the grid.
 3. Select the donation record and click on the CreateDonationReceipt button. Donation will get created.
 4. Click on the Donation tab.
 5. Click on the 'Donation List' button on the menu bar.
 6. Select the donation created. Donation details will be displayed on the 'Show Donation' page.
-#### Linking the donor
+#### [Linking the Donor](#linking-the-donor)
 1. Click on the LinkDonor button on the 'Show Donation' page.
 2. On the 'Link Donor' page, enter the details and click on update.
-#### Matching the donor
+#### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.
