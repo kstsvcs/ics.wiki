@@ -1,6 +1,7 @@
 #### [Top](#top)ics covered
-[Purpose](#purpose)   
-### Creating Counselor Admin and Marking an Individual as a Counsellor
+[Creating Counsellor Admin and Marking an Individual as a Counsellor](#creating-counsellor-admin-and-marking-an-individual-as-a-counsellor)   
+[Viewing Counsellor](#viewing-counsellor)   
+## [Creating Counsellor Admin and Marking an Individual as a Counsellor](#creating-counsellor-admin-and-marking-an-individual-as-a-counsellor)
 1. Login as ics admin and create two individuals.
 2. Go to role/gridlist page and assign the role CongregationCounselorAdmin to one individual.
 3. Login with the above user with the role CongregationCounselorAdmin.
@@ -9,7 +10,7 @@
 
 ***
 
-### Viewing Counsellor
+## [Viewing Counsellor](#viewing-counsellor)
 1. Login with a user with the role CongregationCounselorAdmin.
 2. Click on the Devotees tab.
 3. Select a counsellor from the Counsellor list. The Counsellee list for the selected counsellor will be displayed in the grid below.
