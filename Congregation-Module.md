@@ -14,9 +14,19 @@
 --[Send Email](#send-email)   
 --[Mark Absent](#mark-absent)   
 --[Pay](#pay)   
---[Export](#export)
+--[Export](#export)   
 [Seva](#seva)   
-[Events](#events)
+--[Export Seva List](#export-seva-list)   
+--[Add Seva Individuals](#add-seva-individuals)   
+--[Export IndividualSeva List](#export-individualSeva-list)   
+--[Send SMS](#send-sms)   
+--[Send Email](#send-email)   
+[Events](#events)   
+--[Add Event Participants](#add-event-participants)   
+--[SMS All](#sms-all)   
+--[Email All](#email-all)   
+--[SMS Selected Paritcipants](#sms-selected-paritcipants)   
+--[Email Selected Paritcipants](#email-selected-paritcipants)
 
 ## [Creating Counsellor Admin and Marking an Individual as a Counsellor](#creating-counsellor-admin-and-marking-an-individual-as-a-counsellor)
 1. Login as ics admin and create two individuals.
@@ -110,21 +120,21 @@ Select the course and click on Export button.
 3. Add, Update, Delete a seva using the buttons below the Seva List grid.
 4. Sevas can also be uploaded in bulk.
 Bulk Upload: Click on the 'Choose File' button below the 'IndividualSeva List' grid, select the file and click 'Upload Seva' button.   
-### Export Seva List
+### [Export Seva List](#export-seva-list)
 Select the seva from the Seva List grid and click on the Export button below the grid.
-### Add Seva Individuals
+### [Add Seva Individuals](#add-seva-individuals)
 Select the seva from the Seva List grid   
 Individuals can be added in two ways:   
 a. Click on the + button below the 'IndividualSeva List' grid, enter the details on the dialog and click Submit.   
 b. Click on the ByIcsid button below the 'IndividualSeva List' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
 The Individuals will be displayed in the 'IndividualSeva List' grid.
-### Export IndividualSeva List
+### [Export IndividualSeva List](#export-individualSeva-list)
 Select the seva from the Seva List grid and click on the Export button below the 'IndividualSeva List' grid.
-### Send SMS
+### [Send SMS](#send-sms)
 1. Select the course, select the individuals and click on the SMS button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
-### Send Email 
+### [Send Email](#send-email) 
 1. Select the course, select the individuals and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
 ***
@@ -135,7 +145,7 @@ Select the seva from the Seva List grid and click on the Export button below the
 
 #### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
 
-### Add Event Participants
+### [Add Event Participants](#add-event-participants)
 1. Select the Event in the Events List grid.   
 2. a. **ByIcsid**: Click on the ByIcsid button below the Participants list for Event grid.
 	Enter comma separated ics ids in the text area on the dialog and click submit. Participants will be added in the grid.   
@@ -144,21 +154,21 @@ Select the seva from the Seva List grid and click on the Export button below the
    c. **Invite all counsellees**: Click on the ByRole button below the Participants list for Event grid.
 	Check the 'Invite all councellees' check box on the dialog and click submit. Participants will be added in the grid. The participants not to be invited can be deleted from the grid.   
 
-### SMS All
+### [SMS All](#sms-all)
 1. Select the event and click on the SMS_ALL button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
 
-### Email All
+### [Email All](#email-all)
 1. Select the event and click on the Email_ALL button.
 2. Enter data in the fields and click on the send button on the dialog.
 
-### SMS Selected Paritcipants
+### [SMS Selected Paritcipants](#sms-selected-paritcipants)
 1. Select the event, select the participants and click on the SMS button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
 
-### Email Selected Paritcipants
+### [Email Selected Paritcipants](#email-selected-paritcipants)
 1. Select the event, select the participants and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
 
