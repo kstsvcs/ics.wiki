@@ -126,7 +126,7 @@ Select the seva from the Seva List grid and click on the Export button below the
 2. Click on the Events tab.
 3. Add, Update, Delete an event using the buttons below the Event List grid.
 
-### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
+#### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
 
 ### Add Event Participants
 1. Select the Event in the Events List grid.   
