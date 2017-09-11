@@ -26,8 +26,15 @@
 --[SMS All](#sms-all)   
 --[Email All](#email-all)   
 --[SMS Selected Paritcipants](#sms-selected-paritcipants)   
---[Email Selected Paritcipants](#email-selected-paritcipants)
-
+--[Email Selected Paritcipants](#email-selected-paritcipants)   
+--[Mark Invited](#mark-invited)   
+--[Mark Confirmed](#mark-confirmed)   
+--[Mark Apologies](#mark-apologies)   
+--[Mark Attended](#mark-attended)   
+--[Mark Absent](#mark-absent)   
+--[Update Comments](#update-comments)   
+--[Export Event Participant list](#export-event-participant-list)   
+--[Event Details](#event-details)
 ## [Creating Counsellor Admin and Marking an Individual as a Counsellor](#creating-counsellor-admin-and-marking-an-individual-as-a-counsellor)
 1. Login as ics admin and create two individuals.
 2. Go to role/gridlist page and assign the role CongregationCounselorAdmin to one individual.
@@ -172,27 +179,27 @@ Select the seva from the Seva List grid and click on the Export button below the
 1. Select the event, select the participants and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
 
-### Mark Invited
+### [Mark Invited](#mark-invited)
 Select the Event Participants and click on the Inv button below the grid.
 
-### Mark Confirmed
+### [Mark Confirmed](#mark-confirmed)
 Select the Event Participants and click on the Conf button below the grid.
 
-### Mark Apologies
+### [Mark Apologies](#mark-apologies)
 Select the Event Participants and click on the Apo button below the grid.
 
-### Mark Attended
+### [Mark Attended](#mark-attended)
 Select the Event Participants and click on the Att button below the grid.
 
-### Mark Absent
+### [Mark Absent](#mark-absent)
 Select the Event Participants and click on the Abs button below the grid.
 
-### Update Comments
+### [Update Comments](#update-comments)
 1. Select the Event Participants and click on the Comm button below the grid.
 2. Enter comment on the dialog and click submit.
 
-### Export Event Participant list
+### [Export Event Participant list](#export-event-participant-list)
 Select the Event and click on the Export button.
 
-#### Details for the Event
+### [Event Details](#event-details)
 Details for the Event can be added, edited and deleted by selecting the event from the Event List grid and clicking on the add, edit and delete buttons below the 'Details for the Event' grid respectively.
