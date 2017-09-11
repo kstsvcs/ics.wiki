@@ -8,6 +8,13 @@
 [Deleting a Counsellee](#deleting-a-counsellee)   
 [Local Contacts](#local-contacts)   
 [Course](#course)   
+--[Add Prerequisites for the course](#add-prerequisites-for-the-course)   
+--[Add Course Individuals](#add-course-individuals)   
+--[Send SMS](#send-sms)   
+--[Send Email](#send-email)   
+--[Mark Absent](#mark-absent)   
+--[Pay](#pay)   
+--[Export](#export)
 [Seva](#seva)   
 [Events](#events)
 
@@ -73,28 +80,28 @@
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Course tab.
 3. Add, Update, Delete a course using the buttons below the Course List grid.
-### Add Prerequisites for the course
+### [Add Prerequisites for the course](#add-prerequisites-for-the-course)
 Select the course from the Course List grid and click on the PreReq button under the grid.
-### Add Course Individuals
+### [Add Course Individuals](#add-course-individuals)
 Select the course from the Course List grid   
 Individuals can be added in three ways:   
 a. Click on the + button below the 'Individual List for Course' grid, enter the details on the dialog and click Submit.   
 b. Click on the ByIcsid button below the 'Individual List for Course' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
 c. Bulk Upload: Click on the 'Choose File' button below the 'Individual List for Course' grid, select the file and click UploadIndCourse button.   
 The Individuals will be displayed in the 'Individual List for Course' grid.
-### Send SMS
+### [Send SMS](#send-sms)
 1. Select the course, select the individuals and click on the SMS button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
-### Send Email 
+### [Send Email](#send-email) 
 1. Select the course, select the individuals and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
-### Mark Absent
+### [Mark Absent](#mark-absent)
 Select the course, select the individuals and and click on the 'Mark Absent' button.
-### Pay
+### [Pay](#pay)
 1. Select the course, select the individuals and and click on the Pay button.
 2. Enter details on the dialog and click on Submit button.
-### Export
+### [Export](#export)
 Select the course and click on Export button.
 ***
 ## [Seva](#seva)
