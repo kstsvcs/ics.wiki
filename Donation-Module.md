@@ -10,7 +10,9 @@
 --[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
 --[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
 ----[Linking the Donor](#linking-the-donor)   
-----[Matching the Donor](#matching-the-donor)
+----[Matching the Donor](#matching-the-donor)   
+[Accepting Donations by Users Other Than Donation Executive](#accepting-donations-by-users-other-than-donation-executive)   
+--[Bulk Donations](#bulk-donations)   
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
@@ -95,4 +97,19 @@ When the donation executive receives a donation, he follows the following steps:
 #### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Accepting Donations by Users Other Than Donation Executive](#accepting-donations-by-users-other-than-donation-executive)   
+(For ex. Receiver)
+1. Login as Receiver
+2. Click on Donation tab. Donation Entry page will be displayed.
+3. Enter the details and click on Create.   
+    [Top&uarr;](#topics-covered)   
+### [Bulk Donations](#bulk-donations)
+1. Login as Receiver
+2. Click on Donation tab. Donation Entry page will be displayed.
+3. Click on the 'Bulk Donation' button on the menu bar.
+4. Enter the receipt book and click on Next.
+5. Enter the details and click on Create.   
+_Bulk donations should not be created for receipt books with number of receipts > 25 as maximum 25 entries can be created through this page._   
     [Top&uarr;](#topics-covered)   
