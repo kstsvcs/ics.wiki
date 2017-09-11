@@ -41,7 +41,7 @@
 3. Login with the above user with the role CongregationCounselorAdmin.
 4. Click on the Individual tab. Type % in the LegalName search text box in the grid and press enter.
 5. From the list, select the individual whom you want to assign the counsellor role and click on the MarkAsCounselor button. The individual will be assigned the CongregationCounselor role and assigned a login id.
-
+    <div align="right"> [Top&uarr;](#top) </div>
 ***
 
 ## [Viewing Counsellor](#viewing-counsellor)
