@@ -1,6 +1,16 @@
 #### [Top](#top)ics covered
 [Creating Counsellor Admin and Marking an Individual as a Counsellor](#creating-counsellor-admin-and-marking-an-individual-as-a-counsellor)   
 [Viewing Counsellor](#viewing-counsellor)   
+[Assigning Counsellees to the Counsellor](#assigning-counsellees-to-the-counsellor)   
+[Marking a Counsellee as Secretary](#marking-a-counsellee-as-secretary)   
+[Marking a Counsellee as Donation Coordinator](#marking-a-counsellee-as-donation-coordinator)   
+[Updating Counsellee Information](#updating-counsellee-information)   
+[Deleting a Counsellee](#deleting-a-counsellee)   
+[Local Contacts](#local-contacts)   
+[Course](#course)   
+[Seva](#seva)   
+[Events](#events)
+
 ## [Creating Counsellor Admin and Marking an Individual as a Counsellor](#creating-counsellor-admin-and-marking-an-individual-as-a-counsellor)
 1. Login as ics admin and create two individuals.
 2. Go to role/gridlist page and assign the role CongregationCounselorAdmin to one individual.
@@ -17,7 +27,7 @@
 
 ***
 
-### Assigning Counsellees to the Counsellor
+## [Assigning Counsellees to the Counsellor](#assigning-counsellees-to-the-counsellor)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Add New Counsellee button in the menu bar.
 3. On the next page, enter the required details and click on the Add button.
@@ -28,97 +38,97 @@
 8. On the Match Results page, click on the matching individual.
 9. Now login as the CongregationCounselor. The counsellee will appear in the counsellee list.
 ***
-### Marking a counsellee as secretary
+## [Marking a Counsellee as Secretary](#marking-a-counsellee-as-secretary)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the MarkAsSecretary button.
 ***
-### Marking a counsellee as donation coordinator
+## [Marking a Counsellee as Donation Coordinator](#marking-a-counsellee-as-donation-coordinator)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the MarkAsDonationCoordinator button.
 ***
-### Updating Counsellee Information
+## [Updating Counsellee Information](#updating-counsellee-information)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the CounselleeInfo button.
 5. Update the information of the selected counsellee and click on the Update button on the Counsellee Info dialog.
 ***
-### Deleting a Counsellee
+## [Deleting a Counsellee](#deleting-a-counsellee)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the Delete Counsellee button.
 5. Select the Reason on the Delete Counsellee dialog and click on the Delete button.
 ***
-### Local Contacts
+## [Local Contacts](#local-contacts)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Local Contacts tab.
 3. Add, Edit, Delete, Export and Upload local contacts using the buttons below the Contact List grid.
 ***
-### Course
+## [Course](#course)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Course tab.
 3. Add, Update, Delete a course using the buttons below the Course List grid.
-#### Add Prerequisites for the course
+### Add Prerequisites for the course
 Select the course from the Course List grid and click on the PreReq button under the grid.
-#### Add Course Individuals
+### Add Course Individuals
 Select the course from the Course List grid   
 Individuals can be added in three ways:   
 a. Click on the + button below the 'Individual List for Course' grid, enter the details on the dialog and click Submit.   
 b. Click on the ByIcsid button below the 'Individual List for Course' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
 c. Bulk Upload: Click on the 'Choose File' button below the 'Individual List for Course' grid, select the file and click UploadIndCourse button.   
 The Individuals will be displayed in the 'Individual List for Course' grid.
-#### Send SMS
+### Send SMS
 1. Select the course, select the individuals and click on the SMS button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
-#### Send Email 
+### Send Email 
 1. Select the course, select the individuals and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
-#### Mark Absent
+### Mark Absent
 Select the course, select the individuals and and click on the 'Mark Absent' button.
-#### Pay
+### Pay
 1. Select the course, select the individuals and and click on the Pay button.
 2. Enter details on the dialog and click on Submit button.
-#### Export
+### Export
 Select the course and click on Export button.
 ***
-### Seva
+## [Seva](#seva)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Seva tab.
 3. Add, Update, Delete a seva using the buttons below the Seva List grid.
 4. Sevas can also be uploaded in bulk.
 Bulk Upload: Click on the 'Choose File' button below the 'IndividualSeva List' grid, select the file and click 'Upload Seva' button.   
-#### Export Seva List
+### Export Seva List
 Select the seva from the Seva List grid and click on the Export button below the grid.
-#### Add Seva Individuals
+### Add Seva Individuals
 Select the seva from the Seva List grid   
 Individuals can be added in two ways:   
 a. Click on the + button below the 'IndividualSeva List' grid, enter the details on the dialog and click Submit.   
 b. Click on the ByIcsid button below the 'IndividualSeva List' grid, enter comma separated ics ids in the text area on the dialog and click Submit.   
 The Individuals will be displayed in the 'IndividualSeva List' grid.
-#### Export IndividualSeva List
+### Export IndividualSeva List
 Select the seva from the Seva List grid and click on the Export button below the 'IndividualSeva List' grid.
-#### Send SMS
+### Send SMS
 1. Select the course, select the individuals and click on the SMS button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
-#### Send Email 
+### Send Email 
 1. Select the course, select the individuals and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
 ***
-### Events
+## [Events](#events)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Events tab.
 3. Add, Update, Delete an event using the buttons below the Event List grid.
 
-#### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
+### Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.
 
-#### Add Event Participants
+### Add Event Participants
 1. Select the Event in the Events List grid.   
 2. a. **ByIcsid**: Click on the ByIcsid button below the Participants list for Event grid.
 	Enter comma separated ics ids in the text area on the dialog and click submit. Participants will be added in the grid.   
@@ -127,44 +137,44 @@ Select the seva from the Seva List grid and click on the Export button below the
    c. **Invite all counsellees**: Click on the ByRole button below the Participants list for Event grid.
 	Check the 'Invite all councellees' check box on the dialog and click submit. Participants will be added in the grid. The participants not to be invited can be deleted from the grid.   
 
-#### SMS All
+### SMS All
 1. Select the event and click on the SMS_ALL button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
 
-#### Email All
+### Email All
 1. Select the event and click on the Email_ALL button.
 2. Enter data in the fields and click on the send button on the dialog.
 
-#### SMS Selected Paritcipants
+### SMS Selected Paritcipants
 1. Select the event, select the participants and click on the SMS button.
 2. Enter text, cc if required and click on the send button on the dialog.
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
 
-#### Email Selected Paritcipants
+### Email Selected Paritcipants
 1. Select the event, select the participants and and click on the Email button.
 2. Enter data in the fields and click on the send button on the dialog.
 
-#### Mark Invited
+### Mark Invited
 Select the Event Participants and click on the Inv button below the grid.
 
-#### Mark Confirmed
+### Mark Confirmed
 Select the Event Participants and click on the Conf button below the grid.
 
-#### Mark Apologies
+### Mark Apologies
 Select the Event Participants and click on the Apo button below the grid.
 
-#### Mark Attended
+### Mark Attended
 Select the Event Participants and click on the Att button below the grid.
 
-#### Mark Absent
+### Mark Absent
 Select the Event Participants and click on the Abs button below the grid.
 
-#### Update Comments
+### Update Comments
 1. Select the Event Participants and click on the Comm button below the grid.
 2. Enter comment on the dialog and click submit.
 
-#### Export Event Participant list
+### Export Event Participant list
 Select the Event and click on the Export button.
 
 #### Details for the Event
