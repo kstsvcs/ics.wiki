@@ -38,7 +38,7 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 ***
 ## [Roles and Rights](#roles-and-rights)
 ### Donation Admin
-Master data configuration, corrections in the donation, creating and linking donor, matching donor, issuing receipt books
+Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books
 ### Donation Manager
 Linking donation, matching donor
 ### Individual Admin (Data Clean)
