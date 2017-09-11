@@ -43,14 +43,12 @@
 5. From the list, select the individual whom you want to assign the counsellor role and click on the MarkAsCounselor button. The individual will be assigned the CongregationCounselor role and assigned a login id.    
 [Top&uarr;](#top)
 ***
-
 ## [Viewing Counsellor](#viewing-counsellor)
 1. Login with a user with the role CongregationCounselorAdmin.
 2. Click on the Devotees tab.
-3. Select a counsellor from the Counsellor list. The Counsellee list for the selected counsellor will be displayed in the grid below.
-
+3. Select a counsellor from the Counsellor list. The Counsellee list for the selected counsellor will be displayed in the grid below.   
+[Top&uarr;](#top)
 ***
-
 ## [Assigning Counsellees to the Counsellor](#assigning-counsellees-to-the-counsellor)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Add New Counsellee button in the menu bar.
@@ -60,38 +58,44 @@
 6. Click on the Pending DQ tab.
 7. Select the counsellee from the DQ Pending List and click on the MatchRecord button.
 8. On the Match Results page, click on the matching individual.
-9. Now login as the CongregationCounselor. The counsellee will appear in the counsellee list.
+9. Now login as the CongregationCounselor. The counsellee will appear in the counsellee list.   
+[Top&uarr;](#top)
 ***
 ## [Marking a Counsellee as Secretary](#marking-a-counsellee-as-secretary)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
-4. Click on the MarkAsSecretary button.
+4. Click on the MarkAsSecretary button.   
+[Top&uarr;](#top)
 ***
 ## [Marking a Counsellee as Donation Coordinator](#marking-a-counsellee-as-donation-coordinator)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
-4. Click on the MarkAsDonationCoordinator button.
+4. Click on the MarkAsDonationCoordinator button.   
+[Top&uarr;](#top)
 ***
 ## [Updating Counsellee Information](#updating-counsellee-information)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the CounselleeInfo button.
-5. Update the information of the selected counsellee and click on the Update button on the Counsellee Info dialog.
+5. Update the information of the selected counsellee and click on the Update button on the Counsellee Info dialog.   
+[Top&uarr;](#top)
 ***
 ## [Deleting a Counsellee](#deleting-a-counsellee)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Counsellee Management tab.
 3. Select a counsellee from the counsellee list.
 4. Click on the Delete Counsellee button.
-5. Select the Reason on the Delete Counsellee dialog and click on the Delete button.
+5. Select the Reason on the Delete Counsellee dialog and click on the Delete button.   
+[Top&uarr;](#top)
 ***
 ## [Local Contacts](#local-contacts)
 1. Login with the login id assigned to the CongregationCounselor.
 2. Click on the Local Contacts tab.
-3. Add, Edit, Delete, Export and Upload local contacts using the buttons below the Contact List grid.
+3. Add, Edit, Delete, Export and Upload local contacts using the buttons below the Contact List grid.   
+[Top&uarr;](#top)
 ***
 ## [Course](#course)
 1. Login with the login id assigned to the CongregationCounselor.
@@ -119,7 +123,8 @@ Select the course, select the individuals and and click on the 'Mark Absent' but
 1. Select the course, select the individuals and and click on the Pay button.
 2. Enter details on the dialog and click on Submit button.
 ### [Export](#export)
-Select the course and click on Export button.
+Select the course and click on Export button.   
+[Top&uarr;](#top)
 ***
 ## [Seva](#seva)
 1. Login with the login id assigned to the CongregationCounselor.
@@ -143,7 +148,8 @@ Select the seva from the Seva List grid and click on the Export button below the
 3. Balance can be checked by clicking on the CheckBalance button on the dialog.
 ### [Send Email](#send-email) 
 1. Select the course, select the individuals and and click on the Email button.
-2. Enter data in the fields and click on the send button on the dialog.
+2. Enter data in the fields and click on the send button on the dialog.   
+[Top&uarr;](#top)
 ***
 ## [Events](#events)
 1. Login with the login id assigned to the CongregationCounselor.
@@ -202,4 +208,5 @@ Select the Event Participants and click on the Abs button below the grid.
 Select the Event and click on the Export button.
 
 ### [Event Details](#event-details)
-Details for the Event can be added, edited and deleted by selecting the event from the Event List grid and clicking on the add, edit and delete buttons below the 'Details for the Event' grid respectively.
+Details for the Event can be added, edited and deleted by selecting the event from the Event List grid and clicking on the add, edit and delete buttons below the 'Details for the Event' grid respectively.   
+[Top&uarr;](#top)
