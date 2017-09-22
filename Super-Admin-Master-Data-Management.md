@@ -9,3 +9,10 @@ City
 State
 Country
 Occupation
+
+
+BY FINANCE ADMIN
+Sale of Books 
+==============
+This donation type is configured for schemes via ExpenseManagement Dashboard -> ConfigDonationCollectionType
+http://localhost:8080/ics/project/setCollectionTypeToScheme 
