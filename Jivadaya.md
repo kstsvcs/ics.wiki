@@ -13,7 +13,7 @@ If challan is not settled within 30 days, an email and sms is sent to the counse
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
 
 ***
-##Campaign management   
+## Campaign management   
 CRU(D?) operations for campaign can be done from the Campaign Management tab.   
 1. Create a campaign.   
 2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, enter the name of the campaign and save. The challan will be added to the campaign in the Campaign Management tab.   
