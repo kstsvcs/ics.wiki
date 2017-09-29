@@ -23,3 +23,12 @@ CRU(D?) operations for campaign can be done from the Campaign Management tab.
 1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
 2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.
 ***
+## Challan Management
+Expenses gridlist is removed and Donation Record gridlist is added.
+***
+## Order Management
+New book order - distributor can now be searched on contact number also.
+***
+## Reports
+FollowUp Report added.
+***
