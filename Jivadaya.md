@@ -49,5 +49,6 @@ Expenses gridlist is removed and Donation Record gridlist is added.
 New book order - distributor can now be searched on contact number also.
 ***
 ## Reports
-FollowUp Report added.
+FollowUp Report added.   
+BookScore Report added.
 ***
