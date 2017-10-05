@@ -35,7 +35,7 @@ If challan is not settled within 40 days, an email and sms is sent to the Jivada
 ## Campaign management   
 CRU(D?) operations for campaign can be done from the Campaign Management tab.   
 1. Create a campaign.   
-2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, enter the name of the campaign and save. The challan will be added to the campaign in the Campaign Management tab.   
+2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, enter the category of the campaign followed by space followed by fromDate of the campaign in dd-MM-yyyy format. For ex., if the category of the campaign is 'MSF' and fromDate is 11th Oct 2017, then in the category field of the challan enter 'MSF 11-10-2017' and save. The challan will be added to the campaign in the Campaign Management tab.   
 3. Selecting the challan will display the expenses of the challan in the Expenses grid.
 ***
 ## Send Challan
