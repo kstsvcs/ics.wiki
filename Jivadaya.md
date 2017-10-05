@@ -13,8 +13,9 @@ relationship_group
 6. Login with username icsadmin.   
 7. Go to IcsUser and create an individual.   
 8. Go to role/gridlist page and assign the role JDADMIN to the created individual.   
-9. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
-10. Login with the loginid of the individual to whom JDADMIN role is assigned.   
+9. Go to IcsUser and create an individual with legal name 'Jivadaya Collection'.   
+10. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
+11. Login with the loginid of the individual to whom JDADMIN role is assigned.   
 ***
 ## New Supplier
 When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
