@@ -1,0 +1,1 @@
+1. Jivadaya Module: Remove the tabs Scores, Dashboard and Search?
