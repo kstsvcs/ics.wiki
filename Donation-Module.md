@@ -74,7 +74,7 @@ insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator
 ### [Creating Default Collector](#creating-default-collector)
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.
-
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Receipt Book Master](#receipt-book-master)
 1. Login as Donation Admin
