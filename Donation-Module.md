@@ -5,7 +5,8 @@
 [Roles and Rights](#roles-and-rights)   
 [Configuration](#configuration)   
 --[Creating Dummy Receipt](#creating-dummy-receipt)   
---[Creating Dummy Donor](#creating-dummy-donor)   
+--[Creating Dummy Donor for Donation](#creating-dummy-donor-for-donation)   
+--[Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)   
 --[Creating Default Collector](#creating-default-collector)   
 [Receipt Book Master](#receipt-book-master)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
@@ -62,11 +63,14 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 Execute the following scripts in the database:   
 insert into receipt_book (book_serial_number, starting_receipt_number, num_pages, creator, updator) values(-1, -1, -1, 'System', 'System');   
 insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System');   
-### [Creating Dummy Donor](#creating-dummy-donor)   
+### [Creating Dummy Donor for Donation](#creating-dummy-donor-for-donation)   
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create an individual.
 3. Go to role/gridlist page.
 4. Select the role ACKDONOR and assign the individual created in #2.   
+### [Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)
+1. Login as icsadmin.   
+2. Advanced tab -> icsUser -> New Individual -> Create an individua with the name 'Dummy Donor for daily transactions'.
 ### [Creating Default Collector](#creating-default-collector)
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.
