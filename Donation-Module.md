@@ -35,7 +35,11 @@ As the donations are entered in Donation table, EDTR (E Daily Transaction Report
 ### Donation Admin
 Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books
 ### Donation Manager
-Linking donation, matching donor
+Linking donation, matching donor   
+### Donation Executive   
+Creating Donation Records for their department
+### PatronCare
+Creating Donation Records for any department, can have team, can maintain contacts
 ### Individual Admin (Data Clean)
 Pending DQ, Create Individual, Merge Individuals
 ### Receiver
