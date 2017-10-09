@@ -1,21 +1,10 @@
-## Application Setup and Jivadaya Configuration
-1. Create a new blank database.    
-2. Enter the database details in conf/Datasource.groovy at appropriate location.   
-3. Run the server.   
-4. Populate the following tables:   
-ics_role   
-payment_mode   
-relation   
-requestmap   
-role   
-relationship_group   
-5. Execute MasterReport.sql.   
-6. Login with username icsadmin.   
-7. Go to IcsUser and create an individual.   
-8. Go to role/gridlist page and assign the role JDADMIN to the created individual.   
-9. Go to IcsUser and create an individual with legal name 'Jivadaya Collection'.   
-10. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
-11. Login with the loginid of the individual to whom JDADMIN role is assigned.   
+## Jivadaya Configuration
+1. Setup the application.    
+2. Go to IcsUser and create an individual.   
+3. Go to role/gridlist page and assign the role JDADMIN to the created individual.   
+4. Go to IcsUser and create an individual with legal name 'Jivadaya Collection'.   
+5. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
+6. Login with the loginid of the individual to whom JDADMIN role is assigned.   
 ***
 ## New Supplier
 When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
