@@ -73,7 +73,7 @@ insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator
 2. Advanced tab -> icsUser -> New Individual -> Create an individua with the name 'Dummy Donor for daily transactions'.
 ### [Creating Default Collector](#creating-default-collector)
 1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.
+2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.   
     [Top&uarr;](#topics-covered)     
 ***
 ## [Receipt Book Master](#receipt-book-master)
