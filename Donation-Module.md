@@ -1,7 +1,6 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
-[Creating users for the Donation module](#creating-users-for-the-donation-module)   
 [Roles and Rights](#roles-and-rights)   
 [Configuration](#configuration)   
 --[Creating Dummy Receipt](#creating-dummy-receipt)   
@@ -11,6 +10,7 @@
 [Receipt Book Master](#receipt-book-master)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
+[Creating users for the Donation module](#creating-users-for-the-donation-module)   
 [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)   
 --[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
 --[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
@@ -31,18 +31,6 @@ As the donations are entered in Donation table, EDTR (E Daily Transaction Report
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
-## [Creating users for the Donation module](#creating-users-for-the-donation-module)
-1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
--- mark the Pune centre as MainCentre<br>
-update centre set type='MainCentre' where name='Pune'; 
-2. Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. <br>
-insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
-3. Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
-4. To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role   as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
-5. Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver' and a department.
-6. Similarly create three more individuals and assign them to the roles 'DonationManager', 'FundsREceiver' and 'FundsDepositer' respectively and also the department.   
-    [Top&uarr;](#topics-covered)   
-***
 ## [Roles and Rights](#roles-and-rights)
 ### Donation Admin
 Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books
@@ -97,6 +85,18 @@ insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator
 3. Click on 'New Scheme' button on the menu bar.
 4. Enter the details and click on create.   
 _Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
+    [Top&uarr;](#topics-covered)   
+***
+## [Creating users for the Donation module](#creating-users-for-the-donation-module)
+1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
+-- mark the Pune centre as MainCentre<br>
+update centre set type='MainCentre' where name='Pune'; 
+2. Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. <br>
+insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';
+3. Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.
+4. To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
+5. Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver' and a department.
+6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively and assign department to the individual with the role 'Donation Executive'.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)
