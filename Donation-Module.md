@@ -63,7 +63,7 @@ insert into receipt_book (book_serial_number, starting_receipt_number, num_pages
 insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System');   
 ### [Creating Dummy Donor](#creating-dummy-donor)   
 1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create individual.
+2. Advanced tab -> icsUser -> New Individual -> Create an individual.
 3. Go to role/gridlist page.
 4. Select the role ACKDONOR and assign the individual created in #2.
 ***
