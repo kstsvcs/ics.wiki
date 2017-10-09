@@ -6,6 +6,7 @@
 [Configuration](#configuration)   
 --[Creating Dummy Receipt](#creating-dummy-receipt)   
 --[Creating Dummy Donor](#creating-dummy-donor)   
+--[Creating Default Collector](#creating-default-collector)   
 [Receipt Book Master](#receipt-book-master)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
