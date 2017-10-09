@@ -58,10 +58,9 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 ***
 ## [Configuration](#configuration)   
 ### [Creating Dummy Receipt](#creating-dummy-receipt)
-This is a part of configuring the donation module.   
 Execute the following scripts in the database:   
-insert into receipt_book (book_serial_number, starting_receipt_number, num_pages, creator, updator) values(-1, -1, -1, 'System', 'System')   
-insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System')   
+insert into receipt_book (book_serial_number, starting_receipt_number, num_pages, creator, updator) values(-1, -1, -1, 'System', 'System');   
+insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System');   
 ### [Creating Dummy Donor](#creating-dummy-donor)   
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create individual.
