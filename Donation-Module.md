@@ -65,7 +65,11 @@ insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create an individual.
 3. Go to role/gridlist page.
-4. Select the role ACKDONOR and assign the individual created in #2.
+4. Select the role ACKDONOR and assign the individual created in #2.   
+### [Creating Default Collector](#creating-default-collector)
+1. Login as icsadmin.   
+2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.
+
 ***
 ## [Receipt Book Master](#receipt-book-master)
 1. Login as Donation Admin
