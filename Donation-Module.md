@@ -2,14 +2,14 @@
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
 [Roles and Rights](#roles-and-rights)   
+[Receipt Book Master](#receipt-book-master)   
+[Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
+[Creating Scheme](#creating-scheme)   
 [Configuration](#configuration)   
 --[Creating Dummy Receipt](#creating-dummy-receipt)   
 --[Creating Dummy Donor for Service Center](#creating-dummy-donor-for-service-center)   
 --[Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)   
 --[Creating Default Collector](#creating-default-collector)   
-[Receipt Book Master](#receipt-book-master)   
-[Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
-[Creating Scheme](#creating-scheme)   
 [Creating users for the Donation module](#creating-users-for-the-donation-module)   
 [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)   
 --[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
@@ -50,24 +50,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
-## [Configuration](#configuration)   
-### [Creating Dummy Receipt](#creating-dummy-receipt)
-Execute the following scripts in the database:   
-insert into receipt_book (book_serial_number, starting_receipt_number, num_pages, creator, updator) values(-1, -1, -1, 'System', 'System');   
-insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System');   
-### [Creating Dummy Donor for Service Center](#creating-dummy-donor-for-service-center)   
-1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individual.
-3. Go to role/gridlist page.
-4. Select the role ACKDONOR and assign the individual created in #2.   
-### [Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)
-1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individua with the name 'Dummy Donor for daily transactions'.
-### [Creating Default Collector](#creating-default-collector)
-1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.   
-    [Top&uarr;](#topics-covered)     
-***
+
 ## [Receipt Book Master](#receipt-book-master)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
@@ -90,6 +73,25 @@ insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator
 4. Enter the details and click on create.   
 _Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
     [Top&uarr;](#topics-covered)   
+***
+## [Configuration](#configuration)   
+### [Creating Dummy Receipt](#creating-dummy-receipt)
+Execute the following scripts in the database:   
+insert into receipt_book (book_serial_number, starting_receipt_number, num_pages, creator, updator) values(-1, -1, -1, 'System', 'System');   
+insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System');   
+### [Creating Dummy Donor for Service Center](#creating-dummy-donor-for-service-center)   
+If cost center is a service center:   
+1. Login as icsadmin.   
+2. Advanced tab -> icsUser -> New Individual -> Create an individual.
+3. Go to role/gridlist page.
+4. Select the role ACKDONOR and assign the individual created in #2.   
+### [Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)
+1. Login as icsadmin.   
+2. Advanced tab -> icsUser -> New Individual -> Create an individua with the name 'Dummy Donor for daily transactions'.
+### [Creating Default Collector](#creating-default-collector)
+1. Login as icsadmin.   
+2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.   
+    [Top&uarr;](#topics-covered)     
 ***
 ## [Creating users for the Donation module](#creating-users-for-the-donation-module)
 1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
