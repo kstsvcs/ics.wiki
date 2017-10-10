@@ -84,10 +84,10 @@ If cost center is a service center:
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create an individual.
 3. Go to role/gridlist page.
-4. Select the role ACKDONOR and assign the individual created in #2.   
+4. Select the role ACKDONOR and assign the individual created in #2 and the department for which donation record is to be created.   
 ### [Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)
 1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individua with the name 'Dummy Donor for daily transactions'.
+2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'Dummy Donor for daily transactions'.
 ### [Creating Default Collector](#creating-default-collector)
 1. Login as icsadmin.   
 2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.   
