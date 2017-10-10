@@ -64,6 +64,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 3. Click on 'New CostCategory' button and create a new cost category.
 4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.
 5. Fill in the details and create a cost center.   
+Department and Scheme with the same name as newly created cost center will also be created automatically.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Scheme](#creating-scheme)
