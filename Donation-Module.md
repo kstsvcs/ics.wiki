@@ -16,7 +16,8 @@
 --[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
 ----[Linking the Donor](#linking-the-donor)   
 ----[Matching the Donor](#matching-the-donor)   
-[Accepting Donations by Users Other Than Donation Executive](#accepting-donations-by-users-other-than-donation-executive)   
+[Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
+[Accepting Donations by Other Users](#accepting-donations-by-other-users)   
 --[Bulk Donations](#bulk-donations)   
 ## [Purpose](#purpose) 
 To receive Laxmi   
@@ -129,7 +130,10 @@ When the donation executive receives a donation, he follows the following steps:
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Accepting Donations by Users Other Than Donation Executive](#accepting-donations-by-users-other-than-donation-executive)   
+## [Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
+Login with the role PatronCare and follow the steps for [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)
+***
+## [Accepting Donations by Other Users](#accepting-donations-by-other-users)   
 (For ex. Receiver)
 1. Login as Receiver
 2. Click on Donation tab. Donation Entry page will be displayed.
