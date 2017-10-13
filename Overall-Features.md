@@ -1,8 +1,14 @@
-## Individual Module
+#### [Top](#top)ics covered   
+[Individual Module](individual-module)   
+[Donation Module](donation-module)   
+[Jivadaya Module](jivadaya-module)   
+
+## [Individual Module](individual-module)
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
-Creating, Updating and Merging Individuals is facilitated through ICS.
+Creating, Updating and Merging Individuals is facilitated through ICS.   
+[Top&uarr;](#top)   
 ***
-## Donation Module
+## [Donation Module](donation-module)
 Donations can be entered in the system by the receiver in the seva office, patron care devotees, donation executives, donation managers.   
    
 **Donations can be accepted in two ways**   
@@ -14,8 +20,9 @@ Donations can be entered in the system by the receiver in the seva office, patro
 As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. If it is rejected then the receiver marks it as 'PENDING' and tallies the entries. The Funds Depositor deposits the cash and cheques in the bank.   
    
 Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
+[Top&uarr;](#top)   
 ***
-## Jivadaya Module
+## [Jivadaya Module](jivadaya-module)
 1. Individuals can be searched and viewed from the Individual tab.    
 2. Books and stock can be added from the Book Master tab.   
 3. Inward Entry tab offers the facility to make entries of the invoice of books bought from supplier and books returned by book distributor. New suppliers can be added, Payments for the invoice can be made and status of inward challan can be changed to 'PREPARED' from 'DRAFT' through this tab.   
@@ -41,11 +48,13 @@ d. Do CRUD operations on Seva. Individuals doing the seva can be added. Facility
 e. Do CRUD operations on Event.  
 **Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.**   
 Event participants can be added. SMS, email can be sent to selected / all event participants. The event participants can be marked Invited, Confirmed, Apologies, Attended, Absent. Comments can be updated. Details of the events can be added. Event participant list can be exported.   
+[Top&uarr;](#top)   
 ***
-## Marriage Board
+## [Marriage Board](marriage-board)
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..   
    
 **Roles Related to Marriage Board**   
+   
 ROLE_MB_CANDIDATE: The candidate who avails of the marriage board facility.   
 ROLE_MB_MEMBER: Marriage board authority who can access the records assigned to him.   
 ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.   
@@ -79,4 +88,5 @@ Users with the role ROLE_MB_ADMIN can view all reports with the data of all cent
 'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.   
 Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.   
 Users with the role ROLE_MB_ADMIN can view all grids with the data of all centres.   
+[Top&uarr;](#top)   
 ***
