@@ -50,4 +50,31 @@ ROLE_MB_CANDIDATE: The candidate who avails of the marriage board facility.
 ROLE_MB_MEMBER: Marriage board authority who can access the records assigned to him.   
 ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.   
 ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.   
+   
+1. When a candidate registers in the marriage board, he/she is either approved or denied by the user with either the role MB Secretary or MB Admin.   
+2. If approved, a mail is sent to the candidate with his/her login id and password.   
+3. The candidate logs in with the id and password received and completes his/her profile and submits it to the marriage board.   
+4. MB Secretary or MB Admin sees the profileStatus on the manage page as 'SUBMITTED' and views the profile and marks it as 'COMPLETE' or 'INCOMPLETE' or 'DUPLICATE' or 'REJECTED'. He/she may also delete the profile.   
+5. If the profileStatus is 'INCOMPLETE', a mail is sent to the candidate and he/she has to login and complete his/her profile and submit it again.   
+6. MB Secretary or MB Admin assigns the profile to marriage board authority.   
+7. The marriage board authority suggests one or multiple prospects to the candidate. There is also an option to suggest the candidate to the prospect in the same process.   
+8. When the candidate logs in, he/she can see the limited profile of the suggested prospect. He/she can either proceed or decline with reason.   
+9. In case there is no prospect suggested, candidate can request for a prospect which the marriage board authority will provide.   
+10. If the candidate proceeds with the suggested prospect, the marriage board authority sees the candidate request and either makes full profile of the prospect available or can decline the request.   
+11. The candidate may choose to proceed with or decline the prospect. In case the candidate chooses to proceed, the same set of steps are repeated with the next candidateStatus values as 'BOY GIRL MEET', 'PARENTS MEET', 'PROPOSAL AGREED' and workflowStatus values as 'PROPOSED', 'BOYGIRLMEET', 'PARENTSMEET', 'PROPOSALAGREED', 'ANNOUNCE', 'MARRIEDTHRUMB'.   
+**Inactivity Consequences**   
+   
+If a candidate registers with the marriage board and is provided with a login id and password, if he does not complete his profile within thirty days of receiving the login id and password, a reminder is sent to him/her after ten, twenty and twenty-eight days and finally if after thirty days the profileStatus of the record in the MbProfile domain is set to 'DELETED'.   
+If a prospect is suggested to a candidate and he/she does not take any action within fifteen days, then a reminder is sent to him/her after five, ten and thirteen days and finally if no action is taken then the prospect is autodeclined with the candidateReason as 'No action taken by candidate within reasonable permissible time' after fifteen days. If the candidate proceeds with a prospect and the prospect does not take any action within fifteen days then a reminder is sent to him/her after five, ten and thirteen days and finally the candidate is autodeclined with the candidateReason of prospect as 'No action taken by prospect within reasonable permissible time'.   
+   
+Reports   
+   
+Reports are not displayed to the user with the role ROLE_MB_MEMBER.   
+Users with the role ROLE_MB_SECRETARY can view all reports with the data of his centre.   
+Users with the role ROLE_MB_ADMIN can view all reports with the data of all centres.   
+Personal Dashboard   
+   
+'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.   
+Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.   
+Users with the role ROLE_MB_ADMIN can view all grids with the data of all centres.   
 ***
