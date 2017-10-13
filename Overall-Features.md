@@ -62,17 +62,19 @@ ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.
 9. In case there is no prospect suggested, candidate can request for a prospect which the marriage board authority will provide.   
 10. If the candidate proceeds with the suggested prospect, the marriage board authority sees the candidate request and either makes full profile of the prospect available or can decline the request.   
 11. The candidate may choose to proceed with or decline the prospect. In case the candidate chooses to proceed, the same set of steps are repeated with the next candidateStatus values as 'BOY GIRL MEET', 'PARENTS MEET', 'PROPOSAL AGREED' and workflowStatus values as 'PROPOSED', 'BOYGIRLMEET', 'PARENTSMEET', 'PROPOSALAGREED', 'ANNOUNCE', 'MARRIEDTHRUMB'.   
+   
 **Inactivity Consequences**   
    
 If a candidate registers with the marriage board and is provided with a login id and password, if he does not complete his profile within thirty days of receiving the login id and password, a reminder is sent to him/her after ten, twenty and twenty-eight days and finally if after thirty days the profileStatus of the record in the MbProfile domain is set to 'DELETED'.   
 If a prospect is suggested to a candidate and he/she does not take any action within fifteen days, then a reminder is sent to him/her after five, ten and thirteen days and finally if no action is taken then the prospect is autodeclined with the candidateReason as 'No action taken by candidate within reasonable permissible time' after fifteen days. If the candidate proceeds with a prospect and the prospect does not take any action within fifteen days then a reminder is sent to him/her after five, ten and thirteen days and finally the candidate is autodeclined with the candidateReason of prospect as 'No action taken by prospect within reasonable permissible time'.   
    
-Reports   
+**Reports**   
    
 Reports are not displayed to the user with the role ROLE_MB_MEMBER.   
 Users with the role ROLE_MB_SECRETARY can view all reports with the data of his centre.   
 Users with the role ROLE_MB_ADMIN can view all reports with the data of all centres.   
-Personal Dashboard   
+   
+**Personal Dashboard**   
    
 'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.   
 Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.   
