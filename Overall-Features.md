@@ -10,4 +10,17 @@ As the donations are entered in Donation table, EDTR (E Daily Transaction Report
 Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
 ***
 ## Jivadaya Module
+1. Individuals can be searched and viewed from the Individual tab.    
+2. Books and stock can be added from the Book Master tab.   
+3. Inward Entry tab offers the facility to make entries of the invoice of books bought from supplier and books returned by book distributor. New suppliers can be added, Payments for the invoice can be made and status of inward challan can be changed to 'PREPARED' from 'DRAFT' through this tab.   
+4. Book Order can be entered through the Order Management tab. Issuing the order creates a challan (outward) with status = 'DRAFT' for the order. The status of the order will be changed to 'Fulfilled'. QuickIssue will create a challan with status = 'PREPARED'. QuickIssueAndSettle will create a challan with status = 'PREPARED' and settle the payment. Process will set the status to ''In-Progress'.   
+5. Challan Management tab lists all the outward challans with the challan line items, payments and donation records for each challan. Cancel, Prepare, Pay, AckPay, Settle, Entering Team, Print, Export, Creating new order for unsettled challan, PrintBill and Send functionalities are taken care of in this tab.   
+Send functionality sends the challan to another department. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.   
+6. Campaign Management tab facilitates to do CRUD operations for campaigns. Entering the category of the campaign followed by date in the dd-MM-yyyy format in the category field of the challan adds the challan to the campaign. CRUD operations for Expenses can be done for the campaigns.   
+7. Auto Followup:   
+If challan is not settled within 20 days, an email and sms is sent to the distributor.   
+If challan is not settled within 30 days, an email and sms is sent to the counsellor of the distributor.   
+If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
+8. Reports: Reports are available in the Reports tab.
+***
 
