@@ -1,3 +1,7 @@
+## Individual Module
+ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
+Creating, Updating and Merging Individuals is facilitated through ICS.
+***
 ## Donation Module
 Donations can be entered in the system by the receiver in the seva office, patron care devotees, donation executives, donation managers.   
    
@@ -25,10 +29,6 @@ If challan is not settled within 30 days, an email and sms is sent to the counse
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
 8. Reports: Reports are available in the Reports tab.
 ***
-## Individual Module
-ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
-Creating, Updating and Merging Individuals is facilitated through ICS.
-***
 ## Congregation Module
 1. User with role CongregationCounselorAdmin can mark a devotee as Counsellor.   
 2. Adding a counsellee by the counsellor adds the counsellee in the DQ Pending List.   
@@ -41,4 +41,13 @@ d. Do CRUD operations on Seva. Individuals doing the seva can be added. Facility
 e. Do CRUD operations on Event.  
 **Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.**   
 Event participants can be added. SMS, email can be sent to selected / all event participants. The event participants can be marked Invited, Confirmed, Apologies, Attended, Absent. Comments can be updated. Details of the events can be added. Event participant list can be exported.   
+***
+## Marriage Board
+We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..   
+   
+**Roles Related to Marriage Board**   
+ROLE_MB_CANDIDATE: The candidate who avails of the marriage board facility.   
+ROLE_MB_MEMBER: Marriage board authority who can access the records assigned to him.   
+ROLE_MB_SECRETARY: Marriage board authority who can access the records of the centre he belongs to.   
+ROLE_MB_ADMIN: Marriage board authority who can access records of all centres.   
 ***
