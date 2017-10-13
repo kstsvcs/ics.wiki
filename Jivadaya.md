@@ -1,5 +1,5 @@
 ## Jivadaya Configuration
-1. Setup the application.    
+1. [Setup the application](#application-setup).    
 2. Go to IcsUser and create an individual.   
 3. Go to role/gridlist page and assign the role JDADMIN to the created individual.   
 4. Go to IcsUser and create an individual with legal name 'Jivadaya Collection'.   
