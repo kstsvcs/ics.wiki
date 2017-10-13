@@ -2,6 +2,7 @@
 [Individual Module](individual-module)   
 [Donation Module](donation-module)   
 [Jivadaya Module](jivadaya-module)   
+[Marriage Board](marriage-board)   
 
 ## [Individual Module](individual-module)
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
