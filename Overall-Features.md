@@ -1,15 +1,15 @@
 #### [Top](#top)ics covered   
-[Individual Module](individual-module)   
-[Donation Module](donation-module)   
-[Jivadaya Module](jivadaya-module)   
-[Marriage Board](marriage-board)   
+[Individual Module](#individual-module)   
+[Donation Module](#donation-module)   
+[Jivadaya Module](#jivadaya-module)   
+[Marriage Board](#marriage-board)   
 
-## [Individual Module](individual-module)
+## [Individual Module](#individual-module)
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
 Creating, Updating and Merging Individuals is facilitated through ICS.   
 [Top&uarr;](#top)   
 ***
-## [Donation Module](donation-module)
+## [Donation Module](#donation-module)
 Donations can be entered in the system by the receiver in the seva office, patron care devotees, donation executives, donation managers.   
    
 **Donations can be accepted in two ways**   
@@ -23,7 +23,7 @@ As the donations are entered in Donation table, EDTR (E Daily Transaction Report
 Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
 [Top&uarr;](#top)   
 ***
-## [Jivadaya Module](jivadaya-module)
+## [Jivadaya Module](#jivadaya-module)
 1. Individuals can be searched and viewed from the Individual tab.    
 2. Books and stock can be added from the Book Master tab.   
 3. Inward Entry tab offers the facility to make entries of the invoice of books bought from supplier and books returned by book distributor. New suppliers can be added, Payments for the invoice can be made and status of inward challan can be changed to 'PREPARED' from 'DRAFT' through this tab.   
@@ -51,7 +51,7 @@ e. Do CRUD operations on Event.
 Event participants can be added. SMS, email can be sent to selected / all event participants. The event participants can be marked Invited, Confirmed, Apologies, Attended, Absent. Comments can be updated. Details of the events can be added. Event participant list can be exported.   
 [Top&uarr;](#top)   
 ***
-## [Marriage Board](marriage-board)
+## [Marriage Board](#marriage-board)
 We at Marriage Board are Committed to Finding you the suitable Krishna Counscious Life partner to assist you in your Service to Their Lordships..   
    
 **Roles Related to Marriage Board**   
