@@ -24,7 +24,7 @@
 --[Item Count Report](#item-count-report)
 ***
 ## [Purpose](#purpose)
-Take care of what, when, how and how much to cook.   
+Takes care of what, when, how and how much to cook.   
     <div align="right"> [Top&uarr;](#top) </div>
 ***
 ## [Categories](#categories) 
