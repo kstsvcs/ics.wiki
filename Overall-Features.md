@@ -23,4 +23,13 @@ If challan is not settled within 30 days, an email and sms is sent to the counse
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
 8. Reports: Reports are available in the Reports tab.
 ***
-
+## Congregation Module
+1. User with role CongregationCounselorAdmin can mark a devotee as Counsellor.   
+2. Adding a counsellee by the counsellor adds the counsellee in the DQ Pending List.   
+3. The counsellee gets added to the list of counsellees of the counsellor when a user with the roles data clean and nvcc admin approves.   
+4. Counsellor has the facilities to:   
+a. Mark counsellee as secretary, donation coordinator, updating counsellee information, deleting a counsellee.   
+b. Maintain local contacts.   
+c. Do CRUD operations on Course. Prerequisites of the course can be added. Individuals participating in the course can be added. Facility is provided for sending SMS, Email to the selected participants. Participants can be marked absent. Payments made by the course participants can be entered. Export facility for the courses is also available.
+d. Do CRUD operations on Seva. Individuals doing the seva can be added. Facility is provided for sending SMS, Email to the selected individuals. Seva list and IndividualSeva lists can be exported.   
+e. Do CRUD operations on Event.
