@@ -98,22 +98,27 @@ Users with the role ROLE_MB_ADMIN can view all grids with the data of all centre
 3. A recipe can belong to one or many categories. A category can have multiple recipes.   
 4. CRUD of categories can be done. Color codes can be assigned to categories.   
 5. CRUD of items can be done by clicking on 'Item Management' tab.   
-6. Menu Management:   
+6. Menu Management:    
+   
 a. Meal   
 Takes care of when to cook.   
 Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc.   
 CRUD of meals can be done.   
+   
 b. Individual Category   
 Category of individuals having meals in the temple. For ex. Bramhacharis, Congreggation etc.   
 CRUD for Individual Category can be performed.   
 Schedule of the meals for individual categories can be added/modified.   
+   
 c. Consumption   
 Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.   
 Consumption is to be specified for each recipe by editing a recipe.   
 Consumption for individual categories can also be uploaded as a csv file through the same page.   
+   
 d. IndividualCategory MealCount   
 Contributes towards deciding how much to cook when.   
 Meal date, individual category, meal and number of persons for each individual category can be CRUD.   
+   
 e. Menu Chart   
 
 [Top&uarr;](#top)   
