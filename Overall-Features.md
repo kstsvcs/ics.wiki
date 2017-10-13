@@ -4,6 +4,7 @@
 [Jivadaya Module](#jivadaya-module)   
 [Congregation Module](#congregation-module)   
 [Marriage Board](#marriage-board)   
+[Kitchen Module](#kitchen-module)   
 
 ## [Individual Module](#individual-module)
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
@@ -90,5 +91,9 @@ Users with the role ROLE_MB_ADMIN can view all reports with the data of all cent
 'Pending Approvals' and 'Unassigned Candidates' grids are not displayed to the user with the role ROLE_MB_MEMBER. He can view all other grids. All grids display the records which are assigned to him.   
 Users with the role ROLE_MB_SECRETARY can view all the grids with the data of his centre.   
 Users with the role ROLE_MB_ADMIN can view all grids with the data of all centres.   
+[Top&uarr;](#top)   
+***
+## [Kitchen Module](#kitchen-module)
+Take care of what, when, how and how much to cook.   
 [Top&uarr;](#top)   
 ***
