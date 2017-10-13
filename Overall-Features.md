@@ -25,6 +25,10 @@ If challan is not settled within 30 days, an email and sms is sent to the counse
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
 8. Reports: Reports are available in the Reports tab.
 ***
+## Individual Module
+ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
+Creating, Updating and Merging Individuals is facilitated through ICS.
+***
 ## Congregation Module
 1. User with role CongregationCounselorAdmin can mark a devotee as Counsellor.   
 2. Adding a counsellee by the counsellor adds the counsellee in the DQ Pending List.   
