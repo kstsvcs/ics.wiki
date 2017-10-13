@@ -30,6 +30,8 @@ If challan is not settled within 40 days, an email and sms is sent to the Jivada
 4. Counsellor has the facilities to:   
 a. Mark counsellee as secretary, donation coordinator, updating counsellee information, deleting a counsellee.   
 b. Maintain local contacts.   
-c. Do CRUD operations on Course. Prerequisites of the course can be added. Individuals participating in the course can be added. Facility is provided for sending SMS, Email to the selected participants. Participants can be marked absent. Payments made by the course participants can be entered. Export facility for the courses is also available.
+c. Do CRUD operations on Course. Prerequisites of the course can be added. Individuals participating in the course can be added. Facility is provided for sending SMS, Email to the selected participants. Participants can be marked absent. Payments made by the course participants can be entered. Export facility for the courses is also available.   
 d. Do CRUD operations on Seva. Individuals doing the seva can be added. Facility is provided for sending SMS, Email to the selected individuals. Seva list and IndividualSeva lists can be exported.   
-e. Do CRUD operations on Event.
+e. Do CRUD operations on Event.  
+**Counsellee Meet can be added as an event by clicking on the 'Counsellee Meet' button and entering the details on the dialog and clicking on create button. All counsellees can be added to this event by checking the 'Add all counsellees to this event' check box. The counsellees not to be invited can later be deleted from the grid.**   
+Event participants can be added. SMS, email can be sent to selected / all event participants. The event participants can be marked Invited, Confirmed, Apologies, Attended, Absent. Comments can be updated. Details of the events can be added. Event participant list can be exported.   
