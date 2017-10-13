@@ -2,6 +2,7 @@
 [Individual Module](#individual-module)   
 [Donation Module](#donation-module)   
 [Jivadaya Module](#jivadaya-module)   
+[Congregation Module](#congregation-module)   
 [Marriage Board](#marriage-board)   
 
 ## [Individual Module](#individual-module)
@@ -37,7 +38,7 @@ If challan is not settled within 30 days, an email and sms is sent to the counse
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
 8. Reports: Reports are available in the Reports tab.
 ***
-## Congregation Module
+## [Congregation Module](#congregation-module)
 1. User with role CongregationCounselorAdmin can mark a devotee as Counsellor.   
 2. Adding a counsellee by the counsellor adds the counsellee in the DQ Pending List.   
 3. The counsellee gets added to the list of counsellees of the counsellor when a user with the roles data clean and nvcc admin approves.   
