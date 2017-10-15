@@ -121,19 +121,19 @@ d. **_IndividualCategory MealCount_**
    
 e. **_Menu Chart_**   
 * Takes care of what to cook on a particular date.   
-* Menu Chart grid displays weekly view. Menu charts for any particular week, the current week, next week and previous week can be viewed.    
-* Items for meals can be added for a particular date in a menu chart.   
+* Menu Chart grid displays **weekly view**. Menu charts for any particular week, the current week, next week and previous week can be viewed.    
+* **Items **for meals can be added for a particular date in a menu chart.   
 * Menu chart for ekadashis will be highlighted with yellow background on the grid.   
-* Freehand cooking: User  can add a recipe on the fly. This recipe can then be used to populate the menu chart sheet.   
-* Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.   
-* Reset Sheet: A menu chart can be reset by clicking the reset button.   
-* Blank menu charts can be added from date to date.   
-* Meal Count: This dialog displays the Individual categories, number of devotees for each Individual category, each item in the menu chart consumed by each Individual category and the total quantity of each item required to be cooked. The individual categories who take that particular meal on that day are displayed depending on the Meal Schedule mentioned earlier. Number of devotees for each individual category is to be entered. Item per devotee is displayed from the Consumption mentioned above. It is displayed as 0.1 by default if the consumption for the recipe for the individual category is not set. It can be modified on this dialog. The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee.   
-* Print Menu Chart: The values in the Meal Count dialog mentioned above (except the consumption) for each meal along with the recipe of each item in the meals are displayed in the 'Print Menu Chart' dialog and printed on clicking the Print button on the dialog.   
-* Total Items: 'Total count menu chart' dialog is displayed on clicking the 'Total Items' button which shows the total items and price per item required for each recipe in each meal for the menu chart. Total price for each meal and the grand total for the day are also displayed.
+* **Freehand cooking**: User  can add a recipe on the fly. This recipe can then be used to populate the menu chart sheet.   
+* **Default extra items**: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.   
+* **Reset Sheet**: A menu chart can be reset by clicking the reset button.   
+* **Blank menu chart**s can be added from date to date.   
+* **Meal Count**: This dialog displays the Individual categories, number of devotees for each Individual category, each item in the menu chart consumed by each Individual category and the total quantity of each item required to be cooked. The individual categories who take that particular meal on that day are displayed depending on the Meal Schedule mentioned earlier. Number of devotees for each individual category is to be entered. Item per devotee is displayed from the Consumption mentioned above. It is displayed as 0.1 by default if the consumption for the recipe for the individual category is not set. It can be modified on this dialog. The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee.   
+* **Print Menu Chart**: The values in the Meal Count dialog mentioned above (except the consumption) for each meal along with the recipe of each item in the meals are displayed in the 'Print Menu Chart' dialog and printed on clicking the Print button on the dialog.   
+* **Total Items**: 'Total count menu chart' dialog is displayed on clicking the 'Total Items' button which shows the total items and price per item required for each recipe in each meal for the menu chart. Total price for each meal and the grand total for the day are also displayed.
    
 7. Reports:   
-* Consumption Report: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result.   
-* Item Count Report: Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report.   
+* **Consumption Report**: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result.   
+* **Item Count Report**: Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report.   
 [Top&uarr;](#top)   
 ***
