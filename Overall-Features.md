@@ -115,6 +115,14 @@ d. _IndividualCategory MealCount_
 Contributes towards deciding how much to cook when.   
 Meal date, individual category, meal and number of persons for each individual category can be CRUD.   
 e. _Menu Chart_   
+Takes care of what to cook on a particular date.   
+Menu Chart grid displays weekly view. Menu charts for any particular week, the current week, next week and previous week can be viewed.    
+Items for meals can be added for a particular date in a menu chart.   
+Menu chart for ekadashis will be highlighted with yellow background on the grid.   
+Freehand cooking: User  can add a recipe on the fly. This recipe can then be used to populate the menu chart sheet.   
+Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.   
+Reset Sheet: A menu chart can be reset by clicking the reset button.   
+Blank menu charts can be added from date to date.   
 
 [Top&uarr;](#top)   
 ***
