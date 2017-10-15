@@ -99,21 +99,26 @@ Users with the role ROLE_MB_ADMIN can view all grids with the data of all centre
 4. CRUD of categories can be done. Color codes can be assigned to categories.   
 5. CRUD of items can be done by clicking on 'Item Management' tab.   
 6. Menu Management:    
+   
 a. **_Meal_**   
 * Takes care of when to cook.   
 * Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc.   
 * CRUD of meals can be done.   
+   
 b. **_Individual Category_**   
 * Category of individuals having meals in the temple. For ex. Bramhacharis, Congreggation etc.   
 * CRUD for Individual Category can be performed.   
 * Schedule of the meals for individual categories can be added/modified.   
+   
 c. **_Consumption_**   
 * Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.   
 * Consumption is to be specified for each recipe by editing a recipe.   
 * Consumption for individual categories can also be uploaded as a csv file through the same page.   
+   
 d. **_IndividualCategory MealCount_**   
 * Contributes towards deciding how much to cook when.   
 * Meal date, individual category, meal and number of persons for each individual category can be CRUD.   
+   
 e. **_Menu Chart_**   
 * Takes care of what to cook on a particular date.   
 * Menu Chart grid displays weekly view. Menu charts for any particular week, the current week, next week and previous week can be viewed.    
@@ -123,6 +128,12 @@ e. **_Menu Chart_**
 * Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.   
 * Reset Sheet: A menu chart can be reset by clicking the reset button.   
 * Blank menu charts can be added from date to date.   
-
+* Meal Count: This dialog displays the Individual categories, number of devotees for each Individual category, each item in the menu chart consumed by each Individual category and the total quantity of each item required to be cooked. The individual categories who take that particular meal on that day are displayed depending on the Meal Schedule mentioned earlier. Number of devotees for each individual category is to be entered. Item per devotee is displayed from the Consumption mentioned above. It is displayed as 0.1 by default if the consumption for the recipe for the individual category is not set. It can be modified on this dialog. The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee.   
+* Print Menu Chart: The values in the Meal Count dialog mentioned above (except the consumption) for each meal along with the recipe of each item in the meals are displayed in the 'Print Menu Chart' dialog and printed on clicking the Print button on the dialog.   
+* Total Items: 'Total count menu chart' dialog is displayed on clicking the 'Total Items' button which shows the total items and price per item required for each recipe in each meal for the menu chart. Total price for each meal and the grand total for the day are also displayed.
+   
+7. Reports:   
+* Consumption Report: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result.   
+* Item Count Report: Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report.   
 [Top&uarr;](#top)   
 ***
