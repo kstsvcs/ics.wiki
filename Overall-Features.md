@@ -100,26 +100,26 @@ Users with the role ROLE_MB_ADMIN can view all grids with the data of all centre
 5. CRUD of items can be done by clicking on 'Item Management' tab.   
 6. Menu Management:    
    
-a. **_Meal_**   
+**a. _Meal_**   
 * Takes care of when to cook.   
 * Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc.   
 * CRUD of meals can be done.   
    
-b. **_Individual Category_**   
+**b. _Individual Category_**   
 * Category of individuals having meals in the temple. For ex. Bramhacharis, Congreggation etc.   
 * CRUD for Individual Category can be performed.   
 * Schedule of the meals for individual categories can be added/modified.   
    
-c. **_Consumption_**   
+**c. _Consumption_**   
 * Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.   
 * Consumption is to be specified for each recipe by editing a recipe.   
 * Consumption for individual categories can also be uploaded as a csv file through the same page.   
    
-d. **_IndividualCategory MealCount_**   
+**d. _IndividualCategory MealCount_**   
 * Contributes towards deciding how much to cook when.   
 * Meal date, individual category, meal and number of persons for each individual category can be CRUD.   
    
-e. **_Menu Chart_**   
+**e. _Menu Chart_**   
 * Takes care of what to cook on a particular date.   
 * Menu Chart grid displays **weekly view**. Menu charts for any particular week, the current week, next week and previous week can be viewed.    
 * **Items **for meals can be added for a particular date in a menu chart.   
