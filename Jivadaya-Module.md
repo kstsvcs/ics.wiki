@@ -17,3 +17,8 @@ Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Cle
 ***
 ## New Supplier
 When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
+***
+## CRUD on Book Stock
+CRUD can be done on Books and book stock through the Book Master tab.
+***
+## Placing order by book distributor
