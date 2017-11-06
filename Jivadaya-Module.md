@@ -22,3 +22,20 @@ When the NewSupplier button below Inward Invoice List in Inward Entry is clicked
 CRUD can be done on Books and book stock through the Book Master tab.
 ***
 ## Placing order by book distributor
+***
+## Auto Followup   
+If challan is not settled within 20 days, an email and sms is sent to the distributor.   
+If challan is not settled within 30 days, an email and sms is sent to the counsellor of the distributor.   
+If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
+
+***
+## Campaign management   
+CRU(D?) operations for campaign can be done from the Campaign Management tab.   
+1. Create a campaign.   
+2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, enter the category of the campaign followed by space followed by fromDate of the campaign in dd-MM-yyyy format. For ex., if the category of the campaign is 'MSF' and fromDate is 11th Oct 2017, then in the category field of the challan enter 'MSF 11-10-2017' and save. The challan will be added to the campaign in the Campaign Management tab.   
+3. Selecting the challan will display the expenses of the challan in the Expenses grid.
+***
+## Send Challan
+1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
+2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.
+***
