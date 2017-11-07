@@ -20,6 +20,7 @@
 [Auto Followup](#auto-followup)   
 [Campaign Management](#campaign-management)   
 [Book Distribution Scores](#book-distribution-scores)   
+***
 ## [Purpose](#purpose) 
 Issuing books to the distributors, ordering required books to vendors, managing book master and challan management.   
 [Top&uarr;](#top)   
