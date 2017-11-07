@@ -1,10 +1,10 @@
-## Purpose : 
+## Purpose 
 Issuing books to the distributors, ordering required books to vendors, managing book master and challan management.
 ***
-## Process : 
+## Process 
 Jivadaya Admin running the department create a new order. Then issue this order with/without any book by creating a challan in DRAFT state.Later adding required books to that challan and make it prepare and issue those books to the distributor. At last settle that challan with receiving due payment.
 ***
-## Roles : 
+## Roles 
 Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Clerk(ROLE_JIVADAYA_CLERK) 3. Jivadaya User(ROLE_JIVADAYA_USER)   
 ***
 ## Jivadaya Configuration
@@ -15,20 +15,29 @@ Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Cle
 5. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
 6. Login with the loginid of the individual to whom JDADMIN role is assigned.   
 ***
-## New Supplier
+## Creating New Supplier
 When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
 ***
 ## CRUD on Book Stock
 CRUD can be done on Books and book stock through the Book Master tab.   
 Book stock can also be uploaded in bulk.
 ***
-## Placing order by book distributor
+## Placing Order for Book Distributor
+1. Go to Order Management.   
+2. Click on the 'New' button below the BookOrder List grid.   
+3. Enter the book distributor details in the New Order dialog opened and click on Submit button.   
+4. The new order created will be displayed in the BookOrder List grid with status = 'Submitted'.   
+5. Select the new order created in the BookOrder List grid and click on the '+' button below the Book Order Line Item(s) grid.   
+6. Enter the Name and Quantity of books for order and click on save. In the same way, create as many line items as required for the order.   
+***
+## Issuing Book Order
+Select the order created in the BookOrder List grid and click on the 'Issue' button below the BookOrder List grid. 
+Issuing the order creates a challan (outward) with status = 'DRAFT' for the order. The status of the order will be changed to 'Fulfilled'. QuickIssue will create a challan with status = 'PREPARED'. QuickIssueAndSettle will create a challan with status = 'PREPARED' and settle the payment. Process will set the status to 'In-Progress'. The outward challan can be viewed from the Challan Management page.   
 ***
 ## Auto Followup   
 If challan is not settled within 20 days, an email and sms is sent to the distributor.   
 If challan is not settled within 30 days, an email and sms is sent to the counsellor of the distributor.   
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
-
 ***
 ## Campaign management   
 CRU(D?) operations for campaign can be done from the Campaign Management tab.   
