@@ -15,9 +15,6 @@ Roles involved in this module -- 1. JDADMIN(ROLE_JIVADAYA_ADMIN) 2. Jivadaya Cle
 5. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
 6. Login with the loginid of the individual to whom JDADMIN role is assigned.   
 ***
-## Creating New Supplier
-When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
-***
 ## CRUD on Book Stock
 CRUD can be done on Books and book stock through the Book Master tab.   
 Book stock can also be uploaded in bulk.
@@ -34,6 +31,29 @@ Book stock can also be uploaded in bulk.
 Select the order created in the BookOrder List grid and click on the 'Issue' button below the BookOrder List grid. 
 Issuing the order creates a challan (outward) with status = 'DRAFT' for the order. The status of the order will be changed to 'Fulfilled'. QuickIssue will create a challan with status = 'PREPARED'. QuickIssueAndSettle will create a challan with status = 'PREPARED' and settle the payment. Process will set the status to 'In-Progress'. The outward challan can be viewed from the Challan Management page.   
 ***
+## Sending Challan
+1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
+2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.
+***
+## AckPay
+In challan management, when the AckPay button below the challan list grid is clicked, a donation record is created and print receipt is displayed.
+***
+## Making entries of the invoice of books bought from supplier and books returned by book distributor
+1. Go to Inward Entry page.
+2. Click on the '+' button below the Inward Invoice List grid. Enter data in the fields and click on save button. An Inward Invoice will be created and displayed in the Inward Invoice List grid.   
+3. Select the invoice in the Inward Invoice List grid and click on the '+' button below the Challan Line Item(s) grid.
+4. Enter book name, quantity and rate and click on save button. In the same way, create as many line items as required for the invoice.   
+***
+## Creating New Supplier
+When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
+***
+## Preparing the challan
+Click on the Prepare button below the Inward Invoice List grid / Challan List grid to change the status of the challan from 'DRAFT' to 'PREPARED'.
+***
+## Make payment for the challan
+1. Click on the Pay button below the Inward Invoice List grid / Challan List grid.
+2. Enter the details on the dialog opened and click on Submit button.
+***
 ## Auto Followup   
 If challan is not settled within 20 days, an email and sms is sent to the distributor.   
 If challan is not settled within 30 days, an email and sms is sent to the counsellor of the distributor.   
@@ -44,8 +64,4 @@ CRU(D?) operations for campaign can be done from the Campaign Management tab.
 1. Create a campaign.   
 2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, enter the category of the campaign followed by space followed by fromDate of the campaign in dd-MM-yyyy format. For ex., if the category of the campaign is 'MSF' and fromDate is 11th Oct 2017, then in the category field of the challan enter 'MSF 11-10-2017' and save. The challan will be added to the campaign in the Campaign Management tab.   
 3. Selecting the challan will display the expenses of the challan in the Expenses grid.
-***
-## Send Challan
-1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
-2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.
 ***
