@@ -47,6 +47,9 @@ In challan management, when the AckPay button below the challan list grid is cli
 ## Creating New Supplier
 When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
 ***
+## Exchanging books by distributor
+When Exchange button below the Inward Invoice List in Inward Entry is clicked, distributor details are taken and a new invoice is created with status = 'DRAFT'. The user can then select the invoice and add line items for the books returned. When the invoice is prepared (status = 'PREPARED'), the stock is increased. 
+***
 ## Preparing the challan
 Click on the Prepare button below the Inward Invoice List grid / Challan List grid to change the status of the challan from 'DRAFT' to 'PREPARED'.
 ***
