@@ -26,23 +26,42 @@ Book stock can also be uploaded in bulk.
 4. The new order created will be displayed in the BookOrder List grid with status = 'Submitted'.   
 5. Select the new order created in the BookOrder List grid and click on the '+' button below the Book Order Line Item(s) grid.   
 6. Enter the Name and Quantity of books for order and click on save. In the same way, create as many line items as required for the order.   
+Alternatively, book order can be uploaded using a csv file with the columns Name, Language, Type, SellingPrice, IssueQuantity, ReturnQuantity. On uploading the csv file, a new order will be created with status = 'Submitted' and the rows in the csv file as line items.
+***
+## Rejecting a book order
+Select a book order in the BookOrder List grid and click on the Reject button below the grid. Only the book orders with status 'Submitted' or 'In-Progress' can be rejected.
 ***
 ## Issuing Book Order
 Select the order created in the BookOrder List grid and click on the 'Issue' button below the BookOrder List grid. 
 Issuing the order creates a challan (outward) with status = 'DRAFT' for the order. The status of the order will be changed to 'Fulfilled'. QuickIssue will create a challan with status = 'PREPARED'. QuickIssueAndSettle will create a challan with status = 'PREPARED' and settle the payment. Process will set the status to 'In-Progress'. The outward challan can be viewed from the Challan Management page.   
 ***
-## Sending Challan
-1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
-2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.
+## Preparing the challan
+Click on the Prepare button below the Inward Invoice List grid / Challan List grid to change the status of the challan from 'DRAFT' to 'PREPARED'.
+***
+## Cancelling a challan
+Selecting a challan in the BookOrder List grid and clicking on Cancel button below the grid will set the status of the challan to 'CANCELLED'. The challan cannot be used further. Only challans with status = 'DRAFT' can be cancelled.
+***
+## Making payment for the challan
+1. Selecting a challan in the Inward Invoice List grid / Challan List grid and click on the Pay button below the grid.   
+2. Enter the details on the dialog opened and click on Submit button.   
+Payment of challan amount can be done in more than one installment. For an outward challan, selecting a challan in the Challan List grid will display all the payment records for the challan.   
 ***
 ## AckPay
 In challan management, when the AckPay button below the challan list grid is clicked, a donation record is created and print receipt is displayed.
+***
+## Settling a Challan
+1. Select a challan in the Challan List grid on Challan Management page and click on the Settle button below the grid.   
+2. Enter the details in the dialog opened and click on the 'ReturnOnly' if only books are to be returned or 'SettleAndClose' if all the payment is to be settled and closed or 'SettleAndCarryForward' if it is to be carried forward.
+***
+## Sending Challan
+1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
+2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.
 ***
 ## Making entries of the invoice of books bought from supplier and books returned by book distributor
 1. Go to Inward Entry page.
 2. Click on the '+' button below the Inward Invoice List grid. Enter data in the fields and click on save button. An Inward Invoice will be created and displayed in the Inward Invoice List grid.   
 3. Select the invoice in the Inward Invoice List grid and click on the '+' button below the Challan Line Item(s) grid.
-4. Enter book name, quantity and rate and click on save button. In the same way, create as many line items as required for the invoice.   
+4. Enter book name, quantity and rate and click on save button. In the same way, create as many line items as required for the invoice. Alternatively, line items can be uploaded in bulk by uploading a csv file with columns 'BookName', 'Qty', 'Rate'. 
 ***
 ## Creating New Supplier
 When the NewSupplier button below Inward Invoice List in Inward Entry is clicked, the details are taken and new supplier is created with the role 'JivadayaSupplier'. Category of the role is 'System'.
@@ -50,13 +69,7 @@ When the NewSupplier button below Inward Invoice List in Inward Entry is clicked
 ## Exchanging books by distributor
 When Exchange button below the Inward Invoice List in Inward Entry is clicked, distributor details are taken and a new invoice is created with status = 'DRAFT'. The user can then select the invoice and add line items for the books returned. When the invoice is prepared (status = 'PREPARED'), the stock is increased. 
 ***
-## Preparing the challan
-Click on the Prepare button below the Inward Invoice List grid / Challan List grid to change the status of the challan from 'DRAFT' to 'PREPARED'.
-***
-## Make payment for the challan
-1. Click on the Pay button below the Inward Invoice List grid / Challan List grid.
-2. Enter the details on the dialog opened and click on Submit button.
-***
+
 ## Auto Followup   
 If challan is not settled within 20 days, an email and sms is sent to the distributor.   
 If challan is not settled within 30 days, an email and sms is sent to the counsellor of the distributor.   
