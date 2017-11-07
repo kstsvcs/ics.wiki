@@ -14,7 +14,7 @@
 [Settling a Challan](#settling-a-challan)   
 [Entering Team Member names for book distribution](#entering-team-member-names-for-book-distribution)   
 [Sending Challan](#sending-challan)   
-[Making entries of the invoice of books bought from supplier and books returned by book distributor](#making-entries-of-the-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)   
+[Making entries of invoice of books bought from supplier and books returned by book distributor](#making-entries-of-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)   
 [Creating New Supplier](#creating-new-supplier)   
 [Exchanging Books by Distributor](#exchanging-books-by-distributor)   
 [Auto Followup](#auto-followup)   
@@ -101,7 +101,7 @@ In challan management, when the AckPay button below the challan list grid is cli
 2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.   
 [Top&uarr;](#top)   
 ***
-## [Making entries of the invoice of books bought from supplier and books returned by book distributor](#making-entries-of-the-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)
+## [Making entries of invoice of books bought from supplier and books returned by book distributor](#making-entries-of-the-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)
 1. Go to Inward Entry page.
 2. Click on the '+' button below the Inward Invoice List grid. Enter data in the fields and click on save button. An Inward Invoice will be created and displayed in the Inward Invoice List grid.   
 3. Select the invoice in the Inward Invoice List grid and click on the '+' button below the Challan Line Item(s) grid.
