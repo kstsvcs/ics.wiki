@@ -89,7 +89,7 @@ In challan management, when the AckPay button below the challan list grid is cli
 ***
 ## [Settling a Challan](#settling-a-challan)
 1. Select a challan in the Challan List grid on Challan Management page and click on the Settle button below the grid.   
-2. Enter the details in the dialog opened and click on the 'ReturnOnly' if only books are to be returned or 'SettleAndClose' if all the payment is to be settled and closed or 'SettleAndCarryForward' if it is to be carried forward.   
+2. Enter the details in the dialog opened and click on 'ReturnOnly' if only books are to be returned and no payment is to be made, or 'SettleAndClose' if all the issued books are distributed and the payment for it is to be settled, or 'SettleAndCarryForward' if payment for distributed books is to be settled and new challan is to be made for the books not distributed.   
 [Top&uarr;](#top)   
 ***
 ## [Entering Team Member names for book distribution](#entering-team-member-names-for-book-distribution)
