@@ -10,7 +10,7 @@
 [Preparing the Challan](#preparing-the-challan)   
 [Cancelling a Challan](#cancelling-a-challan)   
 [Making Payment for the Challan](#making-payment-for-the-challan)   
-[AckPay](#ackpay)   
+[Submitting donations by book distributor and using the donations to pay for challans](#submitting-donations-by-book-distributor-and-using-the-donations-to-pay-for-challans)      
 [Settling a Challan](#settling-a-challan)   
 [Entering Team Member names for book distribution](#entering-team-member-names-for-book-distribution)   
 [Sending Challan](#sending-challan)   
@@ -22,7 +22,7 @@
 [Book Distribution Scores](#book-distribution-scores)   
 ***
 ## [Purpose](#purpose) 
-Issuing books to the distributors, ordering required books to vendors, managing book master and challan management.   
+To enable book distribution and capture details.  
 [Top&uarr;](#top)   
 ***
 ## [Process](#process) 
@@ -80,11 +80,16 @@ Selecting a challan in the BookOrder List grid and clicking on Cancel button bel
 ## [Making Payment for the Challan](#making-payment-for-the-challan)
 1. Selecting a challan in the Inward Invoice List grid / Challan List grid and click on the Pay button below the grid.   
 2. Enter the details on the dialog opened and click on Submit button.   
-Payment of challan amount can be done in more than one installment. For an outward challan, selecting a challan in the Challan List grid will display all the payment records for the challan.   
+Payment of challan amount can be done in more than one installment. For an outward challan, selecting a challan in the Challan List grid will display all the payment records for the challan. If payment is done part by part, then once the full amount is paid, the user has to explicitly settle the challan by selecting the challan and clicking on the 'Settle' button below the grid and clicking on 'SettleAndClose' button.   
 [Top&uarr;](#top)   
 ***
-## [AckPay](#ackpay)
-In challan management, when the AckPay button below the challan list grid is clicked, a donation record is created and print receipt is displayed.   
+## [Submitting donations by book distributor and using the donations to pay for challans](#submitting-donations-by-book-distributor-and-using-the-donations-to-pay-for-challans)
+AckPay feature comes into picture when a book distributor gets donations and submits them to the Jivadaya department. The donations brought in by the book distributor can be further used to settle the challans of the book distributor.   
+1. Select a challan for the book distributor who has brought the donation in the Challan List grid on Challan Management page and click on the AckPay button below the grid.    
+2. Enter the donation details on the AckPayment dialog opened and click Submit. Entry for the Ack Payment with auto generated RBNO/RNO will be displayed in the ACK Payment grid when the challan is selected in the Challan List grid.   
+3. To make payment for a challan for the book distributor, select the challan in the Challan List grid and click on Pay button below the grid.   
+4. On the Payment Reference dialog opened, select Payment Mode as 'AgainstDonation', enter the amount and enter the RBNO/RNO of the ACK Payment in the Instrument No field and click Submit.   
+The amount will be deducted from the Ack Payment and will be displayed in the 'Consumed' column and the available balance will be displayed in the 'Available' column. The payment of the amount will be done for the challan.   
 [Top&uarr;](#top)   
 ***
 ## [Settling a Challan](#settling-a-challan)
