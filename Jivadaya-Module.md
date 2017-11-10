@@ -11,7 +11,7 @@
 [Cancelling a Challan](#cancelling-a-challan)   
 [Making Payment for the Challan](#making-payment-for-the-challan)   
 [Submitting donations by book distributor and using the donations to pay for challans](#submitting-donations-by-book-distributor-and-using-the-donations-to-pay-for-challans)      
-[Settling a Challan](#settling-a-challan)   
+[Sending Challan to other Department](#sending-challan-to-other-department)   
 [Entering Team Member names for book distribution](#entering-team-member-names-for-book-distribution)   
 [Sending Challan](#sending-challan)   
 [Making entries of invoice of books bought from supplier and books returned by book distributor](#making-entries-of-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)   
@@ -102,9 +102,13 @@ The amount will be deducted from the Ack Payment and will be displayed in the 'C
 2. Enter comma separated names of team members for book distribution against the selected challan and click on Submit button.   
 [Top&uarr;](#top)   
 ***
-## [Sending Challan](#sending-challan)
-1. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
-2. If the distributor for the selected challan has the Individual role 'JivadayaDepartment', an invoice is created with the department = department in individualRole for the distributor and status = 'DRAFT'.   
+## [Sending Challan to other Department](#sending-challan-to-other-department)
+This functionality is useful for enabling another department to manage their own stock. The outward challan is sent to the department which becomes the inward challan for that department.
+1. Create an individual with name as that of the department to which challan is to be sent.
+2. From role/gridlist page, grant the role JivaDayaDepartment to the individual created and department as the department of the Jivadaya Admin.
+3. Create a book order with distributor name = individual created above. Add line items to the order and issue the order. Outward challan will be created.
+4. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
+5. An invoice is created with status = 'DRAFT'.   
 [Top&uarr;](#top)   
 ***
 ## [Making entries of invoice of books bought from supplier and books returned by book distributor](#making-entries-of-the-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)
