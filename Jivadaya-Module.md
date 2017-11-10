@@ -26,7 +26,7 @@ To enable book distribution and capture details.
 [Top&uarr;](#top)   
 ***
 ## [Process](#process) 
-Book distributor goes to the Jivadaya department to get book for distribution. Jivadaya Admin/Clerk running the department creates a new book order. He/she then issues this order with/without any line items. A challan is created in DRAFT state or PREPARED state if the order is quickIssued. Line items are added to the challan if required and the challan is prepared if it is in DRAFT state. The books are issued to the distributor. The book distributor makes payment all together or part by part until the challan is settled.   
+Book distributor goes to the Jivadaya department to get books for distribution. Jivadaya Admin/Clerk running the department creates a new book order. He/she then issues this order with/without any line items. A challan is created in DRAFT state or PREPARED state if the order is quickIssued. Line items are added to the challan if required and the challan is prepared if it is in DRAFT state. The books are issued to the distributor. The book distributor makes payment all together or part by part until the challan is settled.   
 [Top&uarr;](#top)   
 ***
 ## [Roles](#roles) 
