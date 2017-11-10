@@ -26,7 +26,7 @@ To enable book distribution and capture details.
 [Top&uarr;](#top)   
 ***
 ## [Process](#process) 
-Jivadaya Admin running the department create a new order. Then issue this order with/without any book by creating a challan in DRAFT state.Later adding required books to that challan and make it prepare and issue those books to the distributor. At last settle that challan with receiving due payment.   
+Book distributor goes to the Jivadaya department to get book for distribution. Jivadaya Admin/Clerk running the department creates a new book order. He/she then issues this order with/without any line items. A challan is created in DRAFT state or PREPARED state if the order is quickIssued. Line items are added to the challan if required and the challan is prepared if it is in DRAFT state. The books are issued to the distributor. The book distributor makes payment all together or part by part until the challan is settled.   
 [Top&uarr;](#top)   
 ***
 ## [Roles](#roles) 
@@ -104,7 +104,7 @@ The amount will be deducted from the Ack Payment and will be displayed in the 'C
 ***
 ## [Sending Challan to other Department](#sending-challan-to-other-department)
 This functionality is useful for enabling another department to manage their own stock. The outward challan is sent to the department which becomes the inward challan for that department.
-1. Create an individual with name as that of the department to which challan is to be sent.
+1. Create an individual with name as that of the department to which challan is to be sent (Part of system configuration).
 2. From role/gridlist page, grant the role JivaDayaDepartment to the individual created and department as the department of the Jivadaya Admin.
 3. Create a book order with distributor name = individual created above. Add line items to the order and issue the order. Outward challan will be created.
 4. Select a challan and click on the Send button below the Challan List grid on the challan management tab.   
