@@ -37,6 +37,7 @@ Send functionality sends the challan to another department. If the distributor f
 If challan is not settled within 20 days, an email and sms is sent to the distributor.   
 If challan is not settled within 30 days, an email and sms is sent to the counsellor of the distributor.   
 If challan is not settled within 40 days, an email and sms is sent to the Jivadaya admins.   
+[Top&uarr;](#top)   
 ***
 ## [Congregation Module](#congregation-module)
 1. User with role CongregationCounselorAdmin can mark a devotee as Counsellor.   
