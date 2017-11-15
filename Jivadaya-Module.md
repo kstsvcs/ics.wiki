@@ -158,22 +158,24 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
   * Status - (String) present status of an individual. eg. Active,Inactive.
   * Category -
+  * PAN - PAN No. of the individual
+  * GST - 
 
 **Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.
  _Book List table ::_ 
-  * Name -(String)
-  * Author -
-  * Publisher -
-  * Category -
-  * Type -
-  * Language -
-  * Alias -
-  * Cost Price -
-  * Sell Price
-  * Stock -
-  * Reorder Level -
-  * Point -
-  * Code -
+  * Name -(String) Name of the book
+  * Author - Author of the book
+  * Publisher - Publisher of the book
+  * Category - Ex. Normal, Deluxe, Pocket etc.
+  * Type - Ex. Small, Medium, Big, MahaBig etc.
+  * Language - Language of the book
+  * Alias - Acronym by which the book can be searched in autofill fields
+  * Cost Price - Price at which the book is bought by Jivadaya
+  * Sell Price - Price at which the book is sold by Jivadaya
+  * Stock - Number of books in the stock
+  * Reorder Level - Number of books left in the stock when it needs to be reordered
+  * Point - Points vary according to the type of the book. 
+  * Code - Code for internal use
 
 _BookStock List table ::_
   * Stock date -
@@ -210,3 +212,5 @@ _Invoice Line Item(s) table ::_
   * Book Name -
   * Quantity -
   * Rate -
+[Top&uarr;](#top)   
+***
