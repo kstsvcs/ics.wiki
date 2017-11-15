@@ -20,6 +20,7 @@
 [Auto Followup](#auto-followup)   
 [Campaign Management](#campaign-management)   
 [Book Distribution Scores](#book-distribution-scores)   
+[Data Model](#data-model)
 ***
 ## [Purpose](#purpose) 
 To enable book distribution and capture details.  
@@ -31,9 +32,9 @@ Book distributor goes to the Jivadaya department to get books for distribution. 
 ***
 ## [Roles](#roles) 
 Roles involved in this module:   
-1. JDADMIN(ROLE_JIVADAYA_ADMIN)   
-2. Jivadaya Clerk(ROLE_JIVADAYA_CLERK)    
-3. Jivadaya User(ROLE_JIVADAYA_USER)   
+1. Jivadaya Admin   
+2. Jivadaya Clerk    
+3. Jivadaya User   
 [Top&uarr;](#top)   
 ***
 ## [Jivadaya Configuration](#jivadaya-configuration)
@@ -143,3 +144,69 @@ CRU(D?) operations for campaign can be done from the Campaign Management tab.
 Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a particular date can be printed by clicking on the print button and entering date on the dialog opened and clicking on the OK button.   
 [Top&uarr;](#top)   
 ***
+## [Data Model](#data-model)
+ **Individual tab --** It shows Individual list table,data model of this table as follows 
+ _Individual List table ::_
+  * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
+  * Legal Name -(String) Individual's real Name.
+  * Initiated Name -(String) initiated name(if any) of an Individual
+  * DoB -(Date) date of birth of an individual.
+  * Address -(String) Address of an individual.
+  * Phone -(String) Mobile No of an individual
+  * Email -(String) Email id of an individual
+  * Relationship - (Relationship) relation with family  or any individual.
+  * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
+  * Status - (String) present status of an individual. eg. Active,Inactive.
+  * Category -
+
+**Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.
+ _Book List table ::_ 
+  * Name -(String)
+  * Author -
+  * Publisher -
+  * Category -
+  * Type -
+  * Language -
+  * Alias -
+  * Cost Price -
+  * Sell Price
+  * Stock -
+  * Reorder Level -
+  * Point -
+  * Code -
+
+_BookStock List table ::_
+  * Stock date -
+  * Quantity -
+  * Price -
+
+**Order Management tab --** It shows 2 tables one is order details and other is order item detils,data model of these tables as follows.
+ _BookOrder List table ::_ 
+  * Team -
+  * Comments -
+  * Order No -
+  * Order Date -
+  * Status -
+  * Challan -
+  * IcsId
+  * PlacedBy
+  
+_Book Order Line Item(s) List table ::_ 
+  * Name -
+  * Quantity -
+
+**Inward Entry tab --** It shows 2 tables one inward invoice and other is Invoice Line Item(s),data model of these tables as follows.
+_Inward invoice table ::_ 
+  * Invoice No -
+  * Date -
+  * Supplier - 
+  * Invoice Amount -
+  * Status -
+  * Comments -
+  * Due Date -
+  * Payment Reference -
+  
+_Invoice Line Item(s) table ::_ 
+  * Book Name -
+  * Quantity -
+  * Rate -
