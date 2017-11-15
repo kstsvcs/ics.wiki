@@ -178,9 +178,9 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * Code - Code for internal use
 
 _BookStock List table ::_
-  * Stock date -
-  * Quantity -
-  * Price -
+  * Stock date - Date on which the book stock was added
+  * Quantity - Number of books in the stock added
+  * Price - Price of the books in the stock added
 
 **Order Management tab --** It shows 2 tables one is order details and other is order item detils,data model of these tables as follows.
  _BookOrder List table ::_ 
