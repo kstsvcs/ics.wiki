@@ -157,9 +157,9 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * Relationship - (Relationship) relation with family  or any individual.
   * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
   * Status - (String) present status of an individual. eg. Active,Inactive.
-  * Category -
+  * Category - to be removed
   * PAN - PAN No. of the individual
-  * GST - 
+  * GST - GST number
 
 **Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.
  _Book List table ::_ 
@@ -176,6 +176,7 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * Reorder Level - Number of books left in the stock when it needs to be reordered
   * Point - Points vary according to the type of the book. 
   * Code - Code for internal use
+  * Orderable - Set to false in case Jivadaya wants to temporarily disable the ordering of some book
 
 _BookStock List table ::_
   * Stock date - Date on which the book stock was added
@@ -184,33 +185,57 @@ _BookStock List table ::_
 
 **Order Management tab --** It shows 2 tables one is order details and other is order item detils,data model of these tables as follows.
  _BookOrder List table ::_ 
-  * Team -
-  * Comments -
-  * Order No -
-  * Order Date -
-  * Status -
-  * Challan -
-  * IcsId
-  * PlacedBy
+  * Order No - Auto generated when the order is created
+  * Order Date - Date on which the order is created
+  * Status - Status of order - Draft, Submitted, In-Progress, Fulfilled, Cancelled, Rejected
+  * Challan - Challan created for the order
+  * IcsId - Ics Id of the book distributor for whom the order has been placed
+  * PlacedBy - Name of the book distributor for whom the order has been placed
+  * ContactNo - Contact number of the book distributor
+  * CreatedBy - Jivadaya person who has created the order
+  * Team - Team of individuals who are going to distribute the books with the book distributor. (For announcing scores)
+  * Comments - Comments about the order
   
 _Book Order Line Item(s) List table ::_ 
-  * Name -
-  * Quantity -
+  * Name - Name of the book 
+  * Quantity - Quantity of the book
 
 **Inward Entry tab --** It shows 2 tables one inward invoice and other is Invoice Line Item(s),data model of these tables as follows.
 _Inward invoice table ::_ 
-  * Invoice No -
-  * Date -
-  * Supplier - 
-  * Invoice Amount -
-  * Status -
-  * Comments -
-  * Due Date -
-  * Payment Reference -
+  * Invoice No - Free text entered by the Jivadaya Clerk
+  * Date - Date on which the invoice is created
+  * Supplier - Supplier name from whom books are being purchased. Book distributor name in case the invoice is for books being returned by the book distributor.
+  * Invoice Amount - Amount worth the books purchased from the supplier / returned by the book distributor
+  * Status - Status of the invoice - DRAFT, PREPARED, SENT, CANCELLED, PAID, HOLD
+  * Comments - Comments about the invoice
+  * Due Date - Due date by which the amount is to be paid
+  * Payment Reference - Details of the payment made to the supplier
   
 _Invoice Line Item(s) table ::_ 
-  * Book Name -
-  * Quantity -
-  * Rate -
+  * Book Name - Name of the book
+  * Quantity - Quantity of the book
+  * Rate - Rate of the book 
+
+**Challan Management tab --** It shows four grids - Challan list, Challan Line Items, Payments, Donation Record List. Data model of these tables as follows.
+_Challan List grid ::_ 
+  * ChallanNo - Auto generated when the outward challan is created (when order is issued)
+  * ChallanDate - Date on which the challan is created
+  * IcsId - Ics Id of the book distributor for whom the challan is created
+  * IssuedTo - Name of the book distributor for whom the challan is created
+  * PhoneNo - Contact number of the book distributor
+  * Status - Status of the challan - DRAFT, PREPARED, SETTLED, CANCELLED, SENT
+  * Comments - Comments about the challan
+  * SettleDate - Date on which the challan is settled
+  * ChallanAmount - Amount of the challan (Total of the line items)
+  * PaymentsReceived - Payments received for the challan
+  * ReturnValue - 
+  * SaleValue -
+  * SettleAmount - 
+  * Campaign -
+  
+_Invoice Line Item(s) table ::_ 
+  * Book Name - Name of the book
+  * Quantity - Quantity of the book
+  * Rate - Rate of the book 
 [Top&uarr;](#top)   
 ***
