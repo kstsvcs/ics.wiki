@@ -11,7 +11,7 @@
 [Cancelling a Challan](#cancelling-a-challan)   
 [Making Payment for the Challan](#making-payment-for-the-challan)   
 [Submitting donations by book distributor and using the donations to pay for challans](#submitting-donations-by-book-distributor-and-using-the-donations-to-pay-for-challans)      
-[Settling a Challan](#settling-a-challan)
+[Settling a Challan](#settling-a-challan)   
 [Entering Team Member names for book distribution](#entering-team-member-names-for-book-distribution)   
 [Sending Challan to other Department](#sending-challan-to-other-department)   
 [Making entries of invoice of books bought from supplier and books returned by book distributor](#making-entries-of-invoice-of-books-bought-from-supplier-and-books-returned-by-book-distributor)   
