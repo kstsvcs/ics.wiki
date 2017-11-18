@@ -145,7 +145,7 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
 [Top&uarr;](#top)   
 ***
 ## [Data Model](#data-model)
- **Individual tab --** It shows Individual list table,data model of this table as follows 
+ **Individual tab --** It shows Individual list table,data model of this table as follows   
  _Individual List table ::_
   * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
   * Legal Name -(String) Individual's real Name.
@@ -161,7 +161,7 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * PAN - PAN No. of the individual
   * GST - GST number
 
-**Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.
+**Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.   
  _Book List table ::_ 
   * Name -(String) Name of the book
   * Author - Author of the book
@@ -178,12 +178,12 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * Code - Code for internal use
   * Orderable - Set to false in case Jivadaya wants to temporarily disable the ordering of some book
 
-_BookStock List table ::_
+_BookStock List table ::_   
   * Stock date - Date on which the book stock was added
   * Quantity - Number of books in the stock added
   * Price - Price of the books in the stock added
 
-**Order Management tab --** It shows 2 tables one is order details and other is order item detils,data model of these tables as follows.
+**Order Management tab --** It shows 2 tables one is order details and other is order item detils,data model of these tables as follows.   
  _BookOrder List table ::_ 
   * Order No - Auto generated when the order is created
   * Order Date - Date on which the order is created
@@ -209,9 +209,9 @@ _Inward invoice table ::_
   * Status - Status of the invoice - DRAFT, PREPARED, SENT, CANCELLED, PAID, HOLD
   * Comments - Comments about the invoice
   * Due Date - Due date by which the amount is to be paid
-  * Payment Reference - Details of the payment made to the supplier
-  
-_Invoice Line Item(s) table ::_ 
+  * Payment Reference - Details of the payment made to the supplier   
+   
+_Invoice Line Item(s) table ::_    
   * Book Name - Name of the book
   * Quantity - Quantity of the book
   * Rate - Rate of the book 
@@ -228,14 +228,42 @@ _Challan List grid ::_
   * SettleDate - Date on which the challan is settled
   * ChallanAmount - Amount of the challan (Total of the line items)
   * PaymentsReceived - Payments received for the challan
-  * ReturnValue - 
-  * SaleValue -
-  * SettleAmount - 
-  * Campaign -
+  * ReturnValue - Amount yet to be received from the book distributor
+  * SaleValue - Amount worth the books distributed
+  * SettleAmount - ?
+  * Campaign - Campaign for which the challan is created 
   
-_Invoice Line Item(s) table ::_ 
-  * Book Name - Name of the book
-  * Quantity - Quantity of the book
-  * Rate - Rate of the book 
+_Challan Line Item(s) grid ::_   
+  * Name - Name of the book
+  * Rate - Rate of the book   
+  * DiscountedRate - Rate of the book after discount
+  * IssuedQuantity - Number of books issued   
+  * ReturnQuantity - Number of books returned   
+  * SoldQuantity - Number of books sold by the distributor   
+  * SaleValue - Total amount for the sold books
+   
+_Payment(s) grid ::_   
+Displays the payments made for the challan so far   
+  * Amount - Amount Paid
+  * Mode - Mode of payment. For ex. cash, cheque etc.   
+  * Details - Details of the payment entered while making the payment
+  * Date - Date of the payment
+  * Reference - Auto generated reference number for the payment
+
+_ACK Payment(s) for Distributor grid ::_   
+Displays the donation brought by the book distributor      
+  * Amount - Donation Amount
+  * Mode - Mode of donation. For ex. cash, cheque etc.   
+  * Date - Date of the donation
+  * Comments - Comments entered while making the donation entry
+  * Payment Details - ?
+  * Transaction Id - ?
+  * ReceiptReceived - ?
+  * Creator - Jivadaya Person who has made the donation entry
+  * RBNO/RNO - Auto generated number for the donation entered. 
+  * Consumed - Amount from the donation consumed for settling challan of the book distributor
+  * Available - Amount from the donation still available which can be used for settling challan of the book distributor
+
+
 [Top&uarr;](#top)   
 ***
