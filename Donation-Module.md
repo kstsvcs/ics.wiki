@@ -57,7 +57,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 ## [Receipt Book Master](#receipt-book-master)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
-3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details and click on Create button.
+3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details (for ex., Category = 'PatronCare', Book Series = 'A', Book Serial Number = 1, Starting Receipt Number = 1, Num Pages = 25, Last Book Serial Number = 10, Status = 'Blank') and click on Create button.
 (Bulk donation entry is not possible if number of receipts on the receipt book > 25).   
     [Top&uarr;](#topics-covered)   
 ***
