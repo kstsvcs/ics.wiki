@@ -133,7 +133,9 @@ When the donation executive receives a donation, he follows the following steps:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
-Login with the role PatronCare and follow the steps for [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive). Patron care users can accept donations for any cost center/scheme whereas donation executive can accept donations only for the schemes for their cost centers.
+Login with the role PatronCare and follow the steps for [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive). 
+_Patron care users can accept donations for any cost center/scheme whereas donation executive can accept donations only for the schemes for their cost centers._   
+    [Top&uarr;](#topics-covered)   
 ***
 ## [Accepting Donations by Other Users](#accepting-donations-by-other-users)   
 (For ex. Receiver)
