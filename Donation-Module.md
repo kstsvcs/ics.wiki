@@ -165,4 +165,18 @@ _Bulk donations should not be created for receipt books with number of receipts 
   * Relationships - (Relationship) relation with family  or any individual.
   * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
   * Status - (String) present status of an individual. eg. Active,Inactive.
-  * Category - to be removed
+  * Category - to be removed   
+
+ **Donation tab --** It shows the Donation Entry form, data model of this table as follows    
+  * Donor's IcsId - Ics Id of the donor.
+  * Donor Name - Donor's Name.
+  * Address - Address of the donor.
+  * City - City of the donor.
+  * State - State of the donor.
+  * Country - Country of the donor.
+  * Pin - PIN Code of the donor.
+  * Contact number - Mobile No of the donor.
+  * Email - Email id of the donor.
+  * IT PAN - PAN number of the donor.
+  * Collection Type - Can be one of 'Donation','Donation in Kind','Sale','Sale of Scrap','Sale of Books','Sukriti Deposit','Safe Custody Deposit','Settlement of loan / advances','Hundi Collections'
+  * 80G - Whether 80G receipt is to be printed for the donation.
