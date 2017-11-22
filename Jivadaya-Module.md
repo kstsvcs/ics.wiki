@@ -158,8 +158,6 @@ Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a
   * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
   * Status - (String) present status of an individual. eg. Active,Inactive.
   * Category - to be removed
-  * PAN - PAN No. of the individual
-  * GST - GST number
 
 **Book Master tab --** It shows 2 tables one is book details and other is stock detils,data model of these tables as follows.   
  _Book List table ::_ 
