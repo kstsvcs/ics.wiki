@@ -19,6 +19,7 @@
 [Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
 [Accepting Donations by Other Users](#accepting-donations-by-other-users)   
 --[Bulk Donations](#bulk-donations)   
+[Data Model](#data-model)   
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
@@ -151,3 +152,17 @@ _Patron care users can accept donations for any cost center/scheme whereas donat
 5. Enter the details and click on Create.   
 _Bulk donations should not be created for receipt books with number of receipts > 25 as maximum 25 entries can be created through this page._   
     [Top&uarr;](#topics-covered)   
+## [Data Model](#data-model)
+ **Individual tab --** It shows Individual list table,data model of this table as follows   
+ _Individual List table ::_
+  * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
+  * Legal Name -(String) Individual's real Name.
+  * Initiated Name -(String) initiated name(if any) of an Individual
+  * DoB -(Date) date of birth of an individual.
+  * Address -(String) Address of an individual.
+  * Phone -(String) Mobile No of an individual
+  * Email -(String) Email id of an individual
+  * Relationships - (Relationship) relation with family  or any individual.
+  * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
+  * Status - (String) present status of an individual. eg. Active,Inactive.
+  * Category - to be removed
