@@ -262,6 +262,5 @@ Displays the donation brought by the book distributor
   * Consumed - Amount from the donation consumed for settling challan of the book distributor
   * Available - Amount from the donation still available which can be used for settling challan of the book distributor
 
-
 [Top&uarr;](#top)   
 ***
