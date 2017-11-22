@@ -167,7 +167,8 @@ _Bulk donations should not be created for receipt books with number of receipts 
   * Status - (String) present status of an individual. eg. Active,Inactive.
   * Category - to be removed   
 
- **Donation tab --** It shows the Donation Entry form, data model of this table as follows    
+ **Donation tab --** 
+__Donation Entry form__ : It shows the Donation Entry form, data model for which is as follows    
   * Donor's IcsId - Ics Id of the donor.
   * Donor Name - Donor's Name.
   * Address - Address of the donor.
@@ -180,3 +181,23 @@ _Bulk donations should not be created for receipt books with number of receipts 
   * IT PAN - PAN number of the donor.
   * Collection Type - Can be one of 'Donation','Donation in Kind','Sale','Sale of Scrap','Sale of Books','Sukriti Deposit','Safe Custody Deposit','Settlement of loan / advances','Hundi Collections'
   * 80G - Whether 80G receipt is to be printed for the donation.
+  * CostCenter - Cost Center for which the donation is entered.
+  * Scheme - Scheme under which donation is entered.
+  * Payment Mode - Can be Cash, Cheque, DemandDraft, Card, DebitCard, Kind, ECS, NEFT, Transfer, RTGS, ONLINE, AgainstDonation, RTGS
+  * Amount - Amount of donation
+  * Receipt Book No - Receipt book number of the receipt being issued
+  * Receipt No - Receipt number of the receipt being issued
+  * Collected By - Donation collected by (name of the collector). 
+  * Remarks - Can be any text
+
+__Donation List page__ : It shows the Donation List, data model for which is as follows    
+  * Id - Donation id
+  * SubmissionDate - Date on which the donation is submitted to the receiver
+  * BookNo - Receipt book number of the receipt being issued
+  * Receipt No - Receipt number of the receipt being issued
+  * Donated By - Donor name
+  * Remarks - Remarks entered while making the donation entry
+  * DonorName - ?
+  * Collected By - Donation collected by (name of the collector). 
+  * Amount - Amount of donation
+  * Received By - Name of the receiver. 
