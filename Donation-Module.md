@@ -226,6 +226,33 @@ _Bulk Donation form_ : It shows the Bulk Donation Entry form, data model for whi
 
  **Donation Record tab --**    
 _DonationRecord List_ : It shows the Donation Record List, data model for which is as follows    
-  *  - 
-  *  - 
-  *  - 
+  * Scheme - Scheme under which the donation was made
+  * Member - Donor
+  * Amount - Donation amount
+  * Mode - Can be Cash, Cheque, DemandDraft, Card, DebitCard, Kind, ECS, NEFT, Transfer, RTGS, ONLINE, AgainstDonation, RTGS
+  * Donation Date - Date on which the donation was made
+  * Comments - Comments entered 
+  * Payment Details - 
+  * Transaction - 
+  * Center - Center for which donation was made
+  * ReceiptReceivedStatus - 
+  * Creator - Creator of the donation record
+  * RBNO - Receipt book number of the receipt issued
+  * RNO - Receipt number of the receipt issued
+  * LinkedDonation - Donation which is linked to the donation record
+
+_DonationRecord Create_ : It shows the Donation Record Create form, data model for which is same as Donation Entry form
+
+ **Receipt Book tab --**    
+_ReceiptBookIssued List_ : It shows the Donation Record List, data model for which is as follows    
+  * Batch Id - Batch Id of the receipt book if it is created in a batch
+  * Id - ID of the receipt book
+  * Receipt Book - Receipt Book
+  * Issued to - Devotee to whom the receipt book is issued
+  * Councellor - Councellor of the devotee to whom the receipt book is issued
+  * Issue Date - Date on which the receipt book was issued
+  * Return Date - Date on which the receipt book was returned
+  * Status - Status of the receipt book 
+  * Cash - 
+  * Cheque - 
+  * Comments - 
