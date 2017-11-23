@@ -256,3 +256,6 @@ _ReceiptBookIssued List_ : It shows the Donation Record List, data model for whi
   * Cash - 
   * Cheque - 
   * Comments - 
+
+_Issue ReceiptBook form_ : It shows the Issue ReceiptBook form, data model for which is as follows
+  *  - 
