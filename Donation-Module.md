@@ -195,9 +195,31 @@ __Donation List page__ : It shows the Donation List, data model for which is as 
   * SubmissionDate - Date on which the donation is submitted to the receiver
   * BookNo - Receipt book number of the receipt being issued
   * Receipt No - Receipt number of the receipt being issued
-  * Donated By - Donor name
+  * Donated By - Actual donor name after linking
   * Remarks - Remarks entered while making the donation entry
-  * DonorName - ?
+  * DonorName - Donor name entered while making donation entry
   * Collected By - Donation collected by (name of the collector). 
   * Amount - Amount of donation
   * Received By - Name of the receiver. 
+  * Invite for Event - Check it and Click on the 'Invite for Event' button if the donor is to be invited for an event.
+
+__Bulk Donation form__ : It shows the Bulk Donation Entry form, data model for which is as follows   
+  * Receipt book - Receipt book for which the bulk donation is to be made
+  * Issued to - The devotee whom the receipt book is issued to in the seva office (may be a collector or may further distribute the receipt books to collectors in the counsellee group to collectors)
+  * New Collector - Name of collector in case if the devotee to whom the receipt book is issued in seva office has further given the receipt book to another collector.
+  * Autoreturn receipt book - to be removed
+  * Receipt No - Receipt number in the receipt book
+  * Receipt Date - ?
+  * Amount - Donation Amount 
+  * Scheme - Scheme under which the donation is received
+  * Donor Name - Name of the donor
+  * Cash? - Mode of donaiton
+  * Cheque No - Cheque number, in case donation is received by cheque
+  * Cheque Date - Cheque date, in case donation is received by cheque
+  * Bank - Bank, in case donation is received by cheque
+  * Bank Branch / Card Type - Bank Branch in case the donation is received by cheque or Card Type if the donation is received by card
+  * Address - Address of the donor
+  * Contact Number - Contact Number of the donor
+  * Email Id - Email Id of the donor
+  * IT PAN - PAN number of the donor
+  * Comment - Comment can be any text
