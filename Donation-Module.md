@@ -167,8 +167,8 @@ _Bulk donations should not be created for receipt books with number of receipts 
   * Status - (String) present status of an individual. eg. Active,Inactive.
   * Category - to be removed   
 
- **Donation tab --** 
-__Donation Entry form__ : It shows the Donation Entry form, data model for which is as follows    
+ **Donation tab --**    
+_Donation Entry form_ : It shows the Donation Entry form, data model for which is as follows    
   * Donor's IcsId - Ics Id of the donor.
   * Donor Name - Donor's Name.
   * Address - Address of the donor.
@@ -190,7 +190,7 @@ __Donation Entry form__ : It shows the Donation Entry form, data model for which
   * Collected By - Donation collected by (name of the collector). 
   * Remarks - Can be any text
 
-__Donation List page__ : It shows the Donation List, data model for which is as follows    
+_Donation List page_ : It shows the Donation List, data model for which is as follows    
   * Id - Donation id
   * SubmissionDate - Date on which the donation is submitted to the receiver
   * BookNo - Receipt book number of the receipt being issued
@@ -203,7 +203,7 @@ __Donation List page__ : It shows the Donation List, data model for which is as 
   * Received By - Name of the receiver. 
   * Invite for Event - Check it and Click on the 'Invite for Event' button if the donor is to be invited for an event.
 
-__Bulk Donation form__ : It shows the Bulk Donation Entry form, data model for which is as follows   
+_Bulk Donation form_ : It shows the Bulk Donation Entry form, data model for which is as follows   
   * Receipt book - Receipt book for which the bulk donation is to be made
   * Issued to - The devotee whom the receipt book is issued to in the seva office (may be a collector or may further distribute the receipt books to collectors in the counsellee group to collectors)
   * New Collector - Name of collector in case if the devotee to whom the receipt book is issued in seva office has further given the receipt book to another collector.
@@ -223,3 +223,9 @@ __Bulk Donation form__ : It shows the Bulk Donation Entry form, data model for w
   * Email Id - Email Id of the donor
   * IT PAN - PAN number of the donor
   * Comment - Comment can be any text
+
+ **Donation Record tab --**    
+_DonationRecord List_ : It shows the Donation Record List, data model for which is as follows    
+  *  - 
+  *  - 
+  *  - 
