@@ -265,8 +265,9 @@ _Issue ReceiptBook form_ : It shows the Issue ReceiptBook form, data model for w
   * Comments - Can be any text
 
 _Receipt Book Issues Status grid_ : It shows the Receipt Book Issues Status grid, data model for which is as follows    
-  *  - 
-  *  - 
-  *  - 
-  *  - 
-  *  - 
+  * BookSeries - Receipt book series
+  * BookNo - Receipt Book number
+  * IssuedTo - Devotee to whom the receipt book is issued
+  * NumDonations - Number of donations collected through the receipt book (number of receipts issued)
+  * DonationAmount - Totla amount of donation collected through the receipt book
+  * BookStatus - Can be one of 'Submitted','Filled','Partly Filled','Blank','Lost','Damaged','Faulty','Hold'
