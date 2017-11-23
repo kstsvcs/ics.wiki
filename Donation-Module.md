@@ -258,4 +258,15 @@ _ReceiptBookIssued List_ : It shows the Donation Record List, data model for whi
   * Comments - 
 
 _Issue ReceiptBook form_ : It shows the Issue ReceiptBook form, data model for which is as follows
+  * Receipt Book(s) - Receipt Book to be issued
+  * Issued To - Devotee to whom the receipt book is being issued
+  * Councellor - Councellor of the devotee to whom the receipt book is being issued
+  * Issue Date - Date on which the receipt book is being issued
+  * Comments - Can be any text
+
+_Receipt Book Issues Status grid_ : It shows the Receipt Book Issues Status grid, data model for which is as follows    
+  *  - 
+  *  - 
+  *  - 
+  *  - 
   *  - 
