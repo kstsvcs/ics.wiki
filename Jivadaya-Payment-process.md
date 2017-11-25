@@ -12,5 +12,8 @@ Steps -
  edit the record from a table -> change the amount and save
 
 
+Note :+1: another way to change the amount is by approaching ACC ADMIN.
+
+
 
                                            
