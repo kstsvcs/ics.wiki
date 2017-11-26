@@ -4,6 +4,7 @@
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Creation](#receipt-book-creation)   
 [Receipt Book Issue](#receipt-book-issue)   
+[Receipt Book Return](#receipt-book-return)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
 [Configuration](#configuration)   
@@ -72,7 +73,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 ## [Receipt Book Return](#receipt-book-return)
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the Receipt Book name which is to be returned in the grid.
-3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.
+3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
