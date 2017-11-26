@@ -2,7 +2,8 @@
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
 [Roles and Rights](#roles-and-rights)   
-[Receipt Book Master](#receipt-book-master)   
+[Receipt Book Creation](#receipt-book-creation)   
+[Receipt Book Issue](#receipt-book-issue)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
 [Configuration](#configuration)   
@@ -55,11 +56,17 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
     [Top&uarr;](#topics-covered)   
 ***
 
-## [Receipt Book Master](#receipt-book-master)
+## [Receipt Book Creation](#receipt-book-creation)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
 3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details (for ex., Category = 'PatronCare', Book Series = 'A', Book Serial Number = 1, Starting Receipt Number = 1, Num Pages = 25, Last Book Serial Number = 10, Status = 'Blank') and click on Create button.
 (Bulk donation entry is not possible if number of receipts on the receipt book > 25).   
+    [Top&uarr;](#topics-covered)   
+***
+## [Receipt Book Issue](#receipt-book-issue)   
+1. Login as Donation Admin   
+2. Click on 'Receipt Book' tab, then click on the 'Issue ReceiptBook' link on the navigation bar.   
+3. On the 'Issue ReceiptBook' page, enter the details and click on 'Issue'.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
