@@ -69,6 +69,12 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 3. On the 'Issue ReceiptBook' page, enter the details and click on 'Issue'.   
     [Top&uarr;](#topics-covered)   
 ***
+## [Receipt Book Return](#receipt-book-return)
+1. Login as Donation Admin   
+2. Click on 'Receipt Book' tab, then click on the Receipt Book name which is to be returned in the grid.
+3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.
+    [Top&uarr;](#topics-covered)   
+***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
 1. Login with a user with role AccountsAdmin.
 2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.
