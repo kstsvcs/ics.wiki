@@ -3,9 +3,11 @@
 [Accepting Donations](#accepting-donations)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book](#receipt-book)   
---[Receipt Book Creation](#receipt-book-creation)   
---[Receipt Book Issue](#receipt-book-issue)   
---[Receipt Book Return](#receipt-book-return)   
+--[Creation](#creation)   
+--[Issue](#issue)   
+--[Return](#return)   
+--[Data Entry](#data-entry)   
+--[Reports](#reports)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
 [Configuration](#configuration)   
@@ -58,24 +60,41 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
     [Top&uarr;](#topics-covered)   
 ***
 ## [Receipt Book](#receipt-book)
-### [Receipt Book Creation](#receipt-book-creation)
+### [Creation](#creation)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
 3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details (for ex., Category = 'PatronCare', Book Series = 'A', Book Serial Number = 1, Starting Receipt Number = 1, Num Pages = 25, Last Book Serial Number = 10, Status = 'Blank') and click on Create button.
 (Bulk donation entry is not possible if number of receipts on the receipt book > 25).   
     [Top&uarr;](#topics-covered)   
 
-### [Receipt Book Issue](#receipt-book-issue)   
+### [Issue](#issue)   
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the 'Issue ReceiptBook' link on the navigation bar.   
 3. On the 'Issue ReceiptBook' page, enter the details and click on 'Issue'.   
     [Top&uarr;](#topics-covered)   
 
-### [Receipt Book Return](#receipt-book-return)
+### [Return](#return)
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the Receipt Book name which is to be returned in the grid.
 3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.   
     [Top&uarr;](#topics-covered)   
+
+### [Data Entry](#data-entry)
+1. Login as a receiver. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves).   
+Donation entries can be made either one by one or in bulk.
+**A. Donation Entry one at a time:**
+2. Go to Donation tab. 
+3. Enter the details for a receipt and click Create.
+4. Similarly make donation entries for each receipt.
+**B. Donation Entry in Bulk:**
+2. Go to Donation tab.
+3. Click on Bulk Donation in navigation bar.
+4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.
+5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.
+    [Top&uarr;](#topics-covered)   
+
+### [Reports](#reports)
+
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
 1. Login with a user with role AccountsAdmin.
