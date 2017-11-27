@@ -2,7 +2,7 @@
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
 [Roles and Rights](#roles-and-rights)   
-[Receipt Book](#receipt-book)   
+[Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
 --[Issue](#issue)   
 --[Return](#return)   
@@ -59,7 +59,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
-## [Receipt Book](#receipt-book)
+## [Receipt Book Management](#receipt-book-management)
 ### [Creation](#creation)
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
@@ -97,7 +97,7 @@ Donation entries can be made either one by one or in bulk.
 Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.
 1. Go to Reports tab.
 2. Click on 'Daily Transaction Report' link.
-3. On the 'Daily Transaction Report' page, enter the details and click Report.
+3. On the 'Daily Transaction Report' page, enter the details and click Report.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
