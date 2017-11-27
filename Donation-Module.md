@@ -90,11 +90,15 @@ Donation entries can be made either one by one or in bulk.
 2. Go to Donation tab.
 3. Click on Bulk Donation in navigation bar.
 4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.
-5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.
+5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.   
     [Top&uarr;](#topics-covered)   
 
 ### [Reports](#reports)
-
+Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.
+1. Go to Reports tab.
+2. Click on 'Daily Transaction Report' link.
+3. On the 'Daily Transaction Report' page, enter the details and click Report.
+    [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
 1. Login with a user with role AccountsAdmin.
