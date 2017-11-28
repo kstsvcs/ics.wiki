@@ -102,7 +102,7 @@ The amount will be deducted from the Ack Payment and will be displayed in the 'C
 1. Select a challan in the Challan List grid on Challan Management page and click on the Team button below the grid.   
 2. Enter comma separated names of team members for book distribution for the selected challan and click on Submit button.   
 3. Team member names will appear on the gridlist and also the print dialog for the BookScore report.   
-_Team member names can also be added when the challan status is DRAFT or PREPARED or SETTLED(?)_
+_Team member names can also be added when the challan status is DRAFT or PREPARED or SETTLED(?)_   
 [Top&uarr;](#top)   
 ***
 ## [Sending Challan to other Department](#sending-challan-to-other-department)
