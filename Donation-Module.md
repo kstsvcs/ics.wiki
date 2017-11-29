@@ -24,7 +24,7 @@
 [Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
 [Accepting Donations by Other Users](#accepting-donations-by-other-users)   
 --[Bulk Donations](#bulk-donations)   
-[ECS Donation Process](#ecs-donation-process)
+[ECS Donation Process](#ecs-donation-process)   
 [Data Model](#data-model)   
 ## [Purpose](#purpose) 
 To receive Laxmi   
