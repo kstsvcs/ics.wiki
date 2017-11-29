@@ -24,6 +24,7 @@
 [Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
 [Accepting Donations by Other Users](#accepting-donations-by-other-users)   
 --[Bulk Donations](#bulk-donations)   
+[ECS Donation Process](#ecs-donation-process)
 [Data Model](#data-model)   
 ## [Purpose](#purpose) 
 To receive Laxmi   
@@ -191,20 +192,22 @@ _Patron care users can accept donations for any cost center/scheme whereas donat
 _Bulk donations should not be created for receipt books with number of receipts > 25 as maximum 25 entries can be created through this page._   
     [Top&uarr;](#topics-covered)   
 ***
-## ECS Donation Process
+## [ECS Donation Process](#ecs-donation-process)
 ### Creating user and assigning role
 1. Login as icsadmin.   
 2. Create a user and assign the roles 'Donation Executive' and 'ReceiverECS' from role/gridlist page with department to which the scheme belongs against which ecs donations are to be accepted.   
-3. Login as the above user and from Search page, serach for the ecs donor and click on the legal name to go to the individual/show page.   
-4. Click the AssociateScheme link.   
-5. Enter the details. Do not select Centre. The most important field is ConsumerNo ie a unique identifier that is used later in many steps. Click Create.
-6. Go to the Show Individual page and check if the just created Scheme Membership is displayed in the SchemeMembership List grid in the SchemeMemberships tab.   
-7. Click on the commitment tab and add the record in the Commitment List grid with ECSMandate as the Consumer Number mentioned in #5 above. Save.   
-8. Go to the 'Upload ECS Donations' tab and browse the csv file with the columns 'Consumer code', 'TPSL Transaction ID', 	'Customer Name', 'Amount', 'Date', 'Reason Code', 'Reason description'.   
+### Associating scheme and commitment to the ecs donor
+1. Login as the above user and from Search page, serach for the ecs donor and click on the legal name to go to the individual/show page.   
+2. Click the AssociateScheme link.   
+3. Enter the details. Do not select Centre. The most important field is ConsumerNo ie a unique identifier that is used later in many steps. Click Create.
+4. Go to the Show Individual page and check if the just created Scheme Membership is displayed in the SchemeMembership List grid in the SchemeMemberships tab.   
+5. Click on the commitment tab and add the record in the Commitment List grid with ECSMandate as the Consumer Number mentioned in #3 above. Save.   
+### Uploading ECS Donations
+1. Go to the 'Upload ECS Donations' tab and browse the csv file with the columns 'Consumer code', 'TPSL Transaction ID', 	'Customer Name', 'Amount', 'Date', 'Reason Code', 'Reason description'.   
 _Sample data: 1234,1629914037,ECS Donor,2200,20170912,,_   
 Click on 'Process Data' and click Ok on the confirmation dialog.   
-9. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
-10. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
+2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
+3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)
