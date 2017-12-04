@@ -19,7 +19,7 @@
 [Exchanging Books by Distributor](#exchanging-books-by-distributor)   
 [Auto Followup](#auto-followup)   
 [Campaign Management](#campaign-management)   
-[Book Distribution Scores](#book-distribution-scores)   
+[Book Distribution Scores Announcement Process](#book-distribution-scores-announcement-process)   
 [Data Model](#data-model)
 ***
 ## [Purpose](#purpose) 
@@ -142,8 +142,13 @@ CRU(D?) operations for campaign can be done from the Campaign Management tab.
 3. Selecting the challan will display the expenses of the challan in the Expenses grid.   
 [Top&uarr;](#top)   
 ***
-## [Book Distribution Scores](#book-distribution-scores)
-Datewise Book Distribution Scores can be viewed on the Scores page. Scores for a particular date can be printed by clicking on the print button and entering date on the dialog opened and clicking on the OK button.   
+## [Book Distribution Scores Announcement Process](#book-distribution-scores-announcement-process)
+Book distribution scores records are created after the challan is settled.   
+1. Go to Reports -> BookScore Report.   
+2. Select a record for which the announcement is to be made from the BookScore List grid.   
+3. If the Status is DRAFT then click on the Generate button below the grid. 
+4. Select the record and if the Status is GENERATED the click on the Announce button below the grid.   
+A dialog will be opened with the scores for announcement. Only the scores for the records of which the Status is ANNOUNCED will be displayed. The scores can be printed by clicking the Print button on the dialog.       
 [Top&uarr;](#top)   
 ***
 ## [Data Model](#data-model)
