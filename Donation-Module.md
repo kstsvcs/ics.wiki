@@ -323,10 +323,22 @@ _Issue ReceiptBook form_ : It shows the Issue ReceiptBook form, data model for w
   * Issue Date - Date on which the receipt book is being issued
   * Comments - Can be any text
 
-_Receipt Book Issues Status grid_ : It shows the Receipt Book Issues Status grid, data model for which is as follows    
+_Receipt Book Issued Status grid_ : It shows the Receipt Book Issued Status grid, data model for which is as follows    
   * BookSeries - Receipt book series
   * BookNo - Receipt Book number
   * IssuedTo - Devotee to whom the receipt book is issued
   * NumDonations - Number of donations collected through the receipt book (number of receipts issued)
   * DonationAmount - Totla amount of donation collected through the receipt book
-  * BookStatus - Can be one of 'Submitted', 'Filled', 'Partly Filled', 'Blank', 'Lost', 'Damaged', 'Faulty', 'Hold'
+  * BookStatus - Can be one of 'Submitted', 'Filled', 'Partly Filled', 'Blank', 'Lost', 'Damaged', 'Faulty', 'Hold'.   
+   
+_ReceiptBook List grid_ : It shows the Receipt Book List grid, data model for which is as follows    
+  * Id - Receipt book id
+  * Category - Receipt book category
+  * Book Series - Receipt book series
+  * Book Serial Number - Receipt book serial number
+  * Status - Status of the Receipt book. Can be one of 'Submitted', 'Filled', 'Partly Filled', 'Blank', 'Lost', 'Damaged', 'Faulty', 'Hold'.   
+  * Comments - Can be any text
+  
+
+    [Top&uarr;](#topics-covered)   
+***
