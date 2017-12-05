@@ -271,7 +271,7 @@ Displays the donation brought by the book distributor
 
 **Campaign Management tab --** It shows four grids - Campaign list, Challan List, Expense(s), Book Price List. Data model of these tables as follows.
 _Campaign List grid ::_ 
-  * Name - Name of the campaign   
+  * Name - Name of the campaign (should be unique)  
   * Description - Can be any text   
   * FromDate - Date from which the campaign starts   
   * TillDate - Date till which the campaign continues   
@@ -292,6 +292,19 @@ _Challan List grid ::_ When a campaign is selected from the Campaign List grid, 
   * ReturnValue - Amount yet to be received from the book distributor
   * SaleValue - Amount worth the books distributed
   * SettleAmount - The amount at which the challan was settled
-  * Category - Category of the challan. Value in this field is the campaign name in case the challan is created for a campaign
+  * Category - Category of the challan. Value in this field is the campaign name in case the challan is created for a campaign   
+
+_Expense(s) grid ::_ When a challan is selected from the Challan List grid, all the expense records for the challan are displayed in the Expense(s) grid. Data model for the Expense(s) grid is as follows:
+  * Amount - Challan Number   
+  * ExpenseDate - Creation date of the challan
+  * Type - IcsId of the book distributor to whom the challan was issued
+  * Category - IcsId of the book distributor to whom the challan was issued
+  * Description - IcsId of the book distributor to whom the challan was issued
+  * RaisedOn - IcsId of the book distributor to whom the challan was issued
+  * Status - IcsId of the book distributor to whom the challan was issued
+  * ApprovedAmount - IcsId of the book distributor to whom the challan was issued
+  * ApprovalDate - IcsId of the book distributor to whom the challan was issued
+  * ApprovalComment - IcsId of the book distributor to whom the challan was issued
+
 [Top&uarr;](#top)   
 ***
