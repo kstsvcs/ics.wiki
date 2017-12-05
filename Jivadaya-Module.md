@@ -138,7 +138,7 @@ If challan is not settled within 40 days, an email and sms is sent to the Jivada
 ## [Campaign Management](#campaign-management)   
 CRU(D?) operations for campaign can be done from the Campaign Management tab.   
 1. Create a campaign.   
-2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, enter the category of the campaign followed by space followed by fromDate of the campaign in dd-MM-yyyy format. For ex., if the category of the campaign is 'MSF' and fromDate is 11th Oct 2017, then in the category field of the challan enter 'MSF 11-10-2017' and save. The challan will be added to the campaign in the Campaign Management tab.   
+2. To add challans to the campaign: From the challan management tab, select the challan to be added to the campaign and edit it. In the category field of the challan, select the name of the campaign and save. The challan will be added to the campaign in the Campaign Management tab.   
 3. Selecting the challan will display the expenses of the challan in the Expenses grid.   
 [Top&uarr;](#top)   
 ***
@@ -235,7 +235,7 @@ _Challan List grid ::_
   * PaymentsReceived - Payments received for the challan
   * ReturnValue - Amount yet to be received from the book distributor
   * SaleValue - Amount worth the books distributed
-  * SettleAmount - ?
+  * SettleAmount - The amount at which the challan was settled
   * Campaign - Campaign for which the challan is created 
   
 _Challan Line Item(s) grid ::_   
@@ -255,7 +255,7 @@ Displays the payments made for the challan so far
   * Date - Date of the payment
   * Reference - Auto generated reference number for the payment
 
-_ACK Payment(s) for Distributor grid ::_   
+_ACK Payment(s) for Distributor / Donation Record List grid ::_   
 Displays the donation brought by the book distributor      
   * Amount - Donation Amount
   * Mode - Mode of donation. For ex. cash, cheque etc.   
@@ -267,7 +267,31 @@ Displays the donation brought by the book distributor
   * Creator - Jivadaya Person who has made the donation entry
   * RBNO/RNO - Auto generated number for the donation entered. 
   * Consumed - Amount from the donation consumed for settling challan of the book distributor
-  * Available - Amount from the donation still available which can be used for settling challan of the book distributor
+  * Available - Amount from the donation still available which can be used for settling challan of the book distributor   
 
+**Campaign Management tab --** It shows four grids - Campaign list, Challan List, Expense(s), Book Price List. Data model of these tables as follows.
+_Campaign List grid ::_ 
+  * Name - Name of the campaign   
+  * Description - Can be any text   
+  * FromDate - Date from which the campaign starts   
+  * TillDate - Date till which the campaign continues   
+  * Category - Category of the campaign.    
+  * Status - Can be any one of 'Active', 'Inactive' or 'Deleted'.
+   
+_Challan List grid ::_ When a campaign is selected from the Campaign List grid, all the challans for the campaign are displayed in the Challan List grid. Data model for the Challan List grid is as follows:
+  * ChallanNo - Challan Number   
+  * ChallanDate - Creation date of the challan
+  * IcsId - IcsId of the book distributor to whom the challan was issued
+  * IssuedTo - The book distributor to whom the challan was issued   
+  * PhoneNo - Phone Number of the book distributor to whom the challan was issued
+  * Status - Status of the challan. Can be one of DRAFT,  PREPARED, SETTLED, CANCELLED or SENT.
+  * Comments - Comments about the challan (text entered when the challan was created)
+  * SettleDate - If the challan is settled, then the date on which the challan was settled
+  * ChallanAmount - Amount of the challan (Total of the line items)
+  * PaymentsReceived - Payments received for the challan
+  * ReturnValue - Amount yet to be received from the book distributor
+  * SaleValue - Amount worth the books distributed
+  * SettleAmount - The amount at which the challan was settled
+  * Category - Category of the challan. Value in this field is the campaign name in case the challan is created for a campaign
 [Top&uarr;](#top)   
 ***
