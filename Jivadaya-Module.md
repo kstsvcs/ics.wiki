@@ -295,16 +295,24 @@ _Challan List grid ::_ When a campaign is selected from the Campaign List grid, 
   * Category - Category of the challan. Value in this field is the campaign name in case the challan is created for a campaign   
 
 _Expense(s) grid ::_ When a challan is selected from the Challan List grid, all the expense records for the challan are displayed in the Expense(s) grid. Data model for the Expense(s) grid is as follows:
-  * Amount - Challan Number   
-  * ExpenseDate - Creation date of the challan
-  * Type - IcsId of the book distributor to whom the challan was issued
-  * Category - IcsId of the book distributor to whom the challan was issued
-  * Description - IcsId of the book distributor to whom the challan was issued
-  * RaisedOn - IcsId of the book distributor to whom the challan was issued
-  * Status - IcsId of the book distributor to whom the challan was issued
-  * ApprovedAmount - IcsId of the book distributor to whom the challan was issued
-  * ApprovalDate - IcsId of the book distributor to whom the challan was issued
-  * ApprovalComment - IcsId of the book distributor to whom the challan was issued
+  * Amount - Expense amount   
+  * ExpenseDate - Date of the expense
+  * Type - 
+  * Category - 
+  * Description - Can be any text
+  * RaisedOn - Raised on date
+  * Status - 
+  * ApprovedAmount - Amount approved
+  * ApprovalDate - Amount approval date
+  * ApprovalComment - Can be any text
 
+_Book Price List grid ::_ Book Price List for a campaign. Data model for the Book Price List grid is as follows:
+  * BookName - Name of the book   
+  * Author - Author of the book
+  * Publisher - Publisher of the book
+  * Category - Ex. Normal, Deluxe, Pocket etc.
+  * Type - Ex. Small, Medium, Big, MahaBig etc.
+  * Language - Language of the book
+  * Price - Price of the book
 [Top&uarr;](#top)   
 ***
