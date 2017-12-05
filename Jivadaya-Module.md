@@ -313,6 +313,6 @@ _Book Price List grid ::_ Book Price List for a campaign. Data model for the Boo
   * Category - Ex. Normal, Deluxe, Pocket etc.
   * Type - Ex. Small, Medium, Big, MahaBig etc.
   * Language - Language of the book
-  * Price - Price of the book
+  * Price - Price of the book   
 [Top&uarr;](#top)   
 ***
