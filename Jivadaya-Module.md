@@ -9,6 +9,7 @@
 [Issuing Book Order](#issuing-book-order)   
 [Preparing the Challan](#preparing-the-challan)   
 [Cancelling a Challan](#cancelling-a-challan)   
+[Printing a Challan](#printing-a-challan)   
 [Making Payment for the Challan](#making-payment-for-the-challan)   
 [Submitting donations by book distributor and using the donations to pay for challans](#submitting-donations-by-book-distributor-and-using-the-donations-to-pay-for-challans)      
 [Settling a Challan](#settling-a-challan)   
@@ -75,7 +76,17 @@ Click on the Prepare button below the Inward Invoice List grid / Challan List gr
 [Top&uarr;](#top)   
 ***
 ## [Cancelling a Challan](#cancelling-a-challan)
-Selecting a challan in the BookOrder List grid and clicking on Cancel button below the grid will set the status of the challan to 'CANCELLED'. The challan cannot be used further. Only challans with status = 'DRAFT' can be cancelled.   
+Selecting a challan in the Challan List grid and clicking on Cancel button below the grid will set the status of the challan to 'CANCELLED'. The challan cannot be used further. Only challans with status = 'DRAFT' can be cancelled.   
+[Top&uarr;](#top)   
+***
+## [Printing a Challan](#printing-a-challan)
+Selecting a challan in the Challan List grid and clicking on Print button below the grid will open the Print Challan dialog. Clicking the Print button on this dialog will print the challan.   
+[Top&uarr;](#top)   
+***
+## [Print Bill](#print-bill)
+1. Selecting a challan in the Challan List grid and clicking on PrintBill button below the grid will open the Bill Details dialog. 
+2. Enter the details on the dialog and click ok.   
+3. Bill of Supply dialog will be displayed. Clicking on the Print button on this dialog will print the bill.      
 [Top&uarr;](#top)   
 ***
 ## [Making Payment for the Challan](#making-payment-for-the-challan)
