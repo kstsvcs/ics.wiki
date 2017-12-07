@@ -10,6 +10,7 @@
 [Preparing the Challan](#preparing-the-challan)   
 [Cancelling a Challan](#cancelling-a-challan)   
 [Printing a Challan](#printing-a-challan)   
+[Print Bill](#print-bill)   
 [Making Payment for the Challan](#making-payment-for-the-challan)   
 [Submitting donations by book distributor and using the donations to pay for challans](#submitting-donations-by-book-distributor-and-using-the-donations-to-pay-for-challans)      
 [Settling a Challan](#settling-a-challan)   
