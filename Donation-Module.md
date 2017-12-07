@@ -338,6 +338,16 @@ _ReceiptBook List grid_ : It shows the Receipt Book List grid, data model for wh
   * Book Serial Number - Receipt book serial number
   * Status - Status of the Receipt book. Can be one of 'Submitted', 'Filled', 'Partly Filled', 'Blank', 'Lost', 'Damaged', 'Faulty', 'Hold'.   
   * Comments - Can be any text
+
+_Create ReceiptBook form_: To create receipt books in bulk starting from the 'Book Serial Number' to 'Last Book Serial Number'. Data model is as follows:
+  * Category - Receipt book category
+  * Book Series - Receipt book series
+  * Book Serial Number - Receipt book serial number
+  * Starting Receipt Number - Starting Receipt Number for the receipt book
+  * Num Pages - Number of receipts in the receipt book
+  * Last Book Serial Number - Serial Number of the last receipt book
+  * Status - Can be one of 'Blank' or 'Hold'.
+  * Comments - Can be any text
   
 
     [Top&uarr;](#topics-covered)   
