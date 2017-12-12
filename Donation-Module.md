@@ -6,6 +6,7 @@
 --[Creation](#creation)   
 --[Issue](#issue)   
 --[Return](#return)   
+--[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)   
 --[Reports](#reports)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
@@ -78,6 +79,12 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the Receipt Book name which is to be returned in the grid.
 3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.   
+    [Top&uarr;](#topics-covered)   
+
+### [QuickReturn](#quickreturn)   
+1. Login as Donation Admin   
+2. Click on 'Receipt Book' tab, then click on the QuickReturn link in the navigation bar.
+3. On the 'Return Receipt Book' dialog, enter the details and click Return.   
     [Top&uarr;](#topics-covered)   
 
 ### [Data Entry](#data-entry)
