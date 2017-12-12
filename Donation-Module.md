@@ -82,11 +82,11 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 
 ### [Data Entry](#data-entry)
 1. Login as a receiver. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves).   
-Donation entries can be made either one by one or in bulk.
+Donation entries can be made either one by one or in bulk.   
 **A. Donation Entry one at a time:**
 2. Go to Donation tab. 
 3. Enter the details for a receipt and click Create.
-4. Similarly make donation entries for each receipt.
+4. Similarly make donation entries for each receipt.   
 **B. Donation Entry in Bulk:**
 2. Go to Donation tab.
 3. Click on Bulk Donation in navigation bar.
