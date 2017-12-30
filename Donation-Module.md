@@ -48,7 +48,8 @@ Receipt books are issued to collectors who collect donations. The receipt books 
 1. Login with the receiver role.   
 2. Go to Bulk Donation page, enter the Receipt book and the donation details and create.   
 3. Login with the role Donation Admin / Donation Manager.   
-4. Go to Dummy Donations page and open the donations from the Dummy Donations list and map donations.
+4. Go to Dummy Donations page and open the donations from the Dummy Donations list and map donations.   
+
 As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.   
 
 Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
