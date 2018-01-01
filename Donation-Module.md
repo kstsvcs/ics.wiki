@@ -13,6 +13,7 @@
 ----[Creating user and assigning role](#creating-user-and-assigning-role)   
 ----[Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor)   
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
+--[F. Hundi Collection](#f-hundi-collection)
 [EDTR](#edtr)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
@@ -37,7 +38,7 @@ To receive Laxmi
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Accepting Donations](#accepting-donations)
-### Donations can be accepted in five ways:
+### Donations can be accepted in six ways:
 ### [A. By walk-in donor](#a-by-walk-in-donor)
 When the donor gives donation directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.   
 1. Login with the receiver role.
@@ -108,7 +109,7 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
 3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
 ### [F. Hundi Collection](#f-hundi-collection)
-When the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.
+When the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [EDTR](#edtr)
