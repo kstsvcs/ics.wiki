@@ -1,6 +1,10 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
+--[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
+--[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
+----[Linking the Donor](#linking-the-donor)   
+----[Matching the Donor](#matching-the-donor)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
@@ -17,14 +21,7 @@
 --[Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)   
 --[Creating Default Collector](#creating-default-collector)   
 [Creating users for the Donation module](#creating-users-for-the-donation-module)   
-[Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)   
---[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
---[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
-----[Linking the Donor](#linking-the-donor)   
-----[Matching the Donor](#matching-the-donor)   
-[Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
-[Accepting Donations by Other Users](#accepting-donations-by-other-users)   
---[Bulk Donations](#bulk-donations)   
+
 [ECS Donation Process](#ecs-donation-process)   
 [Data Model](#data-model)   
 ## [Purpose](#purpose) 
@@ -32,8 +29,8 @@ To receive Laxmi
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Accepting Donations](#accepting-donations)
-### Donations can be accepted in three ways
-#### A. By walk-in donor
+### Donations can be accepted in five ways:
+### A. By walk-in donor
 When the donor gives donation directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.   
 1. Login with the receiver role.
 2. Accept the donation from the donor and give receipt.   
@@ -43,14 +40,14 @@ When the donor gives donation directly in the seva office (to the receiver with 
 6. If individual does not exist, go to the Donation Entry page.
 7. Enter the donation details and create donation.
 
-#### B. Collected by collector    
+### B. Collected by collector    
 Receipt books are issued to collectors who collect donations. The receipt books along with donations are handed over to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.
 1. Login with the receiver role.   
 2. Go to Bulk Donation page, enter the Receipt book and the donation details and create.   
 3. Login with the role Donation Admin / Donation Manager.   
 4. Go to Dummy Donations page and open the donations from the Dummy Donations list and map donations.   
 
-#### C. Through online transfer    
+### C. Through online transfer    
 The concerned person keeps downloading the bank statements periodically to check for any donations received. The donation entries are then made in ICS.
 1. Download bank statements to see if any donations received.   
 2. If donation received, then check email if the donor has sent any email giving details of donation such as scheme, collector etc.   
@@ -61,15 +58,15 @@ The concerned person keeps downloading the bank statements periodically to check
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
 
-#### D. By Donation Executive / Patron Care
-### [Donation Record Entry by Donation Executive / Patron Care](#donation-record-entry-by-donation-executive-patron-care)
+### D. By Donation Executive / Patron Care
+#### [Donation Record Entry by Donation Executive / Patron Care](#donation-record-entry-by-donation-executive-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin) / Patron Care.
 2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
 3. Enter the details and create a donation record.
 4. On the DonationRecord list page, the donation record will be listed with member as the dummy donor (individual with role ACKDONOR).
 5. The Donation Executive then goes to the Donation Admin who creates a donation receipt.
-### [Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)
+#### [Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)
 1. Login with a user with role DonationAdmin.
 2. Click on the 'Donation Record' tab. The donation record entered by the donation executive will be listed in the grid.
 3. Select the donation record and click on the CreateDonationReceipt button. Donation will get created.
@@ -82,6 +79,25 @@ When the donation executive / patron care person receives a donation, he follows
 #### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
+
+### E. [ECS Donation Process](#ecs-donation-process)
+#### Creating user and assigning role
+1. Login as icsadmin.   
+2. Create a user and assign the roles 'Donation Executive' and 'ReceiverECS' from role/gridlist page with department to which the scheme belongs against which ecs donations are to be accepted.   
+#### Associating scheme and commitment to the ecs donor
+1. Login as the above user and from Search page, serach for the ecs donor and click on the legal name to go to the individual/show page.   
+2. Click the AssociateScheme link.   
+3. Enter the details. Do not select Centre. The most important field is ConsumerNo ie a unique identifier that is used later in many steps. It is returned by the bank when the ECS form is submitted to the bank. Click Create.
+4. Go to the Show Individual page and check if the just created Scheme Membership is displayed in the SchemeMembership List grid in the SchemeMemberships tab.   
+5. Click on the commitment tab and add the record in the Commitment List grid with ECSMandate as the Consumer Number mentioned in #3 above. Save.   
+#### Uploading ECS Donations
+1. Go to the 'Upload ECS Donations' tab and browse the csv file with the columns 'Consumer code', 'TPSL Transaction ID', 	'Customer Name', 'Amount', 'Date', 'Reason Code', 'Reason description'.   
+_Sample data: 1234,1629914037,ECS Donor,2200,20170912,,_   
+TPSL Transaction ID is returned by the bank for each transaction.   
+Click on 'Process Data' and click Ok on the confirmation dialog.   
+2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
+3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
+
 
 As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.   
 
@@ -201,68 +217,6 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
 4. To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.
 5. Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver'.
 6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively and assign department to the individual with the role 'Donation Executive'.   
-    [Top&uarr;](#topics-covered)   
-***
-## [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive)
-### [Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)
-When the donation executive receives a donation, he follows the following steps:   
-1. Login with a user with the role Donation Executive (or Donation Admin).
-2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
-3. Enter the details and create a donation record.
-4. On the DonationRecord list page, the donation record will be listed with member as the dummy donor (individual with role ACKDONOR).
-5. The Donation Executive then goes to the Donation Admin who creates a donation receipt.
-### [Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)
-1. Login with a user with role DonationAdmin.
-2. Click on the 'Donation Record' tab. The donation record entered by the donation executive will be listed in the grid.
-3. Select the donation record and click on the CreateDonationReceipt button. Donation will get created.
-4. Click on the Donation tab.
-5. Click on the 'Donation List' button on the menu bar.
-6. Select the donation created. Donation details will be displayed on the 'Show Donation' page.
-#### [Linking the Donor](#linking-the-donor)
-1. Click on the LinkDonor button on the 'Show Donation' page.
-2. On the 'Link Donor' page, enter the details and click on update.
-#### [Matching the Donor](#matching-the-donor)
-1. Click on the MatchDonor button on the 'Show Donation' page.
-2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.   
-    [Top&uarr;](#topics-covered)   
-***
-## [Accepting Donations by Patron Care](#accepting-donations-by-patron-care)   
-Login with the role PatronCare and follow the steps for [Accepting Donations by Donation Executive](#accepting-donations-by-donation-executive).    
-_Patron care users can accept donations for any cost center/scheme whereas donation executive can accept donations only for the schemes for their cost centers._   
-    [Top&uarr;](#topics-covered)   
-***
-## [Accepting Donations by Other Users](#accepting-donations-by-other-users)   
-(For ex. Receiver)
-1. Login as Receiver
-2. Click on Donation tab. Donation Entry page will be displayed.
-3. Enter the details and click on Create.   
-    [Top&uarr;](#topics-covered)   
-### [Bulk Donations](#bulk-donations)
-1. Login as Receiver
-2. Click on Donation tab. Donation Entry page will be displayed.
-3. Click on the 'Bulk Donation' button on the menu bar.
-4. Enter the receipt book and click on Next.
-5. Enter the details and click on Create.   
-_Bulk donations should not be created for receipt books with number of receipts > 25 as maximum 25 entries can be created through this page._   
-    [Top&uarr;](#topics-covered)   
-***
-## [ECS Donation Process](#ecs-donation-process)
-### Creating user and assigning role
-1. Login as icsadmin.   
-2. Create a user and assign the roles 'Donation Executive' and 'ReceiverECS' from role/gridlist page with department to which the scheme belongs against which ecs donations are to be accepted.   
-### Associating scheme and commitment to the ecs donor
-1. Login as the above user and from Search page, serach for the ecs donor and click on the legal name to go to the individual/show page.   
-2. Click the AssociateScheme link.   
-3. Enter the details. Do not select Centre. The most important field is ConsumerNo ie a unique identifier that is used later in many steps. It is returned by the bank when the ECS form is submitted to the bank. Click Create.
-4. Go to the Show Individual page and check if the just created Scheme Membership is displayed in the SchemeMembership List grid in the SchemeMemberships tab.   
-5. Click on the commitment tab and add the record in the Commitment List grid with ECSMandate as the Consumer Number mentioned in #3 above. Save.   
-### Uploading ECS Donations
-1. Go to the 'Upload ECS Donations' tab and browse the csv file with the columns 'Consumer code', 'TPSL Transaction ID', 	'Customer Name', 'Amount', 'Date', 'Reason Code', 'Reason description'.   
-_Sample data: 1234,1629914037,ECS Donor,2200,20170912,,_   
-TPSL Transaction ID is returned by the bank for each transaction.   
-Click on 'Process Data' and click Ok on the confirmation dialog.   
-2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
-3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)
