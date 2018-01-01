@@ -13,7 +13,7 @@
 ----[Creating user and assigning role](#creating-user-and-assigning-role)   
 ----[Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor)   
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
---[F. Hundi Collection](#f-hundi-collection)
+--[F. Hundi Collection](#f-hundi-collection)   
 [EDTR](#edtr)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
