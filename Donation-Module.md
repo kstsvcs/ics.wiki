@@ -4,7 +4,7 @@
 --[A. By walk-in donor](#a-by-walk-in-donor)   
 --[B. Collected by collector](#b-collected-by-collector)    
 --[C. Through online transfer](#c-through-online-transfer)   
---[D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)   
+--[D. By Donation Executive or Patron Care](#d-by-donation-executive-or-patron-care)   
 ----[Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)   
 ----[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
 ------[Linking the Donor](#linking-the-donor)   
@@ -68,6 +68,7 @@ The concerned person keeps downloading the bank statements periodically to check
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
+_Donation executive can collect donations under the scheme under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
 #### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin) / Patron Care.
@@ -88,7 +89,6 @@ When the donation executive / patron care person receives a donation, he follows
 #### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
-_Donation executive can collect donations under the scheme under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
     [Top&uarr;](#topics-covered)   
 ### [E. ECS Donations](#e-ecs-donations)
 Donations can be given via ecs by the donors. Accepting ecs donations is done by the following process:
