@@ -4,8 +4,8 @@
 --[A. By walk-in donor](#a-by-walk-in-donor)   
 --[B. Collected by collector](#b-collected-by-collector)    
 --[C. Through online transfer](#c-through-online-transfer)   
---[D. By Donation Executive / Patron Care](#d-by-donation-executive-patron-care)   
-----[Donation Record Entry by Donation Executive](#donation-record-entry-by-donation-executive)   
+--[D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)   
+----[Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)   
 ----[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
 ------[Linking the Donor](#linking-the-donor)   
 ------[Matching the Donor](#matching-the-donor)   
@@ -68,7 +68,7 @@ The concerned person keeps downloading the bank statements periodically to check
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
-#### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-patron-care)
+#### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin) / Patron Care.
 2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
