@@ -88,6 +88,7 @@ When the donation executive / patron care person receives a donation, he follows
 #### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
+_Donation executive can collect donations under the scheme under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
     [Top&uarr;](#topics-covered)   
 ### [E. ECS Donations](#e-ecs-donations)
 Donations can be given via ecs by the donors. Accepting ecs donations is done by the following process:
