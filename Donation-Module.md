@@ -68,7 +68,7 @@ The concerned person keeps downloading the bank statements periodically to check
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
-_Donation executive can collect donations under the scheme under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
+_Donation executive can collect donations under the schemes under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
 #### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin) / Patron Care.
