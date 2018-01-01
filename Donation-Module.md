@@ -13,6 +13,7 @@
 ----[Creating user and assigning role](#creating-user-and-assigning-role)   
 ----[Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor)   
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
+[EDTR](#edtr)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
@@ -29,9 +30,8 @@
 --[Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)   
 --[Creating Default Collector](#creating-default-collector)   
 [Creating users for the Donation module](#creating-users-for-the-donation-module)   
-
-[ECS Donation Process](#ecs-donation-process)   
 [Data Model](#data-model)   
+***
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
@@ -47,14 +47,14 @@ When the donor gives donation directly in the seva office (to the receiver with 
 5. If individual exists, then on show individual page, click on the Donations tab to view previous donations of the individual. To enter the collector of the donation, ask the donor if he/she is in touch with any collector of previously given donations or who has inspired him/her to give this donation. If no, then Seva Office is the collector. Click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.
 6. If individual does not exist, go to the Donation Entry page.
 7. Enter the donation details and create donation.
-
+    [Top&uarr;](#topics-covered)   
 ### [B. Collected by collector](#b-collected-by-collector)    
 Receipt books are issued to collectors who collect donations. The receipt books along with donations are handed over to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.
 1. Login with the receiver role.   
 2. Go to Bulk Donation page, enter the Receipt book and the donation details and create.   
 3. Login with the role Donation Admin / Donation Manager.   
 4. Go to Dummy Donations page and open the donations from the Dummy Donations list and map donations.   
-
+    [Top&uarr;](#topics-covered)   
 ### [C. Through online transfer](#c-through-online-transfer)    
 The concerned person keeps downloading the bank statements periodically to check for any donations received. The donation entries are then made in ICS.
 1. Download bank statements to see if any donations received.   
@@ -65,7 +65,7 @@ The concerned person keeps downloading the bank statements periodically to check
 6. If individual exists, click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.   
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
-
+    [Top&uarr;](#topics-covered)   
 ### [D. By Donation Executive / Patron Care](#d-by-donation-executive-patron-care)
 #### [Donation Record Entry by Donation Executive / Patron Care](#donation-record-entry-by-donation-executive-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
@@ -87,7 +87,7 @@ When the donation executive / patron care person receives a donation, he follows
 #### [Matching the Donor](#matching-the-donor)
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
-
+    [Top&uarr;](#topics-covered)   
 ### [E. ECS Donations](#e-ecs-donations)
 Donations can be given via ecs by the donors. Accepting ecs donations is done by the following process:
 #### [Creating user and assigning role](#creating-user-and-assigning-role)
@@ -106,9 +106,13 @@ TPSL Transaction ID is returned by the bank for each transaction.
 Click on 'Process Data' and click Ok on the confirmation dialog.   
 2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
 3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
-
-
-As the donations are entered in Donation table, EDTR (E Daily Transaction Report) is populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.   
+    [Top&uarr;](#topics-covered)   
+### [F. Hundi Collection](#f-hundi-collection)
+When the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.
+    [Top&uarr;](#topics-covered)   
+***
+## [EDTR](#edtr)
+As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations are handed over to funds receiver in the accounts office. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ The Funds Depositor deposits the cash and cheques in the bank.   
 
 Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
