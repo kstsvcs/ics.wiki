@@ -47,7 +47,7 @@ When the donor gives donation directly in the seva office (to the receiver with 
 4. If more than one individual found then merge the individuals and edit and modify the details if required.   
 5. If individual exists, then on show individual page, click on the Donations tab to view previous donations of the individual. To enter the collector of the donation, ask the donor if he/she is in touch with any collector of previously given donations or who has inspired him/her to give this donation. If no, then Seva Office is the collector. Click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.
 6. If individual does not exist, go to the Donation Entry page.
-7. Enter the donation details and create donation.
+7. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [B. Collected by collector](#b-collected-by-collector)    
 Receipt books are issued to collectors who collect donations. The receipt books along with donations are handed over to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.
@@ -67,8 +67,8 @@ The concerned person keeps downloading the bank statements periodically to check
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
-### [D. By Donation Executive / Patron Care](#d-by-donation-executive-patron-care)
-#### [Donation Record Entry by Donation Executive / Patron Care](#donation-record-entry-by-donation-executive-patron-care)
+### [D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
+#### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin) / Patron Care.
 2. Click on the 'Donation Record' tab. 'Donation Record Entry' page will be displayed.
