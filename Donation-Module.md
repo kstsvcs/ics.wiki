@@ -109,7 +109,7 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
 3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
 ### [F. Hundi Collection](#f-hundi-collection)
-When the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
+If in the donation collected by collector, the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [EDTR](#edtr)
