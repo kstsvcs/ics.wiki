@@ -8,6 +8,7 @@
 --[Exporting Items](#exporting-items)   
 --[Entering Location of Item](#entering-location-of-item)   
 --[Merging Items](#merging-items)   
+[Purchase Management](#purchase-management)
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -44,6 +45,35 @@ Selecting an item and clicking the Location button below the Item List grid allo
 
 ### [Merging Items](#merging-items)
 Selecting more than one item and clicking on the Merge button below the Item List grid opens the Merge Items dialog. Entering the details on the dialog and clicking Ok merges the items.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Purchase Management](#purchase-management)   
+There are three ways to create Purchase Invoice:
+### 1. Using the Purchase Entry button 
+This will create invoice and invoice item at once. Either you can create new invoice or add item in an existing invoice with status Draft.
+
+#### Creating new invoice and adding items to it
+To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table. It will open a dialog with following options in two sections -- To, Department, Item, Unit, TotalWithoutTax, TaxRate, Quantity.
+
+To - Raised for which person. Enter name of that person.
+
+Department - Issued by which department. Choose department from dropdown.
+
+Item - Enter a few letters of an item it will so related items. Select one, on selecting it will show details in the bottom table.
+
+Unit - Select unit.
+
+TotalWithoutTax - Enter total amount without calculating tax. Immediate change will occur to the rate and totalPerItem of the bottom table. This field is mandatory.
+
+Taxrate - if applicable put taxRate. Immediate change will occur to the rate and totalPerItem of the bottom table. eg. for 5% taxRate enter 5.
+
+Quantity - Give quantity of the item. Immediate change will occur to the rate and totalPerItem of the bottom table. Press enter to add this item to the bottom table row.
+   
+#### Adding items to an existing invoice
+This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice, first select an invoice from Purchase Invoice List grid and click Purchase Entry button. It will open a dialog same as creating new invoice above with existing invoice details (invoiceno, date). Rest of the process is same as above used for creating new invoice. __Please note that if you add an item that is already present in the existing invoice, then Rate, TotalAmount etc. will be calculated based on newly added item details and qty will be increased.__
+
+**Note :** You can modify rate and orderQty at bottom table cell. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
+### 2. 
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
