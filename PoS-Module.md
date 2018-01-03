@@ -81,7 +81,7 @@ This will work only if the existing invoice is in DRAFT mode. To add invoice ite
 
 First you need to create an invoice using buttons in the Purchase Invoice List grid then add item to that invoice using buttons in the Purchase Line Item(s). Item can be added to the invoice till the status of invoice remains 'DRAFT'.
 
-Steps to follow to create invoice - Click on add(+) button present at the bottom of the 'Purchase Invoice List' grid -> then populate editable fields-> click save(square button appear after click add(+) button). To know meaning the attributes/columns see the data model section below. After completing above steps, select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Purchase Line Item(s)' grid -> then enter ItemName (item should be present for that department, if not it will create new item if permission granted for that department. To know how to add item to a department go to [Item Management](#item-management) section of this doc) and other details -> click save (square button appear after click add(+) button). To know meaning of the attributes/columns go to data model section for this table.
+Steps to follow to create invoice - Click on add(+) button present at the bottom of the 'Purchase Invoice List' grid -> then populate editable fields-> click save(square button appear after click add(+) button). To know meaning the attributes/columns see the data model section below. After completing above steps, select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Purchase Line Item(s)' grid -> then enter ItemName (item should be present for that department, if not it will create new item if permission granted for that department. To know how to add item to a department please refer to [Item Management](#item-management) section of this document) and other details -> click save (square button appear after click add(+) button). To know meaning of the attributes/columns go to data model section for this table.
 
 **Note ** : Amount for line items will be calculated depending on provided input details - if TotalWithoutTax and TaxRate are provided then after adding tax to that total TotalWithTax and Rate will be calculated. Else if tTotalWithTax and TaxRate is provided then after deducting tax from that total TotalWithoutTax and Rate will be calculated. Else if only Rate is provided then TotalwithTax will be calculated as Quantity*Rate.   
 
@@ -112,7 +112,16 @@ Invoice can be settled against advance cash by clicking on the Sttl button at th
 ***
 ## [Sales Management](#sales-management)   
 ### Creating Sales Invoice
-Sales Invoice can be created in three ways similar to Purchase invoice. Please refer to [Creating Purchase Invoice](#creating-purchase-invoice).
+Sales Invoice can be created in three ways similar to Purchase invoice. Please refer to [Creating Purchase Invoice](#creating-purchase-invoice).   
+
+### Printing Invoice
+Select an invoice and click the Print button at the bottom of the Sales Invoice List grid.   
+
+### Update Amount
+Extra Amount and Discount Amount can be updated by clicking on the UpdateAmount button at the bottom of the Sales Invoice List grid and entering the details in the dialog opened.
+
+### Preparing the Sales Invoice 
+Selecting and invoice in DRAFT state and clicking the Prep button at the bottom of the Sales Invoice List grid will make the status of the invoice as PREPARED.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
