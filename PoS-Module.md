@@ -98,7 +98,7 @@ Selecting and invoice in DRAFT state and clicking the Prep button at the bottom 
 Selecting an invoice and clicking the Pay button at the bottom of the Purchase Invoice List grid will open the Payment Reference dialog through which the payment details can be entered.
 
 ### Sending the Invoice
-Selecting a PREPARED purchase invoice and clicking the Send button at the bottom of the Purchase Invoice List grid will make the status of invoice as SENT and a Sales invoice in DRAFT state will be created corresponding to this purchase invoice. The sales invoice then can be edited to change the department etc.   
+Selecting a PREPARED purchase invoice and clicking the Send button at the bottom of the Purchase Invoice List grid will make the status of invoice as SENT and a Sales invoice in DRAFT state will be created corresponding to this purchase invoice i.e. all items of the invoice are directly sent to other department for sale. The sales invoice then can be edited to change the department etc.   
 
 ### Holding the Invoice
 The invoice can be set into HOLD state by clicking the Hld button at the bottom of the Purchase Invoice List grid if there are some issues with the vendor or the purchased items.   
