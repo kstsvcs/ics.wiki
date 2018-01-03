@@ -9,7 +9,8 @@
 --[Entering Location of Item](#entering-location-of-item)   
 --[Merging Items](#merging-items)   
 [Purchase Management](#purchase-management)   
-[Sales Management](#sales-management)
+--[Creating Purchase Invoice](#creating-purchase-invoice)   
+[Sales Management](#sales-management)   
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -49,7 +50,7 @@ Selecting more than one item and clicking on the Merge button below the Item Lis
     [Top&uarr;](#topics-covered)   
 ***
 ## [Purchase Management](#purchase-management)   
-### Creating Purchase Invoice
+### [Creating Purchase Invoice](#creating-purchase-invoice)
 There are three ways to create Purchase Invoice:
 #### 1. Using the Purchase Entry button 
 This will create invoice and invoice item at once. Either you can create new invoice or add item in an existing invoice with status Draft.
@@ -103,13 +104,15 @@ Selecting a PREPARED purchase invoice and clicking the Send button at the bottom
 The invoice can be set into HOLD state by clicking the Hld button at the bottom of the Purchase Invoice List grid if there are some issues with the vendor or the purchased items.   
 
 ### Submitting the Invoice
-Invoice can be submitted to EMS by clicking the Sub button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.
+Invoice in PREPARED state can be submitted to EMS by clicking the Sub button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.
 
 ### Settling the Invoice
 Invoice can be settled against advance cash by clicking on the Sttl button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Sales Management](#sales-management)
+## [Sales Management](#sales-management)   
+### Creating Sales Invoice
+Sales Invoice can be created in three ways similar to Purchase invoice. Please refer to [Creating Purchase Invoice](#creating-purchase-invoice).
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
