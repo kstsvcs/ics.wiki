@@ -43,8 +43,7 @@ Click on Export button below the Item List grid. It will download a .rar file ex
 Selecting an item and clicking the Location button below the Item List grid allows to enter the location details of the item.
 
 ### [Merging Items](#merging-items)
-Selecting more than one item and clicking on the Merge button below the Item List grid opens the Merge Items dialog. Entering the details on the dialog and clicking Ok merges the items.
-
+Selecting more than one item and clicking on the Merge button below the Item List grid opens the Merge Items dialog. Entering the details on the dialog and clicking Ok merges the items.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
