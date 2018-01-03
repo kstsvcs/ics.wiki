@@ -1,6 +1,13 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Roles and Rights](#roles-and-rights)   
+[Item Management](#item-management)   
+--[Adding Items](#adding-items)   
+--[Editing Items](#editing-items)   
+--[Deleting Items](#deleting-items)   
+--[Exporting Items](#exporting-items)   
+--[Entering Location of Item](#entering-location-of-item)   
+--[Merging Items](#merging-items)   
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -14,9 +21,34 @@ Roles involved are:
 * Admin: Can map POSadmin departments to a specific ItemAdmin. Login with ROLE_ADMIN -> goto URL  http://localhost:8080/ics/helper/configItemDeptMapping ->It will open a grid for mapping departments.   
     [Top&uarr;](#topics-covered)   
 ***
+## [Item Management](#item-management)
+A person with the role POSItemAdmin can add/delete items. POSAdmin can add/delete items only if items are not managed by POSItemAdmin for his department (i.e. if POSItemAdmin is not configured for his department).   
+   
+### [Adding Items](#adding-items)
+Items can be added in two ways:
+1. **Using Add button**: Login with POSItemAdmin role. Click on add(+) button -> then enter Name, Category, Brand, OtherNames, Description, Rate -> click save button. Among attributes, Name is mandatory others are optional. This action will add the same item to other departments which are assigned to this POSItemAdmin by Admin.
+
+2. **Through Bulk Upload**: Create a file(.csv) with columns Name, Category, Brand, Othernames, Description, Rate. Now click on choose file(present below the item list table) -> select your file(.csv) -> click upload.
+
+### [Editing Items](#editing-items)
+Some specific attributes (Name, Category, Brand, Othernames, Description, Rate) can be updated by POSItemAdmin. To update a item first select an item/row from the grid Item List -> click edit(pen like right side of + sign) button -> make your changes -> click save. This changes will reflect to the same item of other departments which are managed by the POSItemAdmin.
+
+### [Deleting Items](#deleting-items)
+Select an item. Click delete(left bottom corner of item list table with a dustbin icon) button. This will delete the same item of other departments which are managed by POSItemAdmin.
+
+### [Exporting Items](#exporting-items) 
+Click on Export button below the Item List grid. It will download a .rar file extracting which you will get the excel sheet.
+
+### [Entering Location of Item](#entering-location-of-item)
+Selecting an item and clicking the Location button below the Item List grid allows to enter the location details of the item.
+
+### [Merging Items](#merging-items)
+Selecting more than one item and clicking on the Merge button below the Item List grid opens the Merge Items dialog. Entering the details on the dialog and clicking Ok merges the items.
+
+    [Top&uarr;](#topics-covered)   
+***
 ## [Data Model](#data-model)   
- __Data model for ItemAdmin__ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for 
- the user.
+ __Data model for ItemAdmin__ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for the user.
   1. ItemManageMent : This will open a table regarding item information,button below that table are used to manage 
    items(add,update,delete).Item attribute(column details) given below.
     Table Name(Item List)--
@@ -139,3 +171,5 @@ Roles involved are:
 * Purchase Sales Total Amount
 
   5. Configuration - Configure  overhead percentage : if value is >0 then overhead will be applied to a sales item,if 0 then not applicable.
+    [Top&uarr;](#topics-covered)   
+***
