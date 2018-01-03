@@ -9,6 +9,7 @@
 --[Entering Location of Item](#entering-location-of-item)   
 --[Merging Items](#merging-items)   
 [Purchase Management](#purchase-management)   
+[Sales Management](#sales-management)
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -106,7 +107,9 @@ Invoice can be submitted to EMS by clicking the Sub button at the bottom of the 
 
 ### Settling the Invoice
 Invoice can be settled against advance cash by clicking on the Sttl button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.   
-
+    [Top&uarr;](#topics-covered)   
+***
+## [Sales Management](#sales-management)
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
