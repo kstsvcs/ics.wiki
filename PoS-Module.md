@@ -48,11 +48,12 @@ Selecting more than one item and clicking on the Merge button below the Item Lis
     [Top&uarr;](#topics-covered)   
 ***
 ## [Purchase Management](#purchase-management)   
+### Creating Purchase Invoice
 There are three ways to create Purchase Invoice:
-### 1. Using the Purchase Entry button 
+#### 1. Using the Purchase Entry button 
 This will create invoice and invoice item at once. Either you can create new invoice or add item in an existing invoice with status Draft.
 
-#### Creating new invoice and adding items to it
+##### Creating new invoice and adding items to it
 To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table. It will open a dialog with following options in two sections -- To, Department, Item, Unit, TotalWithoutTax, TaxRate, Quantity.
 
 To - Raised for which person. Enter name of that person.
@@ -69,11 +70,30 @@ Taxrate - if applicable put taxRate. Immediate change will occur to the rate and
 
 Quantity - Give quantity of the item. Immediate change will occur to the rate and totalPerItem of the bottom table. Press enter to add this item to the bottom table row.
    
-#### Adding items to an existing invoice
-This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice, first select an invoice from Purchase Invoice List grid and click Purchase Entry button. It will open a dialog same as creating new invoice above with existing invoice details (invoiceno, date). Rest of the process is same as above used for creating new invoice. __Please note that if you add an item that is already present in the existing invoice, then Rate, TotalAmount etc. will be calculated based on newly added item details and qty will be increased.__
+##### Adding items to an existing invoice
+This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice, first select an invoice from Purchase Invoice List grid and click Purchase Entry button. It will open a dialog same as creating new invoice above with existing invoice details (Invoice No, Invoice Date). Rest of the process is same as above used for creating new invoice. __Please note that if you add an item that is already present in the existing invoice, then Rate, TotalAmount etc. will be calculated based on newly added item details and qty will be increased.__
 
-**Note :** You can modify rate and orderQty at bottom table cell. item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using addMore button in the bottom table.
-### 2. 
+**Note :** You can modify Rate and OrderQty at bottom table cell. Item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using 'Add More' button in the bottom table.
+
+#### 2. Creating Invoice and line items separately Using grid buttons :
+
+First you need to create an invoice using buttons in the Purchase Invoice List grid then add item to that invoice using buttons in the Purchase Line Item(s). Item can be added to the invoice till the status of invoice remains 'DRAFT'.
+
+Steps to follow to create invoice - Click on add(+) button present at the bottom of the 'Purchase Invoice List' grid -> then populate editable fields-> click save(square button appear after click add(+) button). To know meaning the attributes/columns see the data model section below. After completing above steps, select the created invoice and go through the following steps to add line item to that invoice - click on add(+) button present in the 'Purchase Line Item(s)' grid -> then enter ItemName (item should be present for that department, if not it will create new item if permission granted for that department. To know how to add item to a department go to [Item Management](#item-management) section of this doc) and other details -> click save (square button appear after click add(+) button). To know meaning of the attributes/columns go to data model section for this table.
+
+**Note ** : Amount for line items will be calculated depending on provided input details - if TotalWithoutTax and TaxRate are provided then after adding tax to that total TotalWithTax and Rate will be calculated. Else if tTotalWithTax and TaxRate is provided then after deducting tax from that total TotalWithoutTax and Rate will be calculated. Else if only Rate is provided then TotalwithTax will be calculated as Quantity*Rate.   
+
+#### 3. By bulk upload
+Invoice can be created using the Choose File button to select the file in the format given and clicking the Upload button.
+
+### Printing Invoice
+Select an invoice and click the Prn button at the bottom of the Purchase Invoice List grid.
+
+### Preparing Invoice
+Selecting and invoice in DRAFT state and clicking the Prep button at the bottom of the Purchase Invoice List grid will make the status of the invoice as PREPARED.
+
+### Entering Payment details
+Selecting an invoice and clicking the Pay button at the bottom of the Purchase Invoice List grid will open the Payment Reference dialog through which the payment details can be entered.
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
