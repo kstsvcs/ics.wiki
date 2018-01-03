@@ -8,7 +8,7 @@
 --[Exporting Items](#exporting-items)   
 --[Entering Location of Item](#entering-location-of-item)   
 --[Merging Items](#merging-items)   
-[Purchase Management](#purchase-management)
+[Purchase Management](#purchase-management)   
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -94,6 +94,19 @@ Selecting and invoice in DRAFT state and clicking the Prep button at the bottom 
 
 ### Entering Payment details
 Selecting an invoice and clicking the Pay button at the bottom of the Purchase Invoice List grid will open the Payment Reference dialog through which the payment details can be entered.
+
+### Sending the Invoice
+Selecting a PREPARED purchase invoice and clicking the Send button at the bottom of the Purchase Invoice List grid will make the status of invoice as SENT and a Sales invoice in DRAFT state will be created corresponding to this purchase invoice. The sales invoice then can be edited to change the department etc.   
+
+### Holding the Invoice
+The invoice can be set into HOLD state by clicking the Hld button at the bottom of the Purchase Invoice List grid if there are some issues with the vendor or the purchased items.   
+
+### Submitting the Invoice
+Invoice can be submitted to EMS by clicking the Sub button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.
+
+### Settling the Invoice
+Invoice can be settled against advance cash by clicking on the Sttl button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.   
+
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
