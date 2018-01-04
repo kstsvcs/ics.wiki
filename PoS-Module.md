@@ -1,6 +1,8 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
+   
 [Roles and Rights](#roles-and-rights)   
+   
 [Item Management](#item-management)   
 --[Adding Items](#adding-items)   
 --[Editing Items](#editing-items)   
@@ -8,6 +10,7 @@
 --[Exporting Items](#exporting-items)   
 --[Entering Location of Item](#entering-location-of-item)   
 --[Merging Items](#merging-items)   
+   
 [Purchase Management](#purchase-management)   
 --[Creating Purchase Invoice](#creating-purchase-invoice)   
 ----[1. Using the Purchase Entry button](#1-using-the-purchase-entry-button)   
@@ -22,12 +25,15 @@
 --[Holding the Invoice](#holding-the-invoice)   
 --[Submitting the Invoice](#submitting-the-invoice)   
 --[Settling the Invoice](#settling-the-invoice)   
+   
 [Sales Management](#sales-management)   
 --[Creating Sales Invoice](#creating-sales-invoice)   
 --[Printing Sales Invoice](#printing-sales-invoice)   
 --[Update Amount](#update-amount)   
 --[Preparing the Sales Invoice](#preparing-the-sales-invoice)   
+   
 [Configuration](#configuration)   
+   
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
