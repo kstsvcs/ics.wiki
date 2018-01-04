@@ -10,7 +10,24 @@
 --[Merging Items](#merging-items)   
 [Purchase Management](#purchase-management)   
 --[Creating Purchase Invoice](#creating-purchase-invoice)   
+----[1. Using the Purchase Entry button](#1-using-the-purchase-entry-button)   
+------[Creating new invoice and adding items to it](#creating-new-invoice-and-adding-items-to-it)   
+------[Adding items to an existing invoice](#adding-items-to-an-existing-invoice)   
+----[2. Creating Invoice and line items separately using grid buttons](#2-creating-invoice-and-line-items-separately-using-grid-buttons)   
+----[3. By bulk upload](#3-by-bulk-upload)   
+--[Printing Invoice](#printing-invoice)   
+--[Preparing Invoice](#preparing-invoice)   
+--[Entering Payment details](#entering-payment-details)   
+--[Sending the Invoice](#sending-the-invoice)   
+--[Holding the Invoice](#holding-the-invoice)   
+--[Submitting the Invoice](#submitting-the-invoice)   
+--[Settling the Invoice](#settling-the-invoice)   
 [Sales Management](#sales-management)   
+--[Creating Sales Invoice](#creating-sales-invoice)   
+--[Printing Sales Invoice](#printing-sales-invoice)   
+--[Update Amount](#update-amount)   
+--[Preparing the Sales Invoice](#preparing-the-sales-invoice)   
+[Configuration](#configuration)   
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -52,10 +69,10 @@ Selecting more than one item and clicking on the Merge button below the Item Lis
 ## [Purchase Management](#purchase-management)   
 ### [Creating Purchase Invoice](#creating-purchase-invoice)
 There are three ways to create Purchase Invoice:
-#### 1. Using the Purchase Entry button 
+#### [1. Using the Purchase Entry button](#1-using-the-purchase-entry-button) 
 This will create invoice and invoice item at once. Either you can create new invoice or add item in an existing invoice with status Draft.
 
-##### Creating new invoice and adding items to it
+##### [Creating new invoice and adding items to it](#creating-new-invoice-and-adding-items-to-it)
 To create a new invoice click on purchaseEntry button without selecting any rows of Purchase Invoice List table. It will open a dialog with following options in two sections -- To, Department, Item, Unit, TotalWithoutTax, TaxRate, Quantity.
 
 To - Raised for which person. Enter name of that person.
@@ -72,12 +89,12 @@ Taxrate - if applicable put taxRate. Immediate change will occur to the rate and
 
 Quantity - Give quantity of the item. Immediate change will occur to the rate and totalPerItem of the bottom table. Press enter to add this item to the bottom table row.
    
-##### Adding items to an existing invoice
+##### [Adding items to an existing invoice](#adding-items-to-an-existing-invoice)
 This will work only if the existing invoice is in DRAFT mode. To add invoice items in an existing invoice, first select an invoice from Purchase Invoice List grid and click Purchase Entry button. It will open a dialog same as creating new invoice above with existing invoice details (Invoice No, Invoice Date). Rest of the process is same as above used for creating new invoice. __Please note that if you add an item that is already present in the existing invoice, then Rate, TotalAmount etc. will be calculated based on newly added item details and qty will be increased.__
 
 **Note :** You can modify Rate and OrderQty at bottom table cell. Item will be added to the table only when you press enter key keeping cursor at OrderQty or Quantity text box after filling all item details. You can also add item using 'Add More' button in the bottom table.
 
-#### 2. Creating Invoice and line items separately Using grid buttons :
+#### [2. Creating Invoice and line items separately using grid buttons](#2-creating-invoice-and-line-items-separately-using-grid-buttons) 
 
 First you need to create an invoice using buttons in the Purchase Invoice List grid then add item to that invoice using buttons in the Purchase Line Item(s). Item can be added to the invoice till the status of invoice remains 'DRAFT'.
 
@@ -85,45 +102,50 @@ Steps to follow to create invoice - Click on add(+) button present at the bottom
 
 **Note ** : Amount for line items will be calculated depending on provided input details - if TotalWithoutTax and TaxRate are provided then after adding tax to that total TotalWithTax and Rate will be calculated. Else if tTotalWithTax and TaxRate is provided then after deducting tax from that total TotalWithoutTax and Rate will be calculated. Else if only Rate is provided then TotalwithTax will be calculated as Quantity*Rate.   
 
-#### 3. By bulk upload
+#### [3. By bulk upload](#3-by-bulk-upload)
 Invoice can be created using the Choose File button to select the file in the format given and clicking the Upload button.
 
-### Printing Invoice
+### [Printing Invoice](#printing-invoice)
 Select an invoice and click the Prn button at the bottom of the Purchase Invoice List grid.
 
-### Preparing Invoice
+### [Preparing Invoice](#preparing-invoice)
 Selecting and invoice in DRAFT state and clicking the Prep button at the bottom of the Purchase Invoice List grid will make the status of the invoice as PREPARED.
 
-### Entering Payment details
+### [Entering Payment details](#entering-payment-details)
 Selecting an invoice and clicking the Pay button at the bottom of the Purchase Invoice List grid will open the Payment Reference dialog through which the payment details can be entered.
 
-### Sending the Invoice
+### [Sending the Invoice](#sending-the-invoice)
 Selecting a PREPARED purchase invoice and clicking the Send button at the bottom of the Purchase Invoice List grid will make the status of invoice as SENT and a Sales invoice in DRAFT state will be created corresponding to this purchase invoice i.e. all items of the invoice are directly sent to other department for sale. The sales invoice then can be edited to change the department etc.   
 
-### Holding the Invoice
+### [Holding the Invoice](#holding-the-invoice)
 The invoice can be set into HOLD state by clicking the Hld button at the bottom of the Purchase Invoice List grid if there are some issues with the vendor or the purchased items.   
 
-### Submitting the Invoice
+### [Submitting the Invoice](#submitting-the-invoice)
 Invoice in PREPARED state can be submitted to EMS by clicking the Sub button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.
 
-### Settling the Invoice
+### [Settling the Invoice](#settling-the-invoice)
 Invoice can be settled against advance cash by clicking on the Sttl button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Sales Management](#sales-management)   
-### Creating Sales Invoice
+### [Creating Sales Invoice](#creating-sales-invoice)
 Sales Invoice can be created in three ways similar to Purchase invoice. Please refer to [Creating Purchase Invoice](#creating-purchase-invoice).   
 
-### Printing Invoice
+### [Printing Sales Invoice](#printing-sales-invoice)
 Select an invoice and click the Print button at the bottom of the Sales Invoice List grid.   
 
-### Update Amount
+### [Update Amount](#update-amount)
 Extra Amount and Discount Amount can be updated by clicking on the UpdateAmount button at the bottom of the Sales Invoice List grid and entering the details in the dialog opened.
 
-### Preparing the Sales Invoice 
+### [Preparing the Sales Invoice](#preparing-the-sales-invoice) 
 Selecting and invoice in DRAFT state and clicking the Prep button at the bottom of the Sales Invoice List grid will make the status of the invoice as PREPARED.   
     [Top&uarr;](#topics-covered)   
 ***
+## [Configuration](#configuration) 
+Entering overhead percentage and clicking Update will increase the price for sales by the percentage entered.    
+    [Top&uarr;](#topics-covered)   
+***
+
 ## [Data Model](#data-model)   
  __Data model for ItemAdmin__ - After login to the system 3 tabs(ItemManagement,Report,Configuration) will be available for the user.
   1. ItemManageMent : This will open a table regarding item information,button below that table are used to manage 
