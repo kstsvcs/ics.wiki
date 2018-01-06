@@ -1,6 +1,6 @@
 This is a nice feature to send SMS and Email with a link from a single dialog that is Combined communication with action(CCWA). Here 'action' refers to that link ,using which one can directly give feedback to ICS easily. Advantage of this feature is this is time saving, cost free and very user friendly for both user and Individuals .
-How it works?
- For Event/gridlist :+1: 
+## How it works?
+ To understand take ex of Event/gridlist :+1: 
   select an event -> click CCWA button(before that check if email or ph no exist for that event(participant) by clicking CN button.) ->A dialg will open -> Give a category(Ex : INVITE) ->Fill SMS text,Email body etc -> click submit.
 
 This will send SMS and Email to all the event participant with a link for asking feedback.
