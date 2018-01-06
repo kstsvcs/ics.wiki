@@ -7,7 +7,7 @@ This will send SMS and Email to all the event participant with a link for asking
 Now participant can click on that received link and give a feedback about there availability or any concern,response will be directly get stored to ICS and available to ICS user.
 For Event/gridlist(from Event grid) --> if a participant give a feed back of a mail/SMS for category **INVITE**,then the response will get stored in participant grid. otherwise for other category it will get store in event details grid.
 
-Note : Some specific action is there depending on category. If category is INVITE, the participants will be ask for their availability with a message. For other category one can only give a feedback.
+Note :+1:  Some specific action is there depending on category. If category is INVITE, the participants will be ask for their availability with a message. For other category one can only give a feedback.
 
 New Technology introduced here : Vue.js and vuetify for the UI of the feedback dialog which is very responsive for mobile and computer both.
 
