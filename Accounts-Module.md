@@ -3,6 +3,7 @@
 [Roles](#roles)   
 [Cashbox](#cashbox)   
 [Uploading DTR in Tally](#uploading-dtr-in-tally)   
+[Settlement](#settlement)   
 ***
 ## [Purpose](#purpose) 
 To enable accounts related procedures.   
@@ -33,3 +34,7 @@ Roles involved in this module:
 8. Acknowledgement number given by the bank is then entered in the system by the funds depositor.
 [Top&uarr;](#top)   
 ***
+## [Settlement](#settlement)
+1. Login as ?
+2. Check if EAR is approved by vertical head.
+3. 
