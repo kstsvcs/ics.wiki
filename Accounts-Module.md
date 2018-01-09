@@ -4,6 +4,7 @@
 [Cashbox](#cashbox)   
 [Uploading DTR in Tally](#uploading-dtr-in-tally)   
 [Settlement](#settlement)   
+[Voucher Entry](#voucher-entry)   
 ***
 ## [Purpose](#purpose) 
 To enable accounts related procedures.   
@@ -35,6 +36,21 @@ Roles involved in this module:
 [Top&uarr;](#top)   
 ***
 ## [Settlement](#settlement)
+Cash/cheque settlement is done in the accounts office against the EAR (Expense Approval Request) approved by vertical head of a department.   
 1. Login as ?
-2. Check if EAR is approved by vertical head.
-3. 
+2. Check if EAR is approved by vertical head.   
+3. Print voucher.   
+4. HOD of the requesting department gets a notification and comes to the accounts office.   
+5. Cash/cheque is issued to the HOD.   
+[Top&uarr;](#top)   
+***
+## [Voucher Entry](#voucher-entry)
+Vouchers are entered for funds received through sales of books, rent etc. and the budget of corresponding department or central fund by default is requested to be increased accordingly.
+1. Login as ?   
+2. Make a receipt from receipt voucher.   
+3. Hand over the cash/cheque to funds depositor.   
+4. Funds depositor then deposits the cash/cheque in bank and makes entry of the reference number provided by bank into the system. He / she then acknowledges the accounts manager.   
+5. Accounts manager requests the accounts admin to increase the budget of the corresponding department (central fund by default) accordingly.    
+6. Accounts admin increases the budget of the corresponding department.   
+[Top&uarr;](#top)   
+***
