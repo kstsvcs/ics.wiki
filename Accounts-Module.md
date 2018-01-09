@@ -32,7 +32,7 @@ Roles involved in this module:
 5. If DTR is accepted, upload the entries in Tally.   
 6. Hand over the cash and cheques to Funds Depositor.   
 7. Funds depositor then deposits the cash and cheques in the bank.
-8. Acknowledgement number given by the bank is then entered in the system by the funds depositor.
+8. Acknowledgement number given by the bank is then entered in the system by the funds depositor.   
 [Top&uarr;](#top)   
 ***
 ## [Settlement](#settlement)
