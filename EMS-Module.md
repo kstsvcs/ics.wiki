@@ -49,3 +49,6 @@ Budgets are of two types:
 [Top&uarr;](#top)   
 ***
 ## [Process](#process)
+Following is the procedure to get the expense for a department approved:   
+HOD of the department raises **EAR (Expense Approval Request)**. Vertical Head gets sms from EMS about the EAR. VH approves / rejects the EAR. The HOD gets sms about the approval/rejection of the EAR. If the EAR is approved, the HOD goes to the accounts office and collects the cash/cheque. The vendor is approached by the HOD and the expense is made. 
+
