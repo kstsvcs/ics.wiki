@@ -1,6 +1,7 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Roles](#roles)  
+[Structure](#structure)   
 ***
 ## [Purpose](#purpose) 
 To manage expenses across various departments of the temple.   
@@ -14,7 +15,7 @@ To manage expenses across various departments of the temple.
 * HR(ROLE_HR_MGR): Handling human resource issues, assign FMA, managing employees like leave record, payment issues etc.   
 [Top&uarr;](#top)   
 ***
-## Structure
+## [Structure](#structure)
 
 >                                                   Center(Temple)
 >                      ____________________________________|_______________________________
@@ -30,9 +31,17 @@ To manage expenses across various departments of the temple.
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
 > **cc -> cost centre
    
-* Cost Category - Typically a bank account is related to every cost category   
-* Cost Center - Typically refers to department. Every cost center / department has a Head of Department (HOD) who raises Expense Approval Request (EAR) for any expense. The EAR has to be approved by Vertical Head (VH). Vertical head is a person who has one or more departments under him.   
+* Cost Category: Typically a bank account is related to every cost category   
+* Cost Center: Typically refers to department. Every cost center / department has a Head of Department (HOD) who raises Expense Approval Request (EAR) for any expense. The EAR has to be approved by Vertical Head (VH). Vertical head is a person who has one or more departments under him.   
 Cost centers are of three types:
 1. Cost center - Yearly budget is allocated. Budget does not depend on donations.   
 2. Profit center - Yearly budget is not allocated. Budget depends on donations received by that center.   
 3. Service center - Provides services to other departments. Ex. Kitchen, Vehicle etc.   
+A Cost Center is first created in Tally and then in ICS.   
+[Top&uarr;](#top)   
+***
+## Types of Budgets
+Budgets are of two types:   
+1. Capital Budget: Budget for a particular purpose.   
+2. Revenue Budget: Budget for general expense.   
+Process
