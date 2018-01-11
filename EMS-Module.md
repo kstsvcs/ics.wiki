@@ -1,12 +1,6 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Roles](#roles)  
-[Creating users with Roles](#creating-users-with-roles)   
-[Workflow](#workflow)   
-[Inactivity Consequences](#inactivity-consequences)   
-[Reports](#reports)   
-[Personal Dashboard](#personal-dashboard)   
-[Customise Candidate Default Sample Picture](#customise-candidate-default-sample-picture)
 ***
 ## [Purpose](#purpose) 
 To manage expenses across various departments of the temple.   
@@ -17,6 +11,22 @@ To manage expenses across various departments of the temple.
 * VH(ROLE_CG_OWNER): Vertical Head approves / rejects the EAR.
 * CostCategoryOwner(ROLE_COSTCAT_OWNER): Configure all costcenters under a cost category.
 * Finance Head(ROLE_FINANCE): configure everything for all costcategory.   
-* HR(ROLE_HR_MGR): Handling human resource issues, assign FMA, managing employees like leave record, payment issues etc.
+* HR(ROLE_HR_MGR): Handling human resource issues, assign FMA, managing employees like leave record, payment issues etc.   
 [Top&uarr;](#top)   
 ***
+## Structure
+
+>                                                   Center(Temple)
+>                      ____________________________________|_______________________________
+>                     /                                    |                               \
+>                 Cost Category1                    Cost Category2                  Cost Category3
+>               /  .... | ..     \                   / ........ \                  / .... | ..... \
+>             cc1      cc2       cc3               cc1         cc2               cc1    cc2      cc3
+>              ^ \      /           ^                ^            ^                ^      ^        ^
+>              | Cost Center Group   |               |            |                |      |        |
+>         department1  ......... department3      department1 ...dept2          dept1 .. dept2 ...dept3  
+>             |            ...        |              |      ....  |               |   ...  |     ..  |
+>              \          |          /                \          /                 \       |        /  
+>                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
+> **cc -> cost centre
+   
