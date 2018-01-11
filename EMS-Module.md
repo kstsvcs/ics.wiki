@@ -2,6 +2,8 @@
 [Purpose](#purpose)   
 [Roles](#roles)  
 [Structure](#structure)   
+[Types of Budgets](#types-of-budgets)   
+[Process](#process)
 ***
 ## [Purpose](#purpose) 
 To manage expenses across various departments of the temple.   
@@ -40,8 +42,10 @@ Cost centers are of three types:
 A Cost Center is first created in Tally and then in ICS.   
 [Top&uarr;](#top)   
 ***
-## Types of Budgets
+## [Types of Budgets](#types-of-budgets)
 Budgets are of two types:   
 1. Capital Budget: Budget for a particular purpose.   
 2. Revenue Budget: Budget for general expense.   
-Process
+[Top&uarr;](#top)   
+***
+## [Process](#process)
