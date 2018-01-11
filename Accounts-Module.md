@@ -37,11 +37,11 @@ Roles involved in this module:
 ***
 ## [Settlement](#settlement)
 Cash/cheque settlement is done in the accounts office against the EAR (Expense Approval Request) approved by vertical head of a department.   
-1. Login as ?
+1. Login with the role ROLE_ACCOUNTS_USER.
 2. Check if EAR is approved by vertical head.   
-3. Print voucher.   
-4. HOD of the requesting department gets a notification and comes to the accounts office.   
-5. Cash/cheque is issued to the HOD.   
+3. HOD of the requesting department gets a notification and comes to the accounts office.   
+4. Print voucher and take signature of the HOD of requesting department on it.    
+5. Issue the cash/cheque to the HOD.   
 [Top&uarr;](#top)   
 ***
 ## [Voucher Entry](#voucher-entry)
