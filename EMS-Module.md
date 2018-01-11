@@ -30,3 +30,9 @@ To manage expenses across various departments of the temple.
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
 > **cc -> cost centre
    
+* Cost Category - Typically a bank account is related to every cost category   
+* Cost Center - Typically refers to department. Every cost center / department has a Head of Department (HOD) who raises Expense Approval Request (EAR) for any expense. The EAR has to be approved by Vertical Head (VH). Vertical head is a person who has one or more departments under him.   
+Cost centers are of three types:   
+1. Cost center - Yearly budget is allocated. Budget does not depend on donations.   
+2. Profit center - Yearly budget is not allocated. Budget depends on donations received by that center.   
+3. Service center - Provides services to other departments. Ex. Kitchen, Vehicle etc.   
