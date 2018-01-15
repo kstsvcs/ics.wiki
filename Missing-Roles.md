@@ -4,3 +4,4 @@
 * admin   
 * ROLE_FINANCE_HEAD   
 * ROLE_ACC_VE
+* ROLE_HR_MGR
