@@ -3,9 +3,10 @@
 [Roles](#roles)  
 [Structure](#structure)   
 [Types of Budgets](#types-of-budgets)   
-[Process](#process)   
+[Processes](#processes)   
 --[EAR Process](#ear-process)   
 --[ERR Process](#err-process)   
+[Processing FMA](#processing-fma)
 ***
 ## [Purpose](#purpose) 
 To manage expenses across various departments of the temple.   
@@ -50,12 +51,15 @@ Budgets are of two types:
 2. Revenue Budget: Budget for general expense.   
 [Top&uarr;](#top)   
 ***
-## [Process](#process)
+## [Processes](#processes)
 Following is the procedure to get the expense for a department approved:   
 ### [EAR Process](#ear-process)   
 HOD of the department raises **EAR (Expense Approval Request)**. Vertical Head gets sms from EMS about the EAR. VH approves / rejects the EAR. The HOD gets sms about the approval/rejection of the EAR. If the EAR is approved and advance payment is required, the HOD goes to the accounts office. The accounts user checks if the EAR is approved. If advance is required, then he/she prepares a voucher and takes signature of the HOD on it and issues the cash/cheque. The vendor is approached by the HOD and the expense is made.    
 ### [ERR Process](#err-process)   
-After purchase is made, the HOD fills the details of every bill in the system and raises ERR. Vertical head gets sms about ERR. VH then approves/rejects the ERR. If ERR is approved, the HOD goes to the accounts office with the bills and remaining Laxmi and submits it. The accounts user checks if the ERR is approved by the VH. If approved, he/she accepts the bills and remaining Laxmi and settles the ERR.
+After purchase is made, the HOD fills the details of every bill in the system and raises ERR. Vertical head gets sms about ERR. VH then approves/rejects the ERR. If ERR is approved, the HOD goes to the accounts office with the bills and remaining Laxmi and submits it. The accounts user checks if the ERR is approved by the VH. If approved, he/she accepts the bills and remaining Laxmi and settles the ERR.   
 [Top&uarr;](#top)   
 ***
-
+## [Processing FMA](#processing-fma)
+HOD of a department raises the request to process FMA. EAR is created for the request. Rest of the flow is same as [EAR Process](#ear-process).   
+[Top&uarr;](#top)   
+***
