@@ -63,3 +63,5 @@ After purchase is made, the HOD fills the details of every bill in the system an
 HOD of a department raises the request to process FMA. EAR is created for the request. Rest of the flow is same as [EAR Process](#ear-process).   
 [Top&uarr;](#top)   
 ***
+## Budgeting
+Accounts admin -> Dashboard -> Current month summary
