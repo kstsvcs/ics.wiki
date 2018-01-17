@@ -60,7 +60,7 @@ After purchase is made, the HOD fills the details of every bill in the system an
 [Top&uarr;](#top)   
 ***
 ## [Processing FMA](#processing-fma)
-HOD of a department raises the request to process FMA. EAR is created for the request. Rest of the flow is same as [EAR Process](#ear-process).   
+HOD of a department raises the request to process FMA. EAR is created for the request and approved automatically. Then ERR is created automatically. Vertical head gets intimation about the ERR. Rest of the flow is same as [ERR Process](#err-process).   
 [Top&uarr;](#top)   
 ***
 ## Budgeting
