@@ -5,4 +5,5 @@
 5. Jivadaya Module: Inward Entry tab - clicking on supplier name takes to the url 'http://localhost:8080/ics/individual/show?id=undefined'.   
 6. ROLE_FINANCE has 2 roles assigned in the role table: AccountsAdmin and Finance.
 7. How to assign ROLE_ACC_VE and ROLE_ACC_USER to a user?
-8. After ERR for FMA is approved by vertical head, accounts user can see count increased in Settle tab and not in FMA tab. When Settle tab is clicked, all three grids under Expense Management tab are empty. When FMA tab is clicked, error message is displayed: 'Sorry, you're not authorized to view this page.'.
+8. After ERR for FMA is approved by vertical head, accounts user can see count increased in Settle tab and not in FMA tab. When Settle tab is clicked, all three grids under Expense Management tab are empty. When FMA tab is clicked, error message is displayed: 'Sorry, you're not authorized to view this page.'.   
+9. bootstrap data - populate system role
