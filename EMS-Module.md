@@ -6,7 +6,8 @@
 [Processes](#processes)   
 --[EAR Process](#ear-process)   
 --[ERR Process](#err-process)   
-[Processing FMA](#processing-fma)
+[Processing FMA](#processing-fma)   
+[Budgeting](#budgeting)   
 ***
 ## [Purpose](#purpose) 
 To manage expenses across various departments of the temple.   
@@ -16,7 +17,8 @@ To manage expenses across various departments of the temple.
 * HOD(ROLE_CC_OWNER): HOD running the department raises EAR (Expense Approval Request).
 * VH(ROLE_CG_OWNER): Vertical Head approves / rejects the EAR.
 * CostCategoryOwner(ROLE_COSTCAT_OWNER): Configure all costcenters under a cost category.
-* Finance Head(ROLE_FINANCE): configure everything for all costcategory.   
+* Accounts Admin(ROLE_FINANCE): 
+* Finance Head(ROLE_FINANCE_HEAD): configure everything for all costcategory.   
 * HR(ROLE_HR_MGR): Handling human resource issues, assign FMA, managing employees like leave record, payment issues etc.   
 [Top&uarr;](#top)   
 ***
@@ -63,5 +65,5 @@ After purchase is made, the HOD fills the details of every bill in the system an
 HOD of a department raises the request to process FMA. EAR is created for the request and approved automatically. Then ERR is created automatically. Vertical head gets intimation about the ERR. Rest of the flow is same as [ERR Process](#err-process).   
 [Top&uarr;](#top)   
 ***
-## Budgeting
+## [Budgeting](#budgeting)
 Accounts admin -> Dashboard -> Current month summary
