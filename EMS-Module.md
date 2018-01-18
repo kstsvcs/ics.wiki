@@ -43,7 +43,7 @@ To manage expenses across various departments of the temple.
 Cost centers are of three types:
 1. Cost center - Yearly budget is allocated. Budget does not depend on donations.   
 2. Profit center - Yearly budget is not allocated. Budget depends on donations received by that center.   
-3. Service center - Provides services to other departments. Ex. Kitchen, Vehicle etc.   
+3. Service center - Provides services to other departments. Ex. Kitchen, Vehicle etc. Can collect Laxmi for ex. by sale of prasadam, books etc. Budget does not vary according to the collection. The collected Laxmi goes to the central pool. Budget is allocated irrespective of collection.   
 A Cost Center is first created in Tally and then in ICS.   
 [Top&uarr;](#top)   
 ***
@@ -66,4 +66,6 @@ HOD of a department raises the request to process FMA. EAR is created for the re
 [Top&uarr;](#top)   
 ***
 ## [Budgeting](#budgeting)
-Accounts admin -> Dashboard -> Current month summary
+1. Login with roles Finance Head + Accounts Admin.   
+2. Under Expense Management go to Dashboard -> Month Wise Year Budget.   
+3. 
