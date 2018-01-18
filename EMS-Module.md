@@ -44,7 +44,7 @@ Cost centers are of three types:
 1. Cost center - Yearly budget is allocated. Budget does not depend on donations.   
 2. Profit center - Yearly budget is not allocated. Budget depends on donations received by that center.   
 3. Service center - Provides services to other departments. Ex. Kitchen, Vehicle etc. Can collect Laxmi for ex. by sale of prasadam, books etc. Budget does not vary according to the collection. The collected Laxmi goes to the central pool. Budget is allocated irrespective of collection.   
-A Cost Center is first created in Tally and then in ICS.   
+**A Cost Center is first created in Tally and then in ICS.**   
 [Top&uarr;](#top)   
 ***
 ## [Types of Budgets](#types-of-budgets)
