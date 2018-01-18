@@ -68,4 +68,7 @@ HOD of a department raises the request to process FMA. EAR is created for the re
 ## [Budgeting](#budgeting)
 1. Login with roles Finance Head + Accounts Admin.   
 2. Under Expense Management go to Dashboard -> Month Wise Year Budget.   
-3. 
+3. In case any additions/modifications are made in any cost center then the RefreshCostCenterList_xxxx (xxxx is the financial year) button on the navigation bar is to be clicked once.   
+In case any addition/modification is made in any monthly budget then the RefreshMonthlyBudgetUploadStats button is to be clicked once.   
+In case any addition/modification is made in any budget manually then the RefreshManualBudgetUploadStats button is to be clicked once.   
+In case any addition/modification is made in any expense then the RefreshExpenseStats button is to be clicked once.   
