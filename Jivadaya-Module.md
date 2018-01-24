@@ -46,6 +46,11 @@ Roles involved in this module:
 4. Go to IcsUser and create an individual with legal name 'Jivadaya Collection'.   
 5. Go to Language and create some languages with category='Jivadaya' and type='Book'.   
 6. Login with the loginid of the individual to whom JDADMIN role is assigned.   
+Follow the configuration steps from the document for Donation Module:   
+Creating Cost Category and Cost Center   
+Creating Scheme   
+Configuration   
+Also create a department with the same name as the created cost center for Jivadaya.   
 [Top&uarr;](#top)   
 ***
 ## [CRUD on Book Stock](#crud-on-book-stock)
