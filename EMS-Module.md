@@ -66,6 +66,13 @@ HOD of the department raises **EAR (Expense Approval Request)**. Vertical Head g
 2. Go to Expense Management -> Expense Approval -> Submitted Requests.   
 3. Click on the EAR under consideration.   
 4. Click on Approve/Reject/Escalate.   
+**If EAR approved and advance required, then issuing advance by accounts user**
+1. Login as accounts user + voucher entry user (ROLE_ACC_USER + ROLE_ACC_VE).   
+2. Go to Expense Management -> Advance.   
+3. In the Expense Management grid, select the relevant EAR with status = 'APPROVED_REQUEST' and click on Advance button at the bottom of the grid.   
+4. Enter the required details on the opened Expense Advance dialog and click Submit.   
+5. Print the voucher and take signature of HOD on it.   
+6. Issue the Laxmi.   
 ### [ERR Process](#err-process)   
 After purchase is made, the HOD fills the details of every bill in the system and raises ERR. Vertical head gets sms and email about ERR. VH then approves/rejects the ERR. If ERR is approved, the HOD goes to the accounts office with the bills and remaining Laxmi and submits it. The accounts user checks if the ERR is approved by the VH. If approved, he/she accepts the bills and remaining Laxmi and settles the ERR if no more Laxmi is required for the remaining payment. If more Laxmi is required by online transfer, then online transfer is made to the vendor, voucher is made and got signed by the HOD and ERR is marked as settled. If more Laxmi is required by cheque, then cheque is prepared and when marked as ready, the HOD gets intimation and goes to the accounts office to collect the cheque. A voucher is made and got signed by the HOD and cheque is handed over to the HOD. HOD then hands over the cheque to the vendor.    
 [Top&uarr;](#top)   
