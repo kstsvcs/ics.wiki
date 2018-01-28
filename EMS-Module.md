@@ -98,14 +98,14 @@ After purchase is made, the HOD fills the details of every bill in the system an
 5. On the voucher page, select the voucher, print it and sign it and give one copy to the HOD.
 6. On the voucher page, select the voucher and mark as Collected.   
 7. Make entry in Tally and on the voucher page, select the voucher and mark as Entered.
-8. On the Expense List grid, select the ERR and Mark Settled.
+8. On the Expense List grid, select the ERR and Mark Settled.   
 **If balance payment is pending**
 4. Accept the bills from the HOD and in the Expense Item(s) for Expense grid, select the item and create voucher.    
 5. When the cheque is ready, select the voucher and mark it as Ready.
 6. When the HOD comes to collect the cheque, on the voucher page, select the voucher, print it and sign it and give one copy to the HOD.
 7. On the voucher page, select the voucher and mark as Collected.   
 8. Make entry in Tally and on the voucher page, select the voucher and mark as Entered.
-9. On the Expense List grid, select the ERR and Mark Settled.
+9. On the Expense List grid, select the ERR and Mark Settled.   
 [Top&uarr;](#top)   
 ***
 ## [Processing FMA](#processing-fma)
