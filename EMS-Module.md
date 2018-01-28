@@ -61,7 +61,7 @@ HOD of the department raises **EAR (Expense Approval Request)**. Vertical Head g
 1. Login as HOD (ROLE_CC_OWNER).   
 2. Go to Expense Management -> Expense Approval -> Raise New Request.   
 3. Enter the details and click Submit.   
-**Approval/Rejection by Vertical Head**
+**EAR Approval/Rejection by Vertical Head**
 1. Login as Vertical Head (ROLE_CG_OWNER).
 2. Go to Expense Management -> Expense Approval -> Submitted Requests.   
 3. Click on the EAR under consideration.   
@@ -78,6 +78,34 @@ HOD of the department raises **EAR (Expense Approval Request)**. Vertical Head g
 8. On Voucher page select the voucher and mark it as 'Entered'.   
 ### [ERR Process](#err-process)   
 After purchase is made, the HOD fills the details of every bill in the system and raises ERR. Vertical head gets sms and email about ERR. VH then approves/rejects the ERR. If ERR is approved, the HOD goes to the accounts office with the bills and remaining Laxmi and submits it. The accounts user checks if the ERR is approved by the VH. If approved, he/she accepts the bills and remaining Laxmi and settles the ERR if no more Laxmi is required for the remaining payment. If more Laxmi is required by online transfer, then online transfer is made to the vendor, voucher is made and got signed by the HOD and ERR is marked as settled. If more Laxmi is required by cheque, then cheque is prepared and when marked as ready, the HOD gets intimation and goes to the accounts office to collect the cheque. A voucher is made and got signed by the HOD and cheque is handed over to the HOD. HOD then hands over the cheque to the vendor.    
+**Filling Settlement form by the HOD**   
+1. Login as HOD (ROLE_CC_OWNER).   
+2. Go to Expense Management -> Expense Reimbursement -> File Report.   
+3. Select the number of items in the settlement form to be the nearest value which is more than or equal to the number of receipts to be entered.
+4. Select the EAR from the Approved Expense list and click the Settle button at the bottom of the grid.
+5. On the Expense Reimbursement form, enter the details of the bills and click Submit.   
+**ERR Approval/Rejection by Vertical Head**
+1. Login as Vertical Head (ROLE_CG_OWNER).
+2. Go to Expense Reimbursement -> Submitted Reports.   
+3. Click on the ERR under consideration.   
+4. Click on Approve/Reject/Escalate and click Submit.   
+**Further process by accounts user if ERR approved**
+1. Login as accounts user + voucher entry user (ROLE_ACC_USER + ROLE_ACC_VE).   
+2. Go to Expense Management -> Settle.   
+3. In the Expense Management grid, select the relevant ERR with status = 'APPROVED_REQUEST'.   
+**If all payment is done by advance**
+4. Accept the bills from the HOD and in the Expense Item(s) for Expense grid, select the item and create voucher.    
+5. On the voucher page, select the voucher, print it and sign it and give one copy to the HOD.
+6. On the voucher page, select the voucher and mark as Collected.   
+7. Make entry in Tally and on the voucher page, select the voucher and mark as Entered.
+8. On the Expense List grid, select the ERR and Mark Settled.
+**If balance payment is pending**
+4. Accept the bills from the HOD and in the Expense Item(s) for Expense grid, select the item and create voucher.    
+5. When the cheque is ready, select the voucher and mark it as Ready.
+6. When the HOD comes to collect the cheque, on the voucher page, select the voucher, print it and sign it and give one copy to the HOD.
+7. On the voucher page, select the voucher and mark as Collected.   
+8. Make entry in Tally and on the voucher page, select the voucher and mark as Entered.
+9. On the Expense List grid, select the ERR and Mark Settled.
 [Top&uarr;](#top)   
 ***
 ## [Processing FMA](#processing-fma)
