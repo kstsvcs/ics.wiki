@@ -119,3 +119,18 @@ HOD of a department raises the request to process FMA. EAR is created for the re
 In case any addition/modification is made in any monthly budget then the RefreshMonthlyBudgetUploadStats button is to be clicked once.   
 In case any addition/modification is made in any budget manually then the RefreshManualBudgetUploadStats button is to be clicked once.   
 In case any addition/modification is made in any expense then the RefreshExpenseStats button is to be clicked once.   
+[Top&uarr;](#top)   
+***
+## Data Model
+(HOD Login)   
+**Expense Approval -> Raise New Request**   
+* Name: Name of the Expense
+* Description: Description of the Expense
+* Total Approval Amount: Total amount to be approved
+* Advance Amount: Advance amount required
+* Vendor: Vendor name
+* Issue Mode: Mode of amount to be issued (Cash, Cheque, Transfer, RTGS).
+* Issue Comments: Comments about the issuing of Laxmi
+* Priority: To be selected from P1(URGENT), P2(HIGH), P3(MEDIUM), P4(LOW)
+* Category: REVENUE by default
+* Status: SUBMIT by default
