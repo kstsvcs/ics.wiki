@@ -135,7 +135,8 @@ In case any addition/modification is made in any expense then the RefreshExpense
 * Issue Comments: Comments about the issuing of Laxmi
 * Priority: To be selected from P1(URGENT), P2(HIGH), P3(MEDIUM), P4(LOW)
 * Category: REVENUE by default
-* Status: SUBMIT by default
+* Status: SUBMIT by default   
+   
 **Expense Reimbursement -> File Report**   
 * No. of Items in SettlementForm: The nearest value which is more than or equal to the number of receipts to be entered.
 * Settle: Button to settle the EAR.
