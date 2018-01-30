@@ -8,6 +8,7 @@
 --[ERR Process](#err-process)   
 [Processing FMA](#processing-fma)   
 [Budgeting](#budgeting)   
+[Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
 To manage expenses across various departments of the temple.   
@@ -121,16 +122,20 @@ In case any addition/modification is made in any budget manually then the Refres
 In case any addition/modification is made in any expense then the RefreshExpenseStats button is to be clicked once.   
 [Top&uarr;](#top)   
 ***
-## Data Model
-(HOD Login)   
+## [Data Model](#data-model)
+### (HOD Login)   
 **Expense Approval -> Raise New Request**   
 * Name: Name of the Expense
 * Description: Description of the Expense
 * Total Approval Amount: Total amount to be approved
 * Advance Amount: Advance amount required
-* Vendor: Vendor name
+* Vendor: Select Vendor name from the drop down
+* Issue To (New Vendor): New vendor name in case the name is not present in the drop down
 * Issue Mode: Mode of amount to be issued (Cash, Cheque, Transfer, RTGS).
 * Issue Comments: Comments about the issuing of Laxmi
 * Priority: To be selected from P1(URGENT), P2(HIGH), P3(MEDIUM), P4(LOW)
 * Category: REVENUE by default
 * Status: SUBMIT by default
+**Expense Reimbursement -> File Report**   
+* No. of Items in SettlementForm: The nearest value which is more than or equal to the number of receipts to be entered.
+* Settle: Button to settle the EAR.
