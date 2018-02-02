@@ -127,7 +127,7 @@ Selecting a PREPARED purchase invoice and clicking the Send button at the bottom
 The invoice can be set into HOLD state by clicking the Hld button at the bottom of the Purchase Invoice List grid if there are some issues with the vendor or the purchased items.   
 
 ### [Submitting the Invoice](#submitting-the-invoice)
-Invoice in PREPARED state can be submitted to EMS by clicking the Sub button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.
+Invoice in PREPARED state can be submitted to EMS by clicking the Sub button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened and Submited. The EAR gets auto approved and ERR gets submitted. 
 
 ### [Settling the Invoice](#settling-the-invoice)
 Invoice can be settled against advance cash by clicking on the Sttl button at the bottom of the Purchase Invoice List grid and entering details in the dialog opened.   
