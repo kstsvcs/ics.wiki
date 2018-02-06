@@ -2,13 +2,14 @@
 [Purpose](#purpose)   
 [Roles](#roles)  
 [Structure](#structure)   
-[Types of Budgets](#types-of-budgets)   
 [Processes](#processes)   
 --[EAR Process](#ear-process)   
 --[ERR Process](#err-process)   
 [Bouncing a Voucher](#bouncing-a-voucher)   
 [Processing FMA](#processing-fma)   
 [Budgeting](#budgeting)   
+--[Types of Budgets](#types-of-budgets)   
+--[Process](#process)   
 [Data Model](#data-model)   
 ***
 ## [Purpose](#purpose) 
@@ -47,12 +48,6 @@ Cost centers are of three types:
 2. Profit center - Yearly budget is not allocated. Budget depends on donations received by that center.   
 3. Service center - Provides services to other departments. Ex. Kitchen, Vehicle etc. Can collect Laxmi for ex. by sale of prasadam, books etc. Budget does not vary according to the collection. The collected Laxmi goes to the central pool. Budget is allocated irrespective of collection.   
 **A Cost Center is first created in Tally and then in ICS.**   
-[Top&uarr;](#top)   
-***
-## [Types of Budgets](#types-of-budgets)
-Budgets are of two types:   
-1. Capital Budget: Budget for a particular purpose.   
-2. Revenue Budget: Budget for general expense.   
 [Top&uarr;](#top)   
 ***
 ## [Processes](#processes)
@@ -119,6 +114,11 @@ HOD of a department raises the request to process FMA. EAR is created for the re
 [Top&uarr;](#top)   
 ***
 ## [Budgeting](#budgeting)
+### [Types of Budgets](#types-of-budgets)
+Budgets are of two types:   
+1. Capital Budget: Budget for a particular purpose.   
+2. Revenue Budget: Budget for general expense.   
+### [Process](#process)
 1. Login with roles Finance Head + Accounts Admin.   
 2. Under Expense Management go to Dashboard -> Month Wise Year Budget.   
 3. In case any additions/modifications are made in any cost center then the RefreshCostCenterList_xxxx (xxxx is the financial year) button on the navigation bar is to be clicked once.   
@@ -145,3 +145,5 @@ In case any addition/modification is made in any expense then the RefreshExpense
 **Expense Reimbursement -> File Report**   
 * No. of Items in SettlementForm: The nearest value which is more than or equal to the number of receipts to be entered.
 * Settle: Button to settle the EAR.
+**Expense Reimbursement Form**
+* Bill Payment Mode: 
