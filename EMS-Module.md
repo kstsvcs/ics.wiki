@@ -6,6 +6,7 @@
 [Processes](#processes)   
 --[EAR Process](#ear-process)   
 --[ERR Process](#err-process)   
+[Bouncing a Voucher](#bouncing-a-voucher)   
 [Processing FMA](#processing-fma)   
 [Budgeting](#budgeting)   
 [Data Model](#data-model)   
@@ -107,6 +108,10 @@ After purchase is made, the HOD fills the details of every bill in the system an
 7. On the voucher page, select the voucher and mark as Collected.   
 8. Make entry in Tally and on the voucher page, select the voucher and mark as Entered.
 9. On the Expense List grid, select the ERR and Mark Settled.   
+[Top&uarr;](#top)   
+***
+## [Bouncing a Voucher](#bouncing-a-voucher)
+A voucher can be bounced by a user with the role ROLE_ACC_ADMIN by selecting a voucher from the grid and clicking on the Bounce button.   
 [Top&uarr;](#top)   
 ***
 ## [Processing FMA](#processing-fma)
