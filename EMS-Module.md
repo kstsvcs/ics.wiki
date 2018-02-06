@@ -146,4 +146,10 @@ In case any addition/modification is made in any expense then the RefreshExpense
 * No. of Items in SettlementForm: The nearest value which is more than or equal to the number of receipts to be entered.
 * Settle: Button to settle the EAR.
 **Expense Reimbursement Form**
-* Bill Payment Mode: 
+* Bill Payment Mode: Mode of payment (Cash, Cheque, Transfer, RTGS)
+* Particulars: Text field
+* Bill Availability: Bill Available / Not Available
+* Amount: Bill Amount 
+* Vendor: Vendor from whom purchase was made
+* Bill No.: Bill Number
+* Bill Date: Billing date
