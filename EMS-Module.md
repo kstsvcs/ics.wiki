@@ -141,10 +141,11 @@ In case any addition/modification is made in any expense then the RefreshExpense
 * Priority: To be selected from P1(URGENT), P2(HIGH), P3(MEDIUM), P4(LOW)
 * Category: REVENUE by default
 * Status: SUBMIT by default   
+* Submit: Submit button
    
 **Expense Reimbursement -> File Report**   
 * No. of Items in SettlementForm: The nearest value which is more than or equal to the number of receipts to be entered.
-* Settle: Button to settle the EAR.
+* Settle: Button to settle the EAR.   
 **Expense Reimbursement Form**
 * Bill Payment Mode: Mode of payment (Cash, Cheque, Transfer, RTGS)
 * Particulars: Text field
@@ -153,3 +154,13 @@ In case any addition/modification is made in any expense then the RefreshExpense
 * Vendor: Vendor from whom purchase was made
 * Bill No.: Bill Number
 * Bill Date: Billing date
+
+### (VH Login)   
+**Expense Approval -> Submitted Requests**   
+* Status: Can be one of APPROVE / REJECT / ESCALATE
+* Submit: Submit button   
+
+**Expense Reimbursement -> Submitted Reports**   
+* Review Comments: Can be any text   
+* Status: Can be one of APPROVE / REJECT / ESCALATE
+* Submit: Submit button   
