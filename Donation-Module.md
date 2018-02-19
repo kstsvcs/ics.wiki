@@ -118,6 +118,8 @@ If in the donation collected by collector, the donor information is insufficient
 80G receipt is not issued for cash donations.   
 It is issued for cheque / card / RTGS / online transfer donations which are above Rs. 1000.   
 There are two types of stationary in the seva office. One is for printing the 80G receipt and another for non-80G receipt.   
+
+   
 **For printing the donation receipt:**    
 1. Open the donation for which receipt is to be printed by clicking on the donation id on the Donation List or Gridlist page.
 2. For printing 80G receipt, insert the stationary for 80G receipt in the printer and click on the PrintReceipt button.
