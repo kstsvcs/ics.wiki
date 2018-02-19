@@ -15,7 +15,7 @@
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
 --[F. Hundi Collection](#f-hundi-collection)   
 [Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
-[Reports](#reports)
+[Reports](#reports)   
 [EDTR](#edtr)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
