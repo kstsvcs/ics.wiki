@@ -15,6 +15,7 @@
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
 --[F. Hundi Collection](#f-hundi-collection)   
 [EDTR](#edtr)   
+[Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
@@ -111,6 +112,17 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
     [Top&uarr;](#topics-covered)   
 ### [F. Hundi Collection](#f-hundi-collection)
 If in the donation collected by collector, the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)
+80G receipt is not issued for cash donations.   
+It is issued for cheque / card / RTGS / online transfer donations which are above Rs. 1000.   
+There are two types of stationary in the seva office. One is for printing the 80G receipt and another for non-80G receipt.   
+**For printing the donation receipt:**    
+1. Open the donation for which receipt is to be printed by clicking on the donation id on the Donation List or Gridlist page.
+2. For printing 80G receipt, insert the stationary for 80G receipt in the printer and click on the PrintReceipt button.
+3. For printing non-80G receipt, insert the stationary for non-80G receipt in the printer and click on the PrintReceipt button.
+4. In case a donor misplaces 80G receipt and wants it again, insert the stationary for non-80G receipt in the printer and click on the RePrintTaxReceipt button.
     [Top&uarr;](#topics-covered)   
 ***
 ## [EDTR](#edtr)
