@@ -15,6 +15,7 @@
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
 --[F. Hundi Collection](#f-hundi-collection)   
 [Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
+[Reports](#reports)
 [EDTR](#edtr)   
 [Roles and Rights](#roles-and-rights)   
 [Receipt Book Management](#receipt-book-management)   
@@ -22,8 +23,8 @@
 --[Issue](#issue)   
 --[Return](#return)   
 --[QuickReturn](#quickreturn)   
---[Data Entry](#data-entry)   
---[Reports](#reports)   
+--[Data Entry](#data-entry)     
+[Returning a Receipt Book](#returning-a-receipt-book)
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
 [Configuration](#configuration)   
@@ -127,6 +128,13 @@ There are two types of stationary in the seva office. One is for printing the 80
 4. In case a donor misplaces 80G receipt and wants it again, insert the stationary for non-80G receipt in the printer and click on the RePrintTaxReceipt button.   
     [Top&uarr;](#topics-covered)   
 ***
+## [Reports](#reports)
+Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.
+1. Go to Reports tab.
+2. Click on 'Daily Transaction Report' link.
+3. On the 'Daily Transaction Report' page, enter the details and click Report.   
+    [Top&uarr;](#topics-covered)   
+***
 ## [EDTR](#edtr)
 As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations and a print out of the EDTR taken through report are handed over to funds receiver in the accounts office. Each receiver bundles his own cash and cheque collection and hands over to the funds receiver who in the accounts office segregates the Laxmi according to the cost centers. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._  
   The Laxmi is deposited by the funds depositor in the common VOICE account in the bank and distributed next month to each cost center as their budget according to the donations received by each cost center.
@@ -193,12 +201,14 @@ Donation entries can be made either one by one or in bulk.
 4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.
 5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.   
     [Top&uarr;](#topics-covered)   
-
-### [Reports](#reports)
-Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.
-1. Go to Reports tab.
-2. Click on 'Daily Transaction Report' link.
-3. On the 'Daily Transaction Report' page, enter the details and click Report.   
+## [Returning a Receipt Book](#returning-a-receipt-book)
+When a collector comes with the collection to the seva office and wants to return the receipt book, the receiver clicks on the QuickReturn button, enters details and clicks on the Return button.   
+The receiptBookIssued status becomes SUBMITTED.   
+In case there is no collection then the receiptBook status becomes BLANK. The receipt book can be re issued to another collector. If there is some collection then the receiptBook status becomes RETURNED.   
+Two copies of the acknowledgement are printed out of which one is signed and given to the collector and signature of the collector is taken on the other and kept in the seva office.    
+The donations are entered on the Bulk Donation page. The AutoReturn check box is checked.   
+   
+If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)
