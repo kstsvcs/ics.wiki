@@ -9,3 +9,4 @@
 9.  MB: I had 2 candidates assigned to me whose workflowstatus is   MARRIEDTHRUMB. The candidates are showing on the Inactivity List grid with no. of days as 62. 
 10. Login as counsellor, on the counsellee management page there is a link 'Create Relationship Group' which does not do anything.
 11. When I select a counsellee on the counsellee management page and click on the AssignRole button, a dialog opens with empty role select box.
+12. Login as counselor. Add new course: gives internal server error 'Provided id of the wrong type for class ics.Course. Expected: class java.lang.Long, got class java.lang.String'
