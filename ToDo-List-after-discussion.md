@@ -11,3 +11,6 @@
 11. When I select a counsellee on the counsellee management page and click on the AssignRole button, a dialog opens with empty role select box.
 12. Login as counselor. Add new course: gives internal server error 'Provided id of the wrong type for class ics.Course. Expected: class java.lang.Long, got class java.lang.String'
 13. CRUD operations on individual/familyWiseCleelist page not working.
+14. Jivadaya: Profit report gives nullpointer exception
+15. Jivadaya: All Distributor Report and All Blocked Distributor Report give same result
+16. 
