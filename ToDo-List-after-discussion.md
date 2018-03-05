@@ -14,3 +14,4 @@
 14. Jivadaya: Profit report gives nullpointer exception
 15. Jivadaya: All Distributor Report and All Blocked Distributor Report give same result
 16. icsadmin: role/gridlist page -> select a role and click on the ShowContact button. Gives internal server error 'Cannot get property 'id' on null object'.
+17. Counsellor - Create Relationship Group - ?
