@@ -15,5 +15,5 @@
 15. Jivadaya: All Distributor Report and All Blocked Distributor Report give same result
 16. icsadmin: role/gridlist page -> select a role and click on the ShowContact button. Gives internal server error 'Cannot get property 'id' on null object'.
 17. Counsellor - Create Relationship Group - ?
-18. ECS Donors tab - + record does not add all fields
+18. ECS Donors tab - +/edit record does not add/edit all fields, Full Export exports blank file
 19. Login as patron care. Central Contacts tab gives error 'Field or property 'R' cannot be found on object of type 'org.springframework.security.web.access.expression.WebSecurityExpressionRoot''.
