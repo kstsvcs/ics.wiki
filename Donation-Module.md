@@ -3,17 +3,17 @@
 [Accepting Donations](#accepting-donations)   
 --[A. By walk-in donor](#a-by-walk-in-donor)   
 --[B. Collected by collector](#b-collected-by-collector)    
---[C. Through online transfer](#c-through-online-transfer)   
---[D. By Donation Executive or Patron Care](#d-by-donation-executive-or-patron-care)   
+--[C. Online Donation](#c-online-donation)   
+--[E. By Donation Executive or Patron Care](#d-by-donation-executive-or-patron-care)   
 ----[Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)   
 ----[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
 ------[Linking the Donor](#linking-the-donor)   
 ------[Matching the Donor](#matching-the-donor)   
---[E. ECS Donations](#e-ecs-donations)   
+--[F. ECS Donations](#e-ecs-donations)   
 ----[Creating user and assigning role](#creating-user-and-assigning-role)   
 ----[Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor)   
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
---[F. Hundi Collection](#f-hundi-collection)   
+--[G. Hundi Collection](#f-hundi-collection)   
 [Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
 [Reports](#reports)   
 [EDTR](#edtr)   
@@ -58,7 +58,7 @@ Receipt books are issued to collectors who collect donations. The receipt books 
 3. Login with the role Donation Admin / Donation Manager.   
 4. Go to Dummy Donations page and open the donations from the Dummy Donations list and map donations.   
     [Top&uarr;](#topics-covered)   
-### [C. Through online transfer](#c-through-online-transfer)    
+### [C. Online Donation](#c-online-donation)    
 The concerned person keeps downloading the bank statements periodically to check for any donations received. The donation entries are then made in ICS.
 1. Download bank statements to see if any donations received.   
 2. If donation received, then check email if the donor has sent any email giving details of donation such as scheme, collector etc.   
@@ -69,7 +69,7 @@ The concerned person keeps downloading the bank statements periodically to check
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
-### [D. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
+### [E. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
 _Donation executive can collect donations under the schemes under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
 #### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
@@ -92,7 +92,7 @@ When the donation executive / patron care person receives a donation, he follows
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
     [Top&uarr;](#topics-covered)   
-### [E. ECS Donations](#e-ecs-donations)
+### [F. ECS Donations](#e-ecs-donations)
 Donations can be given via ecs by the donors. Accepting ecs donations is done by the following process:
 #### [Creating user and assigning role](#creating-user-and-assigning-role)
 1. Login as icsadmin.   
@@ -111,7 +111,7 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
 2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
 3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
-### [F. Hundi Collection](#f-hundi-collection)
+### [G. Hundi Collection](#f-hundi-collection)
 If in the donation collected by collector, the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
     [Top&uarr;](#topics-covered)   
 ***
