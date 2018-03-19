@@ -1,1 +1,0 @@
-1. After refreshing database, this(update comms_provider set apikey='',uri='';) command should be executed,otherwise it will send mail,sms from test server existing data.
