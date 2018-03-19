@@ -4,6 +4,7 @@
 --[A. By walk-in donor](#a-by-walk-in-donor)   
 --[B. Collected by collector](#b-collected-by-collector)    
 --[C. Online Donation](#c-online-donation)   
+--[D. Through Bank Transfer](#d-through-bank-transfer)   
 --[E. By Donation Executive or Patron Care](#d-by-donation-executive-or-patron-care)   
 ----[Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)   
 ----[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
@@ -68,6 +69,8 @@ The concerned person keeps downloading the bank statements periodically to check
 6. If individual exists, click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.   
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
+    [Top&uarr;](#topics-covered)   
+### [D. Through Bank Transfer](#d-through-bank-transfer)
     [Top&uarr;](#topics-covered)   
 ### [E. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
 _Donation executive can collect donations under the schemes under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
