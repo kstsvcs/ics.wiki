@@ -45,11 +45,11 @@ To receive Laxmi
 ### [A. By walk-in donor](#a-by-walk-in-donor)
 When the donor gives donation directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.   
 1. Login with the receiver role.
-2. Accept the donation from the donor and give receipt.   
-3. Search for the donor in Individuals.   
-4. If more than one individual found then merge the individuals and edit and modify the details if required.   
-5. If individual exists, then on show individual page, click on the Donations tab to view previous donations of the individual. To enter the collector of the donation, ask the donor if he/she is in touch with any collector of previously given donations or who has inspired him/her to give this donation. If no, then Seva Office is the collector. Click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.
-6. If individual does not exist, go to the Donation Entry page.
+2. Search for the donor in Individuals.   
+3. If more than one individual found then merge the individuals and edit and modify the details if required.   
+4. If individual exists, then on show individual page, click on the Donations tab to view previous donations of the individual. To enter the collector of the donation, ask the donor if he/she is in touch with any collector of previously given donations or who has inspired him/her to give this donation. If no, then Seva Office is the collector. Click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.
+5. If individual does not exist, go to the Donation Entry page.   
+6. Accept the donation from the donor and give receipt.   
 7. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [B. Collected by collector](#b-collected-by-collector)    
