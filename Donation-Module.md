@@ -70,7 +70,16 @@ The concerned person keeps downloading the bank statements periodically to check
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
-### [D. Through Bank Transfer](#d-through-bank-transfer)
+### [D. Through Bank Transfer](#d-through-bank-transfer)   
+The concerned person keeps downloading the bank statements periodically to check for any donations received. The donation entries are then made in ICS.
+1. Download bank statements to see if any donations received.   
+2. If donation received, then check email if the donor has sent any email giving details of donation such as scheme, collector etc.   
+3. Login as receiver.   
+4. Search for the donor in Individuals.   
+5. If more than one individual found then merge the individuals and edit and modify the details if required.    
+6. If individual exists, click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.   
+7. If individual does not exist, go to the Donation Entry page.   
+8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [E. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
 _Donation executive can collect donations under the schemes under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
