@@ -412,14 +412,14 @@ _ReceiptBook List grid_ : It shows the Receipt Book List grid, data model for wh
   * Comments - Can be any text
 
 _Create ReceiptBook form_: To create receipt books in bulk starting from the 'Book Serial Number' to 'Last Book Serial Number'. Data model is as follows:
-  * Category - Receipt book category
-  * Book Series - Receipt book series
-  * Book Serial Number - Receipt book serial number
-  * Starting Receipt Number - Starting Receipt Number for the receipt book
-  * Num Pages - Number of receipts in the receipt book
-  * Last Book Serial Number - Serial Number of the last receipt book
+  * Category - Receipt book category. For ex., 'PatronCare'.
+  * Book Series - Receipt book series. For ex., 'A'.
+  * Book Serial Number - Receipt book serial number. For ex., 1.
+  * Starting Receipt Number - Starting Receipt Number for the receipt book. For ex., 1.
+  * Num Pages - Number of receipts in the receipt book. For ex., 25.
+  * Last Book Serial Number - Serial Number of the last receipt book. For ex., 10.
   * Status - Can be one of 'Blank' or 'Hold'.
-  * Comments - Can be any text
+  * Comments - Can be any text.
   
 
     [Top&uarr;](#topics-covered)   
