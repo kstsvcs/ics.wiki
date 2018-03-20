@@ -43,6 +43,8 @@ To receive Laxmi
 ## [Accepting Donations](#accepting-donations)
 ### Donations can be accepted in seven ways:
 ### [A. By walk-in donor](#a-by-walk-in-donor)
+<img src="https://cloudinary.com/console/media_library/asset/image/upload/Donation_Workflow_By_walk-in_donors.jpg" 
+alt="Walk-in donors" border="10" />
 ![alt text](https://cloudinary.com/console/media_library/asset/image/upload/Donation_Workflow_By_walk-in_donors.jpg "Walk-in donors")   
 When the donor gives donation directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.   
 There may be multiple individuals present in the system with the same name. Also it may happen that the record of the donor in Individual table may already be present in ICS. Multiple records of the same donor with slight variations may also be present. Hence data cleaning is required. So we have to merge the individuals if they refer to the same person.
