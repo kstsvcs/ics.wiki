@@ -41,25 +41,30 @@ To receive Laxmi
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Accepting Donations](#accepting-donations)
-### Donations can be accepted in six ways:
+### Donations can be accepted in seven ways:
 ### [A. By walk-in donor](#a-by-walk-in-donor)
 When the donor gives donation directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.   
+There may be multiple individuals present in the system with the same name. Also it may happen that the record of the donor in Individual table may already be present in ICS. Multiple records of the same donor with slight variations may also be present. Hence data cleaning is required. So we have to merge the individuals if they refer to the same person.
 1. Login with the receiver role.
 2. Search for the donor in Individuals.   
-3. If more than one individual found then merge the individuals and edit and modify the details if required.   
+3. If more than one individual found with same details then merge the individuals and edit and modify the details if required.   
 4. If individual exists, then on show individual page, click on the Donations tab to view previous donations of the individual. To enter the collector of the donation, ask the donor if he/she is in touch with any collector of previously given donations or who has inspired him/her to give this donation. If no, then Seva Office is the collector. Click on the Donation button on the navigation bar of the Show Individual page. Icsid of the donor will be automatically populated on the Donation Entry page.
 5. If individual does not exist, go to the Donation Entry page.   
-6. Accept the donation from the donor and give receipt.   
+6. Accept the donation from the donor.   
 7. Enter the donation details and create donation.   
+8. Give receipt to the donor.
     [Top&uarr;](#topics-covered)   
 ### [B. Collected by collector](#b-collected-by-collector)    
-Receipt books are issued to collectors who collect donations. The receipt books along with donations are handed over to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.
+Receipt books are issued to collectors who collect donations for the temple. Devotees who collect donations are assigned the role 'Collector'. After collecting donations, the receipt books along with donations are handed over by the collector to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.   
+**Why Dummy Donations?**   
+The person making donation/donation record entry may have to give receipt to the donor and there is no time for searching for the donor in the database and merging individuals in case multiple records for same individual are found. Hence the donor details are entered on the donation/donation record entry page as told by the donor and a receipt is given to the donor. Later on, the donor name is searched for and matched with existing individuals. If individual with same details is found then donor is linked to that individual. If multiple individuals with same details are found then they are merged and may be updated for details if required. If individual with details of the donor is not found in the system then an individual is created and donation is linked to that individual.
 1. Login with the receiver role.   
 2. Go to Bulk Donation page, enter the Receipt book and the donation details and create.   
 3. Login with the role Donation Admin / Donation Manager.   
 4. Go to Dummy Donations page and open the donations from the Dummy Donations list and map donations.   
     [Top&uarr;](#topics-covered)   
 ### [C. Online Donation](#c-online-donation)    
+Online donation refers to the donation made using temple's website and donating via payment gateway.   
 The concerned person keeps downloading the bank statements periodically to check for any donations received. The donation entries are then made in ICS.
 1. Download bank statements to see if any donations received.   
 2. If donation received, then check email if the donor has sent any email giving details of donation such as scheme, collector etc.   
@@ -71,6 +76,7 @@ The concerned person keeps downloading the bank statements periodically to check
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [D. Through Bank Transfer](#d-through-bank-transfer)   
+This is the type of donation when one directly transfers to ISKCON's bank account.
 The concerned person keeps downloading the bank statements periodically to check for any donations received. The donation entries are then made in ICS.
 1. Download bank statements to see if any donations received.   
 2. If donation received, then check email if the donor has sent any email giving details of donation such as scheme, collector etc.   
@@ -82,7 +88,11 @@ The concerned person keeps downloading the bank statements periodically to check
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
 ### [E. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
+**Donation executive** is the person in every department (for ex., Kitchen, Jivadaya etc.) who is responsible for collecting donations given for that particular department. S/he can collect donations for only her/his department.   
+**Patron Care** person is a person who cultivates people into devotion. People may give her/him donations. It is necessary that a person is approached by only one person from ISKCON for donations and not pestered by many devotees. Patron care person is the contact point of the people whom s/he is cultivating.   
+Every department has a cost center to maintain budget/expense related transactions. There are schemes under which donations are accepted for each department. For example, there may be a scheme in the Jivadaya department under which there is a discount on the Bhagavad Gita during book distribution marathon.      
 _Donation executive can collect donations under the schemes under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
+Donation Executive and Patron Care person can create only Donation Records which is later on converted into a Donation by the Donation Admin.   
 #### [Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)
 When the donation executive / patron care person receives a donation, he follows the following steps:   
 1. Login with a user with the role Donation Executive (or Donation Admin) / Patron Care.
@@ -303,7 +313,7 @@ _Donation Entry form_ : It shows the Donation Entry form, data model for which i
   * 80G - Whether 80G receipt is to be printed for the donation.
   * CostCenter - Cost Center for which the donation is entered.
   * Scheme - Scheme under which donation is entered.
-  * Payment Mode - Can be Cash, Cheque, DemandDraft, Card, DebitCard, Kind, ECS, NEFT, Transfer, RTGS, ONLINE, AgainstDonation, RTGS
+  * Payment Mode - Can be Cash, Cheque, DemandDraft, Card, DebitCard, Kind, ECS, NEFT, Transfer, RTGS, ONLINE, AgainstDonation, RTGS. Donation in 'Kind' refers to donations which are in the form of things and not monetory donations. For example, grocery, construction material, vehicles, instruments etc.    
   * Amount - Amount of donation
   * Receipt Book No - Receipt book number of the receipt being issued
   * Receipt No - Receipt number of the receipt being issued
