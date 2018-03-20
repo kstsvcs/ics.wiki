@@ -43,7 +43,7 @@ To receive Laxmi
 ## [Accepting Donations](#accepting-donations)
 ### Donations can be accepted in seven ways:
 ### [A. By walk-in donor](#a-by-walk-in-donor)
-<img src="E:\SLDD\Projects\ICS\docs\Donation_Workflow_By_walk-in_donors.png" alt="Walk-in donors" border="10" />   
+<img src="E:/SLDD/Projects/ICS/docs/Donation_Workflow_By_walk-in_donors.png" alt="Walk-in donors" border="10" />   
 <img src="https://cloudinary.com/console/media_library/asset/image/upload/Donation_Workflow_By_walk-in_donors.jpg" 
 alt="Walk-in donors" border="10" />   
 ![alt text](https://cloudinary.com/console/media_library/asset/image/upload/Donation_Workflow_By_walk-in_donors.jpg "Walk-in donors")   
