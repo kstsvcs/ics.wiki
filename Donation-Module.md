@@ -43,6 +43,7 @@ To receive Laxmi
 ## [Accepting Donations](#accepting-donations)
 ### Donations can be accepted in seven ways:
 ### [A. By walk-in donor](#a-by-walk-in-donor)
+![Walk-in donors](https://cloudinary.com/console/media_library/asset/image/upload/Donation_Workflow_By_walk-in_donors.jpg "Walk-in donors")   
 When the donor gives donation directly in the seva office (to the receiver with role 'Receiver' and icsRole 'ROLE_DUMMY'), donations are entered in the Donation table and a system generated receipt is issued. 80G is not applicable for cash payments.   
 There may be multiple individuals present in the system with the same name. Also it may happen that the record of the donor in Individual table may already be present in ICS. Multiple records of the same donor with slight variations may also be present. Hence data cleaning is required. So we have to merge the individuals if they refer to the same person.
 1. Login with the receiver role.
@@ -52,7 +53,7 @@ There may be multiple individuals present in the system with the same name. Also
 5. If individual does not exist, go to the Donation Entry page.   
 6. Accept the donation from the donor.   
 7. Enter the donation details and create donation.   
-8. Give receipt to the donor.
+8. Give receipt to the donor.   
     [Top&uarr;](#topics-covered)   
 ### [B. Collected by collector](#b-collected-by-collector)    
 Receipt books are issued to collectors who collect donations for the temple. Devotees who collect donations are assigned the role 'Collector'. After collecting donations, the receipt books along with donations are handed over by the collector to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.   
