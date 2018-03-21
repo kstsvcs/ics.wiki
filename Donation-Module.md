@@ -421,6 +421,14 @@ _Create ReceiptBook form_: To create receipt books in bulk starting from the 'Bo
   * Status - Can be one of 'Blank' or 'Hold'.
   * Comments - Can be any text.
   
-
+ **Life Patron Card tab --**    
+_LifePatronCard List_ : It shows the _LifePatronCard List, data model for which is as follows:    
+  * Life Patron Card Id - Life Patron Card Id (as in database)
+  * Life Patron Card Number - Allocated number for life patron card by the authority
+  * Life Patron - Name of life patron
+  * Patron Care Dept Collector - Patron Care Collector for the life patron
+  * NVCC Representative - Point of contact in NVCC for the life patron
+  * Card Status - Status of the card in the workflow after new life patron card is created. Can be one of 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived', 'Card Delivered'.   
+ 
     [Top&uarr;](#topics-covered)   
 ***
