@@ -430,5 +430,20 @@ _LifePatronCard List_ : It shows the _LifePatronCard List, data model for which 
   * NVCC Representative - Point of contact in NVCC for the life patron
   * Card Status - Status of the card in the workflow after new life patron card is created. Can be one of 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived', 'Card Delivered'.   
  
+_Edit LifePatronCard_ : 
+* Life Patron Card Number - Life Patron Card Number to be allocated by the authorised inidivdual
+* Life Patron - The Life Patron on whose name card is to be issued
+* Use This Name? - To be checked if the displayed life patron is to be used. Else uncheck the check box and provide the life patron in the text box.
+* Name on Card - The name that would appear on the life patron card.
+* Patron Care Collector - Patron Care Collector for the life patron
+* Use This Name? - To be checked if the displayed patron care collector is to be used. Else uncheck the check box and provide the patron care collector in the text box.
+  * NVCC Representative - Point of contact in NVCC for the life patron
+* Use This Name? - To be checked if the displayed NVCC Representative is to be used. Else uncheck the check box and provide the NVCC Representative in the text box.
+* Date Form Submission Patron Care Dept To NVCC - Date of Form Submission Patron Care Dept To NVCC
+* Date Form Sent To Juhu - Date on which Form is Sent To Juhu
+* Date Card Arrival - Date of Card Arrival
+* Date Card Delivery - Date of Card Delivery
+* Duplicate - To be checked if the card is a duplicate one (in case the original card was misplaced / damaged, duplicate card is provided)
+* Card Status - Status of the card. Can be one of: 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived' or 'Card Delivered'.
     [Top&uarr;](#topics-covered)   
 ***
