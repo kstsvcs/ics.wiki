@@ -444,6 +444,6 @@ _Edit LifePatronCard_ :
 * Date Card Arrival - Date of Card Arrival
 * Date Card Delivery - Date of Card Delivery
 * Duplicate - To be checked if the card is a duplicate one (in case the original card was misplaced / damaged, duplicate card is provided)
-* Card Status - Status of the card. Can be one of: 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived' or 'Card Delivered'.
+* Card Status - Status of the card. Can be one of: 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived' or 'Card Delivered'.   
     [Top&uarr;](#topics-covered)   
 ***
