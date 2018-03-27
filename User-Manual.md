@@ -215,3 +215,167 @@ Login with a user with role AccountsAdmin -> Expense Management tab -> Configura
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
+## [Data Model](#data-model)
+ **Individual tab --** It shows Individual list table,data model of this table as follows   
+ _Individual List table ::_
+  * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
+  * Legal Name -(String) Individual's real Name.
+  * Initiated Name -(String) initiated name(if any) of an Individual
+  * DoB -(Date) date of birth of an individual.
+  * Address -(String) Address of an individual.
+  * Phone -(String) Mobile No of an individual
+  * Email -(String) Email id of an individual
+  * Relationships - (Relationship) relation with family  or any individual.
+  * Roles - (Role) role of the individual. eg. Collector,Guru,Counselor, counsellee,father,Mother etc
+  * Status - (String) present status of an individual. eg. Active,Inactive.
+  * Category - to be removed   
+
+ **Donation tab --**    
+_Donation Entry form_ : It shows the Donation Entry form, data model for which is as follows    
+  * Donor's IcsId - Ics Id of the donor.
+  * Donor Name - Donor's Name.
+  * Address - Address of the donor.
+  * City - City of the donor.
+  * State - State of the donor.
+  * Country - Country of the donor.
+  * Pin - PIN Code of the donor.
+  * Contact number - Mobile No of the donor.
+  * Email - Email id of the donor.
+  * IT PAN - PAN number of the donor.
+  * Collection Type - Can be one of 'Donation','Donation in Kind','Sale','Sale of Scrap','Sale of Books','Sukriti Deposit','Safe Custody Deposit','Settlement of loan / advances','Hundi Collections'
+  * 80G - Whether 80G receipt is to be printed for the donation.
+  * CostCenter - Cost Center for which the donation is entered.
+  * Scheme - Scheme under which donation is entered.
+  * Payment Mode - Can be Cash, Cheque, DemandDraft, Card, DebitCard, Kind, ECS, NEFT, Transfer, RTGS, ONLINE, AgainstDonation, RTGS. Donation in 'Kind' refers to donations which are in the form of things and not monetory donations. For example, grocery, construction material, vehicles, instruments etc.    
+  * Amount - Amount of donation
+  * Receipt Book No - Receipt book number of the receipt being issued
+  * Receipt No - Receipt number of the receipt being issued
+  * Collected By - Donation collected by (name of the collector). 
+  * Remarks - Can be any text
+
+_Donation List page_ : It shows the Donation List, data model for which is as follows    
+  * Id - Donation id
+  * SubmissionDate - Date on which the donation is submitted to the receiver
+  * BookNo - Receipt book number of the receipt being issued
+  * Receipt No - Receipt number of the receipt being issued
+  * Donated By - Actual donor name after linking
+  * Remarks - Remarks entered while making the donation entry
+  * DonorName - Donor name entered while making donation entry
+  * Collected By - Donation collected by (name of the collector). 
+  * Amount - Amount of donation
+  * Received By - Name of the receiver. 
+  * Invite for Event - Check it and Click on the 'Invite for Event' button if the donor is to be invited for an event.
+
+_Bulk Donation form_ : It shows the Bulk Donation Entry form, data model for which is as follows   
+  * Receipt book - Receipt book for which the bulk donation is to be made
+  * Issued to - The devotee whom the receipt book is issued to in the seva office (may be a collector or may further distribute the receipt books to collectors in the counsellee group to collectors)
+  * New Collector - Name of collector in case if the devotee to whom the receipt book is issued in seva office has further given the receipt book to another collector.
+  * Autoreturn receipt book - to be removed
+  * Receipt No - Receipt number in the receipt book
+  * Receipt Date - ?
+  * Amount - Donation Amount 
+  * Scheme - Scheme under which the donation is received
+  * Donor Name - Name of the donor
+  * Cash? - Mode of donaiton
+  * Cheque No - Cheque number, in case donation is received by cheque
+  * Cheque Date - Cheque date, in case donation is received by cheque
+  * Bank - Bank, in case donation is received by cheque
+  * Bank Branch / Card Type - Bank Branch in case the donation is received by cheque or Card Type if the donation is received by card
+  * Address - Address of the donor
+  * Contact Number - Contact Number of the donor
+  * Email Id - Email Id of the donor
+  * IT PAN - PAN number of the donor
+  * Comment - Comment can be any text
+
+ **Donation Record tab --**    
+_DonationRecord List_ : It shows the Donation Record List, data model for which is as follows    
+  * Scheme - Scheme under which the donation was made
+  * Member - Donor
+  * Amount - Donation amount
+  * Mode - Can be Cash, Cheque, DemandDraft, Card, DebitCard, Kind, ECS, NEFT, Transfer, RTGS, ONLINE, AgainstDonation, RTGS
+  * Donation Date - Date on which the donation was made
+  * Comments - Comments entered 
+  * Payment Details - 
+  * Transaction - 
+  * Center - Center for which donation was made
+  * ReceiptReceivedStatus - 
+  * Creator - Creator of the donation record
+  * RBNO - Receipt book number of the receipt issued
+  * RNO - Receipt number of the receipt issued
+  * LinkedDonation - Donation which is linked to the donation record
+
+_DonationRecord Create_ : It shows the Donation Record Create form, data model for which is same as Donation Entry form
+
+ **Receipt Book tab --**    
+_ReceiptBookIssued List_ : It shows the Donation Record List, data model for which is as follows    
+  * Batch Id - Batch Id of the receipt book if it is created in a batch
+  * Id - ID of the receipt book
+  * Receipt Book - Receipt Book
+  * Issued to - Devotee to whom the receipt book is issued
+  * Councellor - Councellor of the devotee to whom the receipt book is issued
+  * Issue Date - Date on which the receipt book was issued
+  * Return Date - Date on which the receipt book was returned
+  * Status - Status of the receipt book 
+  * Cash - 
+  * Cheque - 
+  * Comments - 
+
+_Issue ReceiptBook form_ : It shows the Issue ReceiptBook form, data model for which is as follows
+  * Receipt Book(s) - Receipt Book to be issued
+  * Issued To - Devotee to whom the receipt book is being issued
+  * Councellor - Councellor of the devotee to whom the receipt book is being issued
+  * Issue Date - Date on which the receipt book is being issued
+  * Comments - Can be any text
+
+_Receipt Book Issued Status grid_ : It shows the Receipt Book Issued Status grid, data model for which is as follows    
+  * BookSeries - Receipt book series
+  * BookNo - Receipt Book number
+  * IssuedTo - Devotee to whom the receipt book is issued
+  * NumDonations - Number of donations collected through the receipt book (number of receipts issued)
+  * DonationAmount - Totla amount of donation collected through the receipt book
+  * BookStatus - Can be one of 'Submitted', 'Filled', 'Partly Filled', 'Blank', 'Lost', 'Damaged', 'Faulty', 'Hold'.   
+   
+_ReceiptBook List grid_ : It shows the Receipt Book List grid, data model for which is as follows    
+  * Id - Receipt book id
+  * Category - Receipt book category
+  * Book Series - Receipt book series
+  * Book Serial Number - Receipt book serial number
+  * Status - Status of the Receipt book. Can be one of 'Submitted', 'Filled', 'Partly Filled', 'Blank', 'Lost', 'Damaged', 'Faulty', 'Hold'.   
+  * Comments - Can be any text
+
+_Create ReceiptBook form_: To create receipt books in bulk starting from the 'Book Serial Number' to 'Last Book Serial Number'. Data model is as follows:
+  * Category - Receipt book category. For ex., 'PatronCare'.
+  * Book Series - Receipt book series. For ex., 'A'.
+  * Book Serial Number - Receipt book serial number. For ex., 1.
+  * Starting Receipt Number - Starting Receipt Number for the receipt book. For ex., 1.
+  * Num Pages - Number of receipts in the receipt book. For ex., 25.
+  * Last Book Serial Number - Serial Number of the last receipt book. For ex., 10.
+  * Status - Can be one of 'Blank' or 'Hold'.
+  * Comments - Can be any text.
+  
+ **Life Patron Card tab --**    
+_LifePatronCard List_ : It shows the _LifePatronCard List, data model for which is as follows:    
+  * Life Patron Card Id - Life Patron Card Id (as in database)
+  * Life Patron Card Number - Allocated number for life patron card by the authority
+  * Life Patron - Name of life patron
+  * Patron Care Dept Collector - Patron Care Collector for the life patron
+  * NVCC Representative - Point of contact in NVCC for the life patron
+  * Card Status - Status of the card in the workflow after new life patron card is created. Can be one of 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived', 'Card Delivered'.   
+ 
+_Edit LifePatronCard_ : 
+* Life Patron Card Number - Life Patron Card Number to be allocated by the authorised inidivdual
+* Life Patron - The Life Patron on whose name card is to be issued
+* Use This Name? - To be checked if the displayed life patron is to be used. Else uncheck the check box and provide the life patron in the text box.
+* Name on Card - The name that would appear on the life patron card.
+* Patron Care Collector - Patron Care Collector for the life patron
+* Use This Name? - To be checked if the displayed patron care collector is to be used. Else uncheck the check box and provide the patron care collector in the text box.
+  * NVCC Representative - Point of contact in NVCC for the life patron
+* Use This Name? - To be checked if the displayed NVCC Representative is to be used. Else uncheck the check box and provide the NVCC Representative in the text box.
+* Date Form Submission Patron Care Dept To NVCC - Date of Form Submission Patron Care Dept To NVCC
+* Date Form Sent To Juhu - Date on which Form is Sent To Juhu
+* Date Card Arrival - Date of Card Arrival
+* Date Card Delivery - Date of Card Delivery
+* Duplicate - To be checked if the card is a duplicate one (in case the original card was misplaced / damaged, duplicate card is provided)
+* Card Status - Status of the card. Can be one of: 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived' or 'Card Delivered'.   
+    [Top&uarr;](#topics-covered)   
+***
