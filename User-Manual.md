@@ -4,6 +4,7 @@ To receive Laxmi
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Roles and Rights](#roles-and-rights)
+Following are the commonly used roles in the Donation module: 
 ### Donation Admin
 Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books
 ### Donation Manager
@@ -17,13 +18,22 @@ Pending DQ, Create Individual, Merge Individuals
 ### Receiver
 Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing
 ### FundsReceiver
-(Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)
+Accepts the Laxmi and cheques from seva office, Accept/Reject EDTR, hands over the Laxmi and cheques to Funds Depositor
 ### FundsDepositor
-(Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
+Deposits Laxmi and cheques to the bank, Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
+## [Assigning Individuals to Roles](#assigning-individuals-to-roles)
+1. Login as system admin.
+2. Go to Individual -> Create and create an individual to be assigned to the role.
+3. Go to Role and in the Role List, select the role.
+4. Click on the AssignIndividual button at the bottom of the gridlist.
+5. Enter the details and click the Assign button.
+The role will be assigned to the individual and login id will be provided if relevant.
 ## [Receipt Book Management](#receipt-book-management)
-### [Creation](#creation)
+Donors are given receipts against the donations made. Receipt books are created in the system.
+### [Creation](#creation)   
+For creating receipt books in the system:
 1. Login as Donation Admin
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu. 'ReceiptBook List' page will be displayed.
 3. Click on the 'New ReceiptBook Bulk' button on the menu bar. Enter the details (for ex., Category = 'PatronCare', Book Series = 'A', Book Serial Number = 1, Starting Receipt Number = 1, Num Pages = 25, Last Book Serial Number = 10, Status = 'Blank') and click on Create button.
@@ -31,24 +41,42 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
     [Top&uarr;](#topics-covered)   
 
 ### [Issue](#issue)   
+Receipt books can be issued to collectors who collect donations from donors. Entry has to be made in the system while issuing receipt books to collectors.   
+In case if the donor gives donation directly in the seva office, the collector for the donation is automatically set as 'Default Collector'.
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the 'Issue ReceiptBook' link on the navigation bar.   
 3. On the 'Issue ReceiptBook' page, enter the details and click on 'Issue'.   
+Two copies of acknowledgement are taken - one for the issuer and the other for the collector with the signatures of both the issuer and the collector.
     [Top&uarr;](#topics-covered)   
 
-### [Return](#return)
+### [Returning a Receipt Book](#returning-a-receipt-book)
+When a collector comes with the collection to the seva office and wants to return the receipt book, the receiver clicks on the QuickReturn button, enters details and clicks on the Return button.   
+The receiptBookIssued status becomes SUBMITTED.   
+In case there is no collection then the receiptBook status becomes BLANK. The receipt book can be re issued to another collector. If there is some collection then the receiptBook status becomes RETURNED.   
+Two copies of the acknowledgement are printed out of which one is signed and given to the collector and signature of the collector is taken on the other and kept in the seva office.    
+The donations are entered on the Bulk Donation page. The AutoReturn check box is checked.   
+   
+If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
+
+There are two ways by which entry for return of receipt books can be made in the system:
+
+#### 1. [Return](#return)
+Entry has to be made in the system when a collector returns receipt book with the donation collected.
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the Receipt Book name which is to be returned in the grid.
 3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.   
+Two copies of acknowledgement are taken - one for the issuer and the other for the collector with the signatures of both the issuer and the collector.
     [Top&uarr;](#topics-covered)   
 
-### [QuickReturn](#quickreturn)   
+#### 2. [QuickReturn](#quickreturn)   
+More commonly used for returning receipt books than Return. Entry for return of multiple receipt books can be made using this functionality.
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the QuickReturn link in the navigation bar.
 3. On the 'Return Receipt Book' dialog, enter the details and click Return.   
     [Top&uarr;](#topics-covered)   
 
 ### [Data Entry](#data-entry)
+To enter the donations collected in the system:
 1. Login as a receiver. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves).   
 Donation entries can be made either one by one or in bulk.   
 **A. Donation Entry one at a time:**
@@ -61,16 +89,7 @@ Donation entries can be made either one by one or in bulk.
 4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.
 5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.   
     [Top&uarr;](#topics-covered)   
-## [Returning a Receipt Book](#returning-a-receipt-book)
-When a collector comes with the collection to the seva office and wants to return the receipt book, the receiver clicks on the QuickReturn button, enters details and clicks on the Return button.   
-The receiptBookIssued status becomes SUBMITTED.   
-In case there is no collection then the receiptBook status becomes BLANK. The receipt book can be re issued to another collector. If there is some collection then the receiptBook status becomes RETURNED.   
-Two copies of the acknowledgement are printed out of which one is signed and given to the collector and signature of the collector is taken on the other and kept in the seva office.    
-The donations are entered on the Bulk Donation page. The AutoReturn check box is checked.   
-   
-If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
-    [Top&uarr;](#topics-covered)   
-***
+
 ## [Accepting Donations](#accepting-donations)
 ### Donations can be accepted in seven ways:
 ### [A. By walk-in donor](#a-by-walk-in-donor)
