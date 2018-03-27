@@ -1,4 +1,32 @@
 # Donation Module
+#### [Top](#top)ics covered
+[Purpose](#purpose)   
+[Roles and Rights](#roles-and-rights)   
+[Assigning Individuals to Roles](#assigning-individuals-to-roles)   
+[Accepting Donations](#accepting-donations)   
+--[A. By walk-in donor](#a-by-walk-in-donor)   
+--[B. Collected by collector](#b-collected-by-collector)    
+--[C. Online Donation](#c-online-donation)   
+--[D. Through Bank Transfer](#d-through-bank-transfer)   
+--[E. By Donation Executive or Patron Care](#e-by-donation-executive-or-patron-care)   
+----[Donation Record Entry by Donation Executive or Patron Care](#donation-record-entry-by-donation-executive-or-patron-care)   
+----[Creating Donation Receipt by Donation Admin](#creating-donation-receipt-by-donation-admin)   
+------[Linking the Donor](#linking-the-donor)   
+------[Matching the Donor](#matching-the-donor)   
+--[F. ECS Donations](#f-ecs-donations)   
+----[Creating user and assigning role](#creating-user-and-assigning-role)   
+----[Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor)   
+----[Uploading ECS Donations](#uploading-ecs-donations)   
+--[G. Hundi Collection](#g-hundi-collection)   
+[Receipt Book Management](#receipt-book-management)   
+--[Creation](#creation)   
+--[Issue](#issue)   
+--[Returning a Receipt Book](#returning-a-receipt-book)   
+---[Return](#return)   
+---[QuickReturn](#quickreturn)   
+--[Data Entry](#data-entry)     
+[Data Model](#data-model)   
+***
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
