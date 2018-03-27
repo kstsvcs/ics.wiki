@@ -104,7 +104,18 @@ There may be multiple individuals present in the system with the same name. Also
 6. Accept the donation from the donor.   
 7. Enter the donation details and create donation.   
 8. Give receipt to the donor.   
-    [Top&uarr;](#topics-covered)   
+## [Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)
+80G receipt is not issued for cash donations.   
+It is issued for cheque / card / RTGS / online transfer donations which are above Rs. 1000.   
+There are two types of stationary in the seva office. One is for printing the 80G receipt and another for non-80G receipt.   
+
+   
+**For printing the donation receipt:**    
+1. Open the donation for which receipt is to be printed by clicking on the donation id on the Donation List or Gridlist page.
+2. For printing 80G receipt, insert the stationary for 80G receipt in the printer and click on the PrintReceipt button.
+3. For printing non-80G receipt, insert the stationary for non-80G receipt in the printer and click on the PrintReceipt button.
+4. In case a donor misplaces 80G receipt and wants it again, insert the stationary for non-80G receipt in the printer and click on the RePrintTaxReceipt button.   
+    [Top&uarr;](#topics-covered)    
 ### [B. Collected by collector](#b-collected-by-collector)    
 Receipt books are issued to collectors who collect donations for the temple. Devotees who collect donations are assigned the role 'Collector'. After collecting donations, the receipt books along with donations are handed over by the collector to the receiver who makes the data entry. (In case of patron care collectors, the data entry may be done by the patron care devotees themselves). Dummy donations are created in **donation_record** table by users with role 'Donation Executive' and ics role 'ROLE_DONATION_EXECUTIVE' or users with role 'PatronCare' and ics role 'ROLE_PATRONCARE'. In case the PatronCare devotee is making a donation record entry, receipt book number and receipt number are mandatory fields. The receipt book can be generated through icsadmin user through ReceiptBook under 'ADVANCED' tab. _Receipt is created for the donation record by the user with role ROLE_NVCC_ADMIN after which this dummy donation becomes visible to the user with role 'DonationManager' and icsRole 'ROLE_BACKOFFICE'._ who matches the  donor name and the donation is shifted from the **donation_record** to the **donation** table.   
 **Why Dummy Donations?**   
@@ -188,19 +199,7 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
 If in the donation collected by collector, the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)
-80G receipt is not issued for cash donations.   
-It is issued for cheque / card / RTGS / online transfer donations which are above Rs. 1000.   
-There are two types of stationary in the seva office. One is for printing the 80G receipt and another for non-80G receipt.   
 
-   
-**For printing the donation receipt:**    
-1. Open the donation for which receipt is to be printed by clicking on the donation id on the Donation List or Gridlist page.
-2. For printing 80G receipt, insert the stationary for 80G receipt in the printer and click on the PrintReceipt button.
-3. For printing non-80G receipt, insert the stationary for non-80G receipt in the printer and click on the PrintReceipt button.
-4. In case a donor misplaces 80G receipt and wants it again, insert the stationary for non-80G receipt in the printer and click on the RePrintTaxReceipt button.   
-    [Top&uarr;](#topics-covered)   
-***
 ## [Reports](#reports)
 Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.
 1. Go to Reports tab.
