@@ -1,5 +1,5 @@
-# Donation Module
 #### [Top](#top)ics covered
+**Donation Module**
 [Purpose](#purpose)   
 [Roles and Rights](#roles-and-rights)   
 [Assigning Individuals to Roles](#assigning-individuals-to-roles)   
@@ -26,7 +26,9 @@
 ---[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
 [Data Model](#data-model)   
+**Course Management Module**
 ***
+# Donation Module
 ## [Purpose](#purpose) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
@@ -405,5 +407,14 @@ _Edit LifePatronCard_ :
 * Date Card Delivery - Date of Card Delivery
 * Duplicate - To be checked if the card is a duplicate one (in case the original card was misplaced / damaged, duplicate card is provided)
 * Card Status - Status of the card. Can be one of: 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived' or 'Card Delivered'.   
+    [Top&uarr;](#topics-covered)   
+***
+# Course Management Module
+## Purpose
+To manage courses and related activities
+## Roles and Rights
+### Course Admin
+CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual
+
     [Top&uarr;](#topics-covered)   
 ***
