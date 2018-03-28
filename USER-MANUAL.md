@@ -53,7 +53,7 @@ Deposits Laxmi and cheques to the bank, Enters acknowlegdment number given by th
 ***
 ## [Assigning Individuals to Roles](#assigning-individuals-to-roles)
 1. Login as system admin.
-2. Go to Individual -> Create and create an individual to be assigned to the role.
+2. Go to Individual -> Create an individual to be assigned to the role.
 3. Go to Role and in the Role List, select the role.
 4. Click on the AssignIndividual button at the bottom of the gridlist.
 5. Enter the details and click the Assign button.
