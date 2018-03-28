@@ -183,7 +183,7 @@ In case if the donor gives donation directly in the seva office, the collector f
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the 'Issue ReceiptBook' link on the navigation bar.   
 3. On the 'Issue ReceiptBook' page, enter the details and click on 'Issue'.   
-Two copies of acknowledgement are taken - one for the issuer and the other for the collector with the signatures of both the issuer and the collector.
+Two copies of acknowledgement are taken - one for the issuer and the other for the collector with the signatures of both the issuer and the collector.   
     [Top&uarr;](#topics-covered)   
 
 ### [Returning a Receipt Book](#returning-a-receipt-book)
@@ -202,7 +202,7 @@ Entry has to be made in the system when a collector returns receipt book with th
 1. Login as Donation Admin   
 2. Click on 'Receipt Book' tab, then click on the Receipt Book name which is to be returned in the grid.
 3. On the 'Return ReceiptBookIssued' page, change the status to appropriate value, enter the other details and click Update.   
-Two copies of acknowledgement are taken - one for the issuer and the other for the collector with the signatures of both the issuer and the collector.
+Two copies of acknowledgement are taken - one for the issuer and the other for the collector with the signatures of both the issuer and the collector.   
     [Top&uarr;](#topics-covered)   
 
 #### 2. [QuickReturn](#quickreturn)   
