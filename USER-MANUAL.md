@@ -414,7 +414,6 @@ _Edit LifePatronCard_ :
 To manage courses and related activities
 ## Roles and Rights
 ### Course Admin
-CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual
-
+CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual   
     [Top&uarr;](#topics-covered)   
 ***
