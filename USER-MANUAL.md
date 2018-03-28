@@ -46,9 +46,9 @@ Pending DQ, Create Individual, Merge Individuals
 ### Receiver
 Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing
 ### FundsReceiver
-Accepts the Laxmi and cheques from seva office, Accept/Reject EDTR, hands over the Laxmi and cheques to Funds Depositor
+Applicable when the Accounts module is configured. FundsReceiver accepts the Laxmi and cheques from seva office, Accept/Reject EDTR, hands over the Laxmi and cheques to Funds Depositor
 ### FundsDepositor
-Deposits Laxmi and cheques to the bank, Enters acknowlegdment number given by the bank in the system   
+Applicable when the Accounts module is configured. FundsDepositor deposits Laxmi and cheques to the bank, Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Assigning Individuals to Roles](#assigning-individuals-to-roles)
