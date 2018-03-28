@@ -168,7 +168,7 @@ If in the donation collected by collector, the donor information is insufficient
     [Top&uarr;](#topics-covered)   
 ***
 ## [Receipt Book Management](#receipt-book-management)
-Donors are given receipts against the donations made. Receipt books are created in the system.
+Receipt books are required when the Laxmi is collected by collectors outside the seva office. Donors are given receipts against the donations made. Receipt books are created in the system.
 ### [Creation](#creation)   
 For creating receipt books in the system:
 1. Login as Donation Admin
