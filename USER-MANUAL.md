@@ -1,5 +1,5 @@
 #### [Top](#top)ics covered
-**Donation Module**
+**Donation Module**   
 [Purpose](#purpose)   
 [Roles and Rights](#roles-and-rights)   
 [Assigning Individuals to Roles](#assigning-individuals-to-roles)   
@@ -26,7 +26,7 @@
 ---[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
 [Data Model](#data-model)   
-**Course Management Module**
+**Course Management Module**   
 ***
 # Donation Module
 ## [Purpose](#purpose) 
