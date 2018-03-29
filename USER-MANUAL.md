@@ -401,7 +401,7 @@ _Edit LifePatronCard_ :
 * Name on Card - The name that would appear on the life patron card.
 * Patron Care Collector - Patron Care Collector for the life patron
 * Use This Name? - To be checked if the displayed patron care collector is to be used. Else uncheck the check box and provide the patron care collector in the text box.
-  * NVCC Representative - Point of contact in NVCC for the life patron
+* NVCC Representative - Point of contact in NVCC for the life patron
 * Use This Name? - To be checked if the displayed NVCC Representative is to be used. Else uncheck the check box and provide the NVCC Representative in the text box.
 * Date Form Submission Patron Care Dept To NVCC - Date of Form Submission Patron Care Dept To NVCC
 * Date Form Sent To Juhu - Date on which Form is Sent To Juhu
@@ -439,7 +439,7 @@ MasterCourse is the main course under which a course is defined. For ex., IDC ca
 ***
 
 ## Adding Individuals for the Course
-Individuals can be added in 4 ways:
+Individuals can be added in 4 ways:   
 **Adding record using the + button on the grid**   
 1. Select the Course in the Course List grid.
 2. Click on the + button at the bottom of the grid.
