@@ -459,6 +459,11 @@ Individuals can be added in 4 ways:
 1. Select the Course in the Course List grid.
 2. Click on the ByIndividual button at the bottom of the grid.
 3. Enter individual name in the text box on the dialog and click submit.   
-
+    [Top&uarr;](#topics-covered)   
+***
+## Making Payment for the Course
+1. Select the course in the course list grid
+2. Select the individuals in the individuals for course list grid and click the Pay button at the bottom of the grid.
+3. Enter the details on the Payment Reference dialog and click the Submit button.   
     [Top&uarr;](#topics-covered)   
 ***
