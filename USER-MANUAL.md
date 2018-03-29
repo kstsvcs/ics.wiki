@@ -420,21 +420,45 @@ CRUD operations on Master Course, Course, Instructor, Content, Assessment, Indiv
     [Top&uarr;](#topics-covered)   
 ***
 ## About the Course Management Module
-MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course. 
+MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
     [Top&uarr;](#topics-covered)   
 ***
 ## Creating a MasterCourse
 1. Login with the role Course Admin.
 2. Click on the MasterCourse link on the Course page.
 3. Click on the + button at the bottom of the Master Course List grid.
-4. Enter the details on the Add Record dialog and click Submit.
+4. Enter the details on the Add Record dialog and click Submit.    
+    [Top&uarr;](#topics-covered)   
+***
 
 ## Creating a Course
 1. Login with the role Course Admin.
 2. Click on the + button at the bottom of the Course List grid.
-3. Enter the details on the Add Record dialog and click Submit.
+3. Enter the details on the Add Record dialog and click Submit.    
+    [Top&uarr;](#topics-covered)   
+***
 
 ## Adding Individuals for the Course
 Individuals can be added in 4 ways:
-
+**Adding record using the + button on the grid**   
 1. Select the Course in the Course List grid.
+2. Click on the + button at the bottom of the grid.
+3. Enter the details on the dialog and click submit.
+   
+**By ics id**   
+1. Select the Course in the Course List grid.
+2. Click on the ByIcsid button at the bottom of the grid.
+3. Enter comma separated ics ids in the text area on the dialog and click submit.
+   
+**By Role**   
+1. Select the Course in the Course List grid.
+2. Click on the ByRole button at the bottom of the grid.
+3. Select the role(s) from the Role(s) list on the dialog and click submit.
+   
+**By Individual**   
+1. Select the Course in the Course List grid.
+2. Click on the ByIndividual button at the bottom of the grid.
+3. Enter individual name in the text box on the dialog and click submit.   
+
+    [Top&uarr;](#topics-covered)   
+***
