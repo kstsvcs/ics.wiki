@@ -1,4 +1,5 @@
 #### [Top](#top)ics covered
+   
 **Donation Module**   
 [Purpose](#purpose)   
 [Roles and Rights](#roles-and-rights)   
@@ -26,6 +27,7 @@
 ---[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
 [Data Model](#data-model)   
+   
 **Course Management Module**   
 ***
 # Donation Module
@@ -417,3 +419,22 @@ To manage courses and related activities
 CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual   
     [Top&uarr;](#topics-covered)   
 ***
+## About the Course Management Module
+MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course. 
+    [Top&uarr;](#topics-covered)   
+***
+## Creating a MasterCourse
+1. Login with the role Course Admin.
+2. Click on the MasterCourse link on the Course page.
+3. Click on the + button at the bottom of the Master Course List grid.
+4. Enter the details on the Add Record dialog and click Submit.
+
+## Creating a Course
+1. Login with the role Course Admin.
+2. Click on the + button at the bottom of the Course List grid.
+3. Enter the details on the Add Record dialog and click Submit.
+
+## Adding Individuals for the Course
+Individuals can be added in 4 ways:
+
+1. Select the Course in the Course List grid.
