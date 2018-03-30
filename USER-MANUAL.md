@@ -448,7 +448,7 @@ MasterCourse is the main course under which a course is defined. For ex., IDC ca
 ***
 
 ## Adding Individuals for the Course
-Individuals can be added in 4 ways:   
+Individuals can be added in 5 ways:   
 **Adding record using the + button on the grid**   
 1. Select the Course in the Course List grid.
 2. Click on the + button at the bottom of the grid.
@@ -468,11 +468,21 @@ Individuals can be added in 4 ways:
 1. Select the Course in the Course List grid.
 2. Click on the ByIndividual button at the bottom of the grid.
 3. Enter individual name in the text box on the dialog and click submit.   
+   
+**Bulk Upload**
+1. Click on the Choose File button for 'Bulk Upload IndividualCourse'.
+2. Select the file and click on the Open button on the dialog.
+3. Click the UploadIndCourse button.   
     [Top&uarr;](#topics-covered)   
 ***
 ## Making Payment for the Course
 1. Select the course in the course list grid
 2. Select the individuals in the individuals for course list grid and click the Pay button at the bottom of the grid.
 3. Enter the details on the Payment Reference dialog and click the Submit button.   
+    [Top&uarr;](#topics-covered)   
+***
+## Exporting Individuals
+1. Select the course in the course list grid
+2. Select the individuals in the individuals for course list grid and click the Export button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
