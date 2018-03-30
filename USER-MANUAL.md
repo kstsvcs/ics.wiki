@@ -253,7 +253,7 @@ Login with a user with role AccountsAdmin -> Expense Management tab -> Configura
     
 ***   
 ## [Data Model](#data-model)
- **[Individual](#individual) tab --** It shows Individual list table,data model of this table as follows   
+ [Individual](#individual) tab -- It shows Individual list table,data model of this table as follows   
  _Individual List table ::_
   * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
   * Legal Name -(String) Individual's real Name.
