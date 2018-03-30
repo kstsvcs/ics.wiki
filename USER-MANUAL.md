@@ -323,7 +323,7 @@ _Bulk Donation form_ : It shows the Bulk Donation Entry form, data model for whi
   * Contact Number - Contact Number of the donor
   * Email Id - Email Id of the donor
   * IT PAN - PAN number of the donor
-  * Comment - Comment can be any text
+  * Comment - Comment can be any text   
     [Top&uarr;](#topics-covered)   
    
  **[Donation Record](#donation-record) tab --**    
@@ -343,7 +343,7 @@ _DonationRecord List_ : It shows the Donation Record List, data model for which 
   * RNO - Receipt number of the receipt issued
   * LinkedDonation - Donation which is linked to the donation record
 
-_DonationRecord Create_ : It shows the Donation Record Create form, data model for which is same as Donation Entry form
+_DonationRecord Create_ : It shows the Donation Record Create form, data model for which is same as Donation Entry form   
     [Top&uarr;](#topics-covered)   
    
  **[Receipt Book](#receipt-book) tab --**    
@@ -391,7 +391,7 @@ _Create ReceiptBook form_: To create receipt books in bulk starting from the 'Bo
   * Num Pages - Number of receipts in the receipt book. For ex., 25.
   * Last Book Serial Number - Serial Number of the last receipt book. For ex., 10.
   * Status - Can be one of 'Blank' or 'Hold'.
-  * Comments - Can be any text.
+  * Comments - Can be any text.   
     [Top&uarr;](#topics-covered)   
      
  **[Life Patron Card](#life-patron-card) tab --**    
