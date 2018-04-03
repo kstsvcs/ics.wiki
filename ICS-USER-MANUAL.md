@@ -27,14 +27,9 @@
 ---[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
 [Data Model](#data-model)   
---[Individual](#individual)   
---[Donation](#donation)   
---[Donation Record](#donation-record)    
---[Receipt Book](#receipt-book)   
---[Life Patron Card](#life-patron-card)   
+**ECS Donations**
+[ECS Donations](#ecs-donations)
    
-**Course Management Module**   
-***
 # Individual Module
 ## Purpose
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
@@ -185,7 +180,7 @@ The concerned person keeps downloading the bank statements periodically to check
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
-### [E. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)
+### [E. By Donation Executive or Patron Care](#e-by-donation-executive-patron-care)
 **Donation executive** is the person in every department (for ex., Kitchen, Jivadaya etc.) who is responsible for collecting donations given for that particular department. S/he can collect donations for only her/his department.   
 **Patron Care** person is a person who cultivates people into devotion. People may give her/him donations. It is necessary that a person is approached by only one person from ISKCON for donations and not pestered by many devotees. Patron care person is the contact point of the people whom s/he is cultivating.   
 Every department has a cost center to maintain budget/expense related transactions. There are schemes under which donations are accepted for each department. For example, there may be a scheme in the Jivadaya department under which there is a discount on the Bhagavad Gita during book distribution marathon.      
@@ -212,7 +207,7 @@ When the donation executive / patron care person receives a donation, he follows
 1. Click on the MatchDonor button on the 'Show Donation' page.
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
     [Top&uarr;](#topics-covered)   
-### [F. ECS Donations](#e-ecs-donations)
+### [F. ECS Donations](#f-ecs-donations)
 Donations can be given via ecs by the donors. Accepting ecs donations is done by the following process:
 #### [Creating user and assigning role](#creating-user-and-assigning-role)
 1. Login as icsadmin.   
@@ -231,7 +226,7 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
 2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
 3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
-### [G. Hundi Collection](#f-hundi-collection)
+### [G. Hundi Collection](#g-hundi-collection)
 If in the donation collected by collector, the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
     [Top&uarr;](#topics-covered)   
 ***
@@ -312,7 +307,7 @@ Login with a user with role AccountsAdmin -> Expense Management tab -> Configura
     
 ***   
 ## [Data Model](#data-model)
-**[Individual](#individual) tab --** It shows Individual list table,data model of this table as follows   
+**Individual tab --** It shows Individual list table,data model of this table as follows   
  _Individual List table ::_
   * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
   * Legal Name -(String) Individual's real Name.
@@ -327,7 +322,7 @@ Login with a user with role AccountsAdmin -> Expense Management tab -> Configura
   * Category - to be removed   
     [Top&uarr;](#topics-covered)   
    
- **[Donation](#donation) tab --**    
+ **Donation tab --**    
 _Donation Entry form_ : It shows the Donation Entry form, data model for which is as follows    
   * Donor's IcsId - Ics Id of the donor.
   * Donor Name - Donor's Name.
@@ -385,7 +380,7 @@ _Bulk Donation form_ : It shows the Bulk Donation Entry form, data model for whi
   * Comment - Comment can be any text   
     [Top&uarr;](#topics-covered)   
    
- **[Donation Record](#donation-record) tab --**    
+ **Donation Record tab --**    
 _DonationRecord List_ : It shows the Donation Record List, data model for which is as follows    
   * Scheme - Scheme under which the donation was made
   * Member - Donor
@@ -405,7 +400,7 @@ _DonationRecord List_ : It shows the Donation Record List, data model for which 
 _DonationRecord Create_ : It shows the Donation Record Create form, data model for which is same as Donation Entry form   
     [Top&uarr;](#topics-covered)   
    
- **[Receipt Book](#receipt-book) tab --**    
+ **Receipt Book tab --**    
 _ReceiptBookIssued List_ : It shows the Donation Record List, data model for which is as follows    
   * Batch Id - Batch Id of the receipt book if it is created in a batch
   * Id - ID of the receipt book
@@ -453,7 +448,7 @@ _Create ReceiptBook form_: To create receipt books in bulk starting from the 'Bo
   * Comments - Can be any text.   
     [Top&uarr;](#topics-covered)   
      
- **[Life Patron Card](#life-patron-card) tab --**    
+ **Life Patron Card tab --**    
 _LifePatronCard List_ : It shows the _LifePatronCard List, data model for which is as follows:    
   * Life Patron Card Id - Life Patron Card Id (as in database)
   * Life Patron Card Number - Allocated number for life patron card by the authority
@@ -479,69 +474,5 @@ _Edit LifePatronCard_ :
 * Card Status - Status of the card. Can be one of: 'Form Submitted by Patron Care Dept To NVCC', 'Form Sent To Juhu', 'Card Arrived' or 'Card Delivered'.   
     [Top&uarr;](#topics-covered)   
 ***
-# Course Management Module
-## Purpose
-To manage courses and related activities
-## Roles and Rights
-### Course Admin
-CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual   
-    [Top&uarr;](#topics-covered)   
-***
-## About the Course Management Module
-MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
-    [Top&uarr;](#topics-covered)   
-***
-## Creating a MasterCourse
-1. Login with the role Course Admin.
-2. Click on the MasterCourse link on the Course page.
-3. Click on the + button at the bottom of the Master Course List grid.
-4. Enter the details on the Add Record dialog and click Submit.    
-    [Top&uarr;](#topics-covered)   
-***
-
-## Creating a Course
-1. Login with the role Course Admin.
-2. Click on the + button at the bottom of the Course List grid.
-3. Enter the details on the Add Record dialog and click Submit.    
-    [Top&uarr;](#topics-covered)   
-***
-
-## Adding Individuals for the Course
-Individuals can be added in 5 ways:   
-**Adding record using the + button on the grid**   
-1. Select the Course in the Course List grid.
-2. Click on the + button at the bottom of the grid.
-3. Enter the details on the dialog and click submit.
-   
-**By ics id**   
-1. Select the Course in the Course List grid.
-2. Click on the ByIcsid button at the bottom of the grid.
-3. Enter comma separated ics ids in the text area on the dialog and click submit.
-   
-**By Role**   
-1. Select the Course in the Course List grid.
-2. Click on the ByRole button at the bottom of the grid.
-3. Select the role(s) from the Role(s) list on the dialog and click submit.
-   
-**By Individual**   
-1. Select the Course in the Course List grid.
-2. Click on the ByIndividual button at the bottom of the grid.
-3. Enter individual name in the text box on the dialog and click submit.   
-   
-**Bulk Upload**
-1. Click on the Choose File button for 'Bulk Upload IndividualCourse'.
-2. Select the file and click on the Open button on the dialog.
-3. Click the UploadIndCourse button.   
-    [Top&uarr;](#topics-covered)   
-***
-## Making Payment for the Course
-1. Select the course in the course list grid
-2. Select the individuals in the individuals for course list grid and click the Pay button at the bottom of the grid.
-3. Enter the details on the Payment Reference dialog and click the Submit button.   
-    [Top&uarr;](#topics-covered)   
-***
-## Exporting Individuals
-1. Select the course in the course list grid
-2. Select the individuals in the individuals for course list grid and click the Export button at the bottom of the grid.   
-    [Top&uarr;](#topics-covered)   
-***
+# [ECS Donations](#ecs-donations)
+See the section [F. ECS Donations](#f-ecs-donations).
