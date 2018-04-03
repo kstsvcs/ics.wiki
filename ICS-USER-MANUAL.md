@@ -1,7 +1,13 @@
 #### [Top](#top)ics covered
 **Individual Management**   
-**Donation Module**   
-[Purpose](#purpose)   
+[Purpose of Individual Module](#purpose-of-individual-module)   
+[Creating Individual and Assigning IndividualAdmin Role](#creating-individual-and-assigning-individualAdmin-role)   
+[Creating Individuals by IndividualAdmin](#creating-individuals-by-individualAdmin)   
+[Updating Individuals](#updating-individuals)   
+[Merging Individuals](#merging-individuals)   
+   
+**Donation Management**   
+[Purpose of Donation Module](#purpose-of-donation-module)   
 [Roles and Rights](#roles-and-rights)   
 [Assigning Individuals to Roles](#assigning-individuals-to-roles)   
 [Accepting Donations](#accepting-donations)   
@@ -27,29 +33,26 @@
 ---[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
 [Data Model](#data-model)   
-**ECS Donations**
-[ECS Donations](#ecs-donations)
+   
+**ECS Donations**   
+[ECS Donations](#ecs-donations)   
    
 # Individual Module
-## Purpose
+## [Purpose of Individual Module](#purpose-of-individual-module)
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
-## Creating Individual 
+## [Creating Individual and Assigning IndividualAdmin Role](#creating-individual-and-assigning-individualAdmin-role)
 1. Login as System Admin.
 2. Go to Individual tab and click Create
 3. Enter the data and click the Create button.   
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-***
-## Assigning IndividualAdmin role to Individual
-1. Login as System Admin
-2. Go to Role tab
-3. Select the IndividualAdmin role from the Role List and click the AssignIndividual button at the bottom of the grid.
-4. On the 'Add Role to Individual' dialog opened, enter the data and click the Assign button.
+4. Go to Role tab
+5. Select the IndividualAdmin role from the Role List and click the AssignIndividual button at the bottom of the grid.
+6. On the 'Add Role to Individual' dialog opened, enter the Individual created above in the Indivvidual field and click the Assign button.
 The role IndividualAdmin and a login id will be assigned to the Individual entered. The further operations on Individuals can be done by logging in with this id.   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
-## Creating Individuals
+## [Creating Individuals by IndividualAdmin](#creating-individuals-by-individualAdmin)
 ### By uploading csv file
 1. Login with the role IndividualAdmin
 2. Go to Individual tab
@@ -63,7 +66,7 @@ The role IndividualAdmin and a login id will be assigned to the Individual enter
 4. Enter the details on the 'Add Individual' page and click on the create button.   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
-## Updating Individuals
+## [Updating Individuals](#updating-individuals)
 ### Through UI
 1. Login with the role IndividualAdmin
 2. Go to Individual tab
@@ -80,7 +83,7 @@ The role IndividualAdmin and a login id will be assigned to the Individual enter
 The existing individuals will get updated with the data in the csv file.   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
-## Merging Individuals
+## [Merging Individuals](#merging-individuals)
 * Login as user with the role IndividualAdmin.
 * click on the Individual tab to go to the individual/list page.
 * Click on the Merge button at the bottom of the Individual List grid.
@@ -90,7 +93,7 @@ Duplicate individual will be merged with the master individual and the duplicate
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 # Donation Module
-## [Purpose](#purpose) 
+## [Purpose of Donation Module](#purpose-of-donation-module) 
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
