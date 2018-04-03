@@ -8,7 +8,7 @@
 [Merging Individuals](#merging-individuals)   
    
 **Donation Management**   
-[Donation Management](#donation-management)
+[Donation Management](#donation-management)   
 [Purpose of Donation Module](#purpose-of-donation-module)   
 [Roles and Rights](#roles-and-rights)   
 [Assigning Individuals to Roles](#assigning-individuals-to-roles)   
