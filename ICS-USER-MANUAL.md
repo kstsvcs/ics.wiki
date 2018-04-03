@@ -1,5 +1,6 @@
 #### [Top](#top)ics covered
 **Individual Management**   
+[Individual Management](#individual-management)   
 [Purpose of Individual Module](#purpose-of-individual-module)   
 [Creating Individual and Assigning IndividualAdmin Role](#creating-individual-and-assigning-individualadmin-role)   
 [Creating Individuals by IndividualAdmin](#creating-individuals-by-individualAdmin)   
@@ -7,6 +8,7 @@
 [Merging Individuals](#merging-individuals)   
    
 **Donation Management**   
+[Donation Management](#donation-management)
 [Purpose of Donation Module](#purpose-of-donation-module)   
 [Roles and Rights](#roles-and-rights)   
 [Assigning Individuals to Roles](#assigning-individuals-to-roles)   
@@ -37,7 +39,7 @@
 **ECS Donations**   
 [ECS Donations](#ecs-donations)   
    
-# Individual Module
+# [Individual Management](#individual-management)
 ## [Purpose of Individual Module](#purpose-of-individual-module)
 ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
     [Top&uarr;](#topics-covered)   
@@ -92,7 +94,7 @@ The existing individuals will get updated with the data in the csv file.
 Duplicate individual will be merged with the master individual and the duplicate individual will be deleted.   
     [Top&uarr;](#topics-covered)   
 ***
-# Donation Module
+# [Donation Management](#donation-management)
 ## [Purpose of Donation Module](#purpose-of-donation-module) 
 To receive Laxmi   
     [Top&uarr;](#topics-covered)   
