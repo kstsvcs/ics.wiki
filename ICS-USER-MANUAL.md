@@ -37,17 +37,23 @@
 ***
 # Individual Module
 ## Purpose
-ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.
+ICS is a web based system to manage the various workflows involving the Temple, Congregation and Public/WellWisher ; all centered around the individual.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
+***
 ## Creating Individual 
 1. Login as System Admin.
 2. Go to Individual tab and click Create
-3. Enter the data and click the Create button.
+3. Enter the data and click the Create button.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
+***
 ## Assigning IndividualAdmin role to Individual
 1. Login as System Admin
 2. Go to Role tab
 3. Select the IndividualAdmin role from the Role List and click the AssignIndividual button at the bottom of the grid.
 4. On the 'Add Role to Individual' dialog opened, enter the data and click the Assign button.
-The role IndividualAdmin and a login id will be assigned to the Individual entered. The further operations on Individuals can be done by logging in with this id.
+The role IndividualAdmin and a login id will be assigned to the Individual entered. The further operations on Individuals can be done by logging in with this id.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
+***
 ## Creating Individuals
 ### By uploading csv file
 1. Login with the role IndividualAdmin
@@ -59,8 +65,10 @@ The role IndividualAdmin and a login id will be assigned to the Individual enter
 1. Login with the role IndividualAdmin
 2. Go to Individual tab
 3. Click Create button on the navigation bar. 
-4. Enter the details on the 'Add Individual' page and click on the create button.
-## [Update Individuals](#update-individuals)
+4. Enter the details on the 'Add Individual' page and click on the create button.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
+***
+## Updating Individuals
 ### Through UI
 1. Login with the role IndividualAdmin
 2. Go to Individual tab
@@ -74,14 +82,17 @@ The role IndividualAdmin and a login id will be assigned to the Individual enter
 3. Click on the 'Choose File' button in the 'Upload Individual Data for bulk creation' section at the bottom of the page.
 4. Select the csv file with the data according to the given format - Column Sequence(legalName,initiatedName,contact,email,addrline1,addrline2,addrline3,city,state,country,pin,gender(M or F),dob(dd-MM-yyyy),panNo)
 5. Click the Upload button
-The existing individuals will get updated with the data in the csv file.
-## [Merge Individuals](#merge-individuals)
+The existing individuals will get updated with the data in the csv file.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
+***
+## Merging Individuals
 * Login as user with the role IndividualAdmin.
 * click on the Individual tab to go to the individual/list page.
 * Click on the Merge button at the bottom of the Individual List grid.
 * Enter duplicate individual icsid and master individual icsid.
 * Click on merge button.
-Duplicate individual will be merged with the master individual and the duplicate individual will be deleted.
+Duplicate individual will be merged with the master individual and the duplicate individual will be deleted.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 # Donation Module
 ## [Purpose](#purpose) 
