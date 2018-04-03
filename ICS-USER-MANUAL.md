@@ -90,7 +90,7 @@ The existing individuals will get updated with the data in the csv file.
 1. Login with the role IndividualAdmin
 2. Go to Individual tab
 3. Click on the Export button at the bottom of the Individual List grid.
-The zipped csv file will be downloaded with all Individuals
+The zipped csv file will be downloaded with all Individuals   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Merging Individuals](#merging-individuals)
