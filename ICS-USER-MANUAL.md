@@ -5,6 +5,7 @@
 [Creating Individual and Assigning IndividualAdmin Role](#creating-individual-and-assigning-individualadmin-role)   
 [Creating Individuals by IndividualAdmin](#creating-individuals-by-individualAdmin)   
 [Updating Individuals](#updating-individuals)   
+[Exporting Individuals](#exporting-individuals)   
 [Merging Individuals](#merging-individuals)   
    
 **Donation Management**   
@@ -83,6 +84,13 @@ The role IndividualAdmin and a login id will be assigned to the Individual enter
 4. Select the csv file with the data according to the given format - Column Sequence(legalName,initiatedName,contact,email,addrline1,addrline2,addrline3,city,state,country,pin,gender(M or F),dob(dd-MM-yyyy),panNo)
 5. Click the Upload button
 The existing individuals will get updated with the data in the csv file.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Exporting Individuals](#exporting-individuals)
+1. Login with the role IndividualAdmin
+2. Go to Individual tab
+3. Click on the Export button at the bottom of the Individual List grid.
+The zipped csv file will be downloaded with all Individuals
     [Top&uarr;](#topics-covered)   
 ***
 ## [Merging Individuals](#merging-individuals)
