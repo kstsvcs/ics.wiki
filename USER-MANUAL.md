@@ -454,10 +454,19 @@ The individual will be assigned to the role CourseAdmin and a login id will be g
     [Top&uarr;](#topics-covered)   
 ***
 ## Creating a MasterCourse
+Master Course can be created in 2 ways:
+** By Adding Record **
 1. Login with the role Course Admin.
 2. Click on the MasterCourse link on the Course page.
 3. Click on the + button at the bottom of the Master Course List grid.
 4. Enter the details on the Add Record dialog and click Submit.    
+   
+** Bulk Upload **
+1. Login with the role Course Admin.
+2. Click on the MasterCourse link on the Course page.
+3. Click on the 'Choose File' button for 'Bulk Upload' at the bottom of the page.
+4. Select the file and click on the Open button on the dialog.
+5. Click the 'Upload Master Course' button.   
     [Top&uarr;](#topics-covered)   
 ***
 ## Creating a Course
@@ -522,7 +531,7 @@ Individuals attending the course can be added in 5 ways:
 3. Enter individual name in the text box on the dialog and click submit.   
    
 **Bulk Upload**
-1. Click on the Choose File button for 'Bulk Upload IndividualCourse'.
+1. Click on the Choose File button for 'Bulk Upload IndividualCourse' at the bottom of the page.
 2. Select the file and click on the Open button on the dialog.
 3. Click the UploadIndCourse button.   
     [Top&uarr;](#topics-covered)   
@@ -548,5 +557,101 @@ Individuals attending the course can be added in 5 ways:
 2. Select the Individual from the 'Individuals Course List' grid.
 3. Select the Payment in the Payment(s) List grid.
 4. Click on the Print button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Events
+Events can be added in two ways:
+** By adding Record **
+1. Select the Course in the Course List grid.
+2. Click on the + button at the bottom of the Event List grid.
+3. Enter the details on the 'Create New Event' dialog and click Submit.   
+   
+** Bulk Upload **
+1. Select the Course in the Course List grid.
+2. Click on the UploadEvent button at the bottom of the Event List grid.
+3. Select the csv file and upload.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click on the update (pencil) button at the bottom of the grid.
+4. Modify the fields and click the save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Deleting Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click on the delete button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Downloading Attendance Sheet for the Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click the DA button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Uploading Attendance Sheet for the Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click the UA button at the bottom of the grid.   
+4. Select the csv file and upload.   
+    [Top&uarr;](#topics-covered)   
+***
+## Uploading Event Participant from Individual Course
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click the UEP button at the bottom of the grid.   
+4. Select the csv file and upload.   
+    [Top&uarr;](#topics-covered)   
+***
+## Deleting Event Participant(s)
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the delete button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Invited
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Inv button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Confirmed
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Conf button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) Apologies
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Apo button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Attended
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Att button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Absent
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Abs button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Comments for the Event Participant(s)
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Comm button at the bottom of the grid.   
+4. Enter the comments in the dialog opened and submit.
     [Top&uarr;](#topics-covered)   
 ***
