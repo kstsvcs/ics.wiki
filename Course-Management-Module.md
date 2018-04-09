@@ -33,9 +33,12 @@
 **Adding IndividualAssessment**   
 **Updating IndividualAssessment**   
 **Setting Assessment Date, Comments and Status for IndividualAssessment**   
+***
    
 ## Purpose
-To manage courses and related activities
+To manage courses and related activities   
+    [Top&uarr;](#topics-covered)   
+***
 ## About the Course Management Module
 MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
    
