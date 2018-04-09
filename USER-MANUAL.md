@@ -423,13 +423,34 @@ _Edit LifePatronCard_ :
 # Course Management Module
 ## Purpose
 To manage courses and related activities
+## About the Course Management Module
+MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
+The course related activities like creating mastercourse, adding individuals to course, adding the assessment related records are done by the course admin. The individuals are assigned to this role who can then login and perform the activities related to their role.   
+The individuals with the role CourseAdmin may belong to a different departments in the temple for which they can access the course module. For ex., a person in the deity department can access the courses in his own department. Department is created in the system by the system administrator who also creates individuals to use the course module and assigns them to the CourseAdmin role.      
+    [Top&uarr;](#topics-covered)   
+***
 ## Roles and Rights
 ### Course Admin
 CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual   
     [Top&uarr;](#topics-covered)   
 ***
-## About the Course Management Module
-MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
+## Creating a Department
+1. Login as system admin.
+2. Go to Centre tab.
+3. Select the centre from the Centre gridlist and click on the '+' button at the bottom of the Department List grid.
+4. Enter the department name and other details on the dialog opened. Select the cost center and submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Assigning Individual to Role
+First we create an individual and then assign him to the role.
+1. Login as system admin.
+2. Go to the Individual tab and click on the Create button.
+3. Enter the details of the individual and click Create. The individual will be created.
+4. Go to Role tab.
+5. Select the role CourseAdmin from the Role list 
+6. Click on the AssignIndividual button at the bottom of the grid.
+7. On the opened 'Add Role to Individual' dialog, enter the Individual created in step #3 above and Department and click the Assign button.
+The individual will be assigned to the role CourseAdmin and a login id will be given. The course admin can use this login id and same as password to access the course module.   
     [Top&uarr;](#topics-covered)   
 ***
 ## Creating a MasterCourse
@@ -439,16 +460,47 @@ MasterCourse is the main course under which a course is defined. For ex., IDC ca
 4. Enter the details on the Add Record dialog and click Submit.    
     [Top&uarr;](#topics-covered)   
 ***
-
 ## Creating a Course
 1. Login with the role Course Admin.
 2. Click on the + button at the bottom of the Course List grid.
 3. Enter the details on the Add Record dialog and click Submit.    
     [Top&uarr;](#topics-covered)   
 ***
-
+## Adding Instructors for the course
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid.   
+There are two ways to add instructors:   
+a. Click the + button at the bottom of the Instructor List grid, add details on the 'Add New Instructor' dialog opened and click Submit.
+b. Click the 'ByRole' button at the bottom of the Instructor List grid, select the role(s) in the dialog opened and click Submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Instructors for the course
+1. Click on the MasterCourse link on the Course page.
+2. Select Master Course in the Master Course List grid.
+3. Select the Course in the Course List grid.
+4. Select the Instructor in the Instructor List grid.
+4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Content for the course
+1. Click on the MasterCourse link on the Course page.
+2. Select Master Course in the Master Course List grid.
+3. Select the Course in the Course List grid.
+4. Click the + button at the bottom of the Content List grid, add details on the dialog opened and click Submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Content for the course
+1. Click on the MasterCourse link on the Course page.
+2. Select Master Course in the Master Course List grid.
+3. Select the Course in the Course List grid.
+4. Select the Content in the Content List grid.
+4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
 ## Adding Individuals for the Course
-Individuals can be added in 5 ways:   
+Login with the role Course Admin.   
+Individuals attending the course can be added in 5 ways:   
 **Adding record using the + button on the grid**   
 1. Select the Course in the Course List grid.
 2. Click on the + button at the bottom of the grid.
@@ -476,13 +528,25 @@ Individuals can be added in 5 ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## Making Payment for the Course
-1. Select the course in the course list grid
-2. Select the individuals in the individuals for course list grid and click the Pay button at the bottom of the grid.
+1. Select the course in the 'Course List' grid.
+2. Select the individuals in the 'Individuals Course List' grid and click the Pay button at the bottom of the grid.
 3. Enter the details on the Payment Reference dialog and click the Submit button.   
     [Top&uarr;](#topics-covered)   
 ***
 ## Exporting Individuals
 1. Select the course in the course list grid
-2. Select the individuals in the individuals for course list grid and click the Export button at the bottom of the grid.   
+2. Select the individuals in the 'Individuals Course List' grid and click the Export button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Sending SMS/Email to the Individuals for the Course
+1. Select the Individuals in the 'Individuals Course List' grid and click on the SMS/EMAIL button.
+2. Enter the details on the dialog opened and click the Send button.   
+    [Top&uarr;](#topics-covered)   
+***
+## Printing the Payments
+1. Select Course from the Course List grid.
+2. Select the Individual from the 'Individuals Course List' grid.
+3. Select the Payment in the Payment(s) List grid.
+4. Click on the Print button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
