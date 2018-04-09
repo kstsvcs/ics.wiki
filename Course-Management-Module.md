@@ -1,0 +1,320 @@
+#### [Top](#top)ics covered
+**Purpose**   
+**About the Course Management Module**   
+**Roles and Rights**   
+**Creating a Department**   
+**Assigning Individual to Role**   
+**Creating a MasterCourse**   
+**Creating a Course**   
+**Adding Instructors for the Course**   
+**Updating Instructors for the course**   
+**Adding Content for the Course**   
+**Updating Content for the Course**   
+**Adding Individuals for the Course**   
+**Making Payment for the Course**   
+**Exporting Individuals**   
+**Sending SMS/Email to the Individuals for the Course**   
+**Printing the Payments**   
+**Adding Events**   
+**Updating Event**   
+**Deleting Event**   
+**Downloading Attendance Sheet for the Event**   
+**Uploading Attendance Sheet for the Event**   
+**Uploading Event Participant from Individual Course**   
+**Deleting Event Participant(s)**   
+**Marking the Event Participant(s) as Invited**   
+**Marking the Event Participant(s) as Confirmed**   
+**Marking the Event Participant(s) Apologies**   
+**Marking the Event Participant(s) as Attended**   
+**Marking the Event Participant(s) as Absent**   
+**Updating Comments for the Event Participant(s)**   
+**Adding Assessment**   
+**Updating Assessment**   
+**Adding IndividualAssessment**   
+**Updating IndividualAssessment**   
+**Setting Assessment Date, Comments and Status for IndividualAssessment**   
+   
+## Purpose
+To manage courses and related activities
+## About the Course Management Module
+MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
+   
+The course related activities like creating mastercourse, adding individuals to course, adding the assessment related records are done by the course admin. The individuals are assigned to this role who can then login and perform the activities related to their role.   
+   
+The individuals with the role CourseAdmin may belong to a different departments in the temple for which they can access the course module. For ex., a person in the deity department can access the courses in his own department. Department is created in the system by the system administrator who also creates individuals to use the course module and assigns them to the CourseAdmin role.      
+    [Top&uarr;](#topics-covered)   
+***
+## Roles and Rights
+### Course Admin
+CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual   
+    [Top&uarr;](#topics-covered)   
+***
+## Creating a Department
+1. Login as system admin.
+2. Go to Centre tab.
+3. Select the centre from the Centre gridlist and click on the '+' button at the bottom of the Department List grid.
+4. Enter the department name and other details on the dialog opened. Select the cost center and submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Assigning Individual to Role
+First we create an individual and then assign him to the role.
+1. Login as system admin.
+2. Go to the Individual tab and click on the Create button.
+3. Enter the details of the individual and click Create. The individual will be created.
+4. Go to Role tab.
+5. Select the role CourseAdmin from the Role list 
+6. Click on the AssignIndividual button at the bottom of the grid.
+7. On the opened 'Add Role to Individual' dialog, enter the Individual created in step #3 above and Department and click the Assign button.
+The individual will be assigned to the role CourseAdmin and a login id will be given. The course admin can use this login id and same as password to access the course module.   
+    [Top&uarr;](#topics-covered)   
+***
+## Creating a MasterCourse
+Master Course can be created in 2 ways:   
+**By Adding Record**
+1. Login with the role Course Admin.
+2. Click on the MasterCourse link on the Course page.
+3. Click on the + button at the bottom of the Master Course List grid.
+4. Enter the details on the Add Record dialog and click Submit.    
+   
+**Bulk Upload**
+1. Login with the role Course Admin.
+2. Click on the MasterCourse link on the Course page.
+3. Click on the 'Choose File' button for 'Bulk Upload' at the bottom of the page.
+4. Select the file and click on the Open button on the dialog.
+5. Click the 'Upload Master Course' button.   
+    [Top&uarr;](#topics-covered)   
+***
+## Creating a Course
+1. Login with the role Course Admin.
+2. Click on the + button at the bottom of the Course List grid.
+3. Enter the details on the Add Record dialog and click Submit.    
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Instructors for the Course
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid.   
+There are two ways to add instructors:   
+a. Click the + button at the bottom of the Instructor List grid, add details on the 'Add New Instructor' dialog opened and click Submit.
+b. Click the 'ByRole' button at the bottom of the Instructor List grid, select the role(s) in the dialog opened and click Submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Instructors for the Course
+1. Click on the MasterCourse link on the Course page.
+2. Select Master Course in the Master Course List grid.
+3. Select the Course in the Course List grid.
+4. Select the Instructor in the Instructor List grid.
+4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Content for the Course
+1. Click on the MasterCourse link on the Course page.
+2. Select Master Course in the Master Course List grid.
+3. Select the Course in the Course List grid.
+4. Click the + button at the bottom of the Content List grid, add details on the dialog opened and click Submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Content for the Course
+1. Click on the MasterCourse link on the Course page.
+2. Select Master Course in the Master Course List grid.
+3. Select the Course in the Course List grid.
+4. Select the Content in the Content List grid.
+4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Individuals for the Course   
+Login with the role Course Admin.   
+Individuals attending the course can be added in 5 ways:   
+**Adding record using the + button on the grid**   
+1. Select the Course in the Course List grid.
+2. Click on the + button at the bottom of the grid.
+3. Enter the details on the dialog and click submit.
+   
+**By ics id**   
+1. Select the Course in the Course List grid.
+2. Click on the ByIcsid button at the bottom of the grid.
+3. Enter comma separated ics ids in the text area on the dialog and click submit.
+   
+**By Role**   
+1. Select the Course in the Course List grid.
+2. Click on the ByRole button at the bottom of the grid.
+3. Select the role(s) from the Role(s) list on the dialog and click submit.
+   
+**By Individual**   
+1. Select the Course in the Course List grid.
+2. Click on the ByIndividual button at the bottom of the grid.
+3. Enter individual name in the text box on the dialog and click submit.   
+   
+**Bulk Upload**
+1. Click on the Choose File button for 'Bulk Upload IndividualCourse' at the bottom of the page.
+2. Select the file and click on the Open button on the dialog.
+3. Click the UploadIndCourse button.   
+    [Top&uarr;](#topics-covered)   
+***
+## Making Payment for the Course
+1. Select the course in the 'Course List' grid.
+2. Select the individuals in the 'Individuals Course List' grid and click the Pay button at the bottom of the grid.
+3. Enter the details on the Payment Reference dialog and click the Submit button.   
+    [Top&uarr;](#topics-covered)   
+***
+## Exporting Individuals
+1. Select the course in the course list grid
+2. Select the individuals in the 'Individuals Course List' grid and click the Export button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Sending SMS/Email to the Individuals for the Course
+1. Select the Individuals in the 'Individuals Course List' grid and click on the SMS/EMAIL button.
+2. Enter the details on the dialog opened and click the Send button.   
+    [Top&uarr;](#topics-covered)   
+***
+## Printing the Payments
+1. Select Course from the Course List grid.
+2. Select the Individual from the 'Individuals Course List' grid.
+3. Select the Payment in the Payment(s) List grid.
+4. Click on the Print button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Events
+Events can be added in two ways:
+**By adding Record**
+1. Select the Course in the Course List grid.
+2. Click on the + button at the bottom of the Event List grid.
+3. Enter the details on the 'Create New Event' dialog and click Submit.   
+   
+**Bulk Upload**
+1. Select the Course in the Course List grid.
+2. Click on the UploadEvent button at the bottom of the Event List grid.
+3. Select the csv file and upload.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click on the update (pencil) button at the bottom of the grid.
+4. Modify the fields and click the save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Deleting Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click on the delete button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Downloading Attendance Sheet for the Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click the DA button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Uploading Attendance Sheet for the Event
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click the UA button at the bottom of the grid.   
+4. Select the csv file and upload.   
+    [Top&uarr;](#topics-covered)   
+***
+## Uploading Event Participant from Individual Course
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Click the UEP button at the bottom of the grid.   
+4. Select the csv file and upload.   
+    [Top&uarr;](#topics-covered)   
+***
+## Deleting Event Participant(s)
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the delete button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Invited
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Inv button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Confirmed
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Conf button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) Apologies
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Apo button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Attended
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Att button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Marking the Event Participant(s) as Absent
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Abs button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Comments for the Event Participant(s)
+1. Select the Course in the Course List grid.
+2. Select Event in the Event List grid.
+3. Select the Event Participant(s) in the Event Participant List grid.
+3. Click the Comm button at the bottom of the grid.   
+4. Enter the comments in the dialog opened and submit.    
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Assessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Click the + button at the bottom of the Assessment List grid.
+5. Enter the details on the dialog opened and click submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Assessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+5. Click the update (pencil) button at the bottom of the grid.
+6. Modify the fields and click the save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding IndividualAssessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+There are two ways of adding the IndividualAssessment:
+**Adding Record**  
+Click the + button at the bottom of the IndividualAssessment List grid, enter the details on the dialog opened and click submit.
+**Uploading IndividualAssessment from Assessment**   
+Click the UIA button at the bottom of the Assessment List grid and enter the Individuals.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating IndividualAssessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+5. Select the IndividualAssessment in the IndividualAssessment List grid.
+6. Click the update (pencil) button at the bottom of the grid.
+7. Modify the fields and click the save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Setting Assessment Date, Comments and Status for IndividualAssessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+5. Select the IndividualAssessment in the IndividualAssessment List grid.   
+Assessment Date, Comments and Status can be set for IndividualAssessment by clicking the setAD, setComm and setStatus buttons respectively at the bottom of the grid and entering details in the dialog opened and clicking Submit.   
+    [Top&uarr;](#topics-covered)   
+***
