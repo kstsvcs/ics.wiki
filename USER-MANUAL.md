@@ -425,7 +425,9 @@ _Edit LifePatronCard_ :
 To manage courses and related activities
 ## About the Course Management Module
 MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
+   
 The course related activities like creating mastercourse, adding individuals to course, adding the assessment related records are done by the course admin. The individuals are assigned to this role who can then login and perform the activities related to their role.   
+   
 The individuals with the role CourseAdmin may belong to a different departments in the temple for which they can access the course module. For ex., a person in the deity department can access the courses in his own department. Department is created in the system by the system administrator who also creates individuals to use the course module and assigns them to the CourseAdmin role.      
     [Top&uarr;](#topics-covered)   
 ***
