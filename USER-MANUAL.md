@@ -454,14 +454,14 @@ The individual will be assigned to the role CourseAdmin and a login id will be g
     [Top&uarr;](#topics-covered)   
 ***
 ## Creating a MasterCourse
-Master Course can be created in 2 ways:
-** By Adding Record **
+Master Course can be created in 2 ways:   
+**By Adding Record**
 1. Login with the role Course Admin.
 2. Click on the MasterCourse link on the Course page.
 3. Click on the + button at the bottom of the Master Course List grid.
 4. Enter the details on the Add Record dialog and click Submit.    
    
-** Bulk Upload **
+**Bulk Upload**
 1. Login with the role Course Admin.
 2. Click on the MasterCourse link on the Course page.
 3. Click on the 'Choose File' button for 'Bulk Upload' at the bottom of the page.
@@ -561,12 +561,12 @@ Individuals attending the course can be added in 5 ways:
 ***
 ## Adding Events
 Events can be added in two ways:
-** By adding Record **
+**By adding Record**
 1. Select the Course in the Course List grid.
 2. Click on the + button at the bottom of the Event List grid.
 3. Enter the details on the 'Create New Event' dialog and click Submit.   
    
-** Bulk Upload **
+**Bulk Upload**
 1. Select the Course in the Course List grid.
 2. Click on the UploadEvent button at the bottom of the Event List grid.
 3. Select the csv file and upload.   
@@ -652,6 +652,54 @@ Events can be added in two ways:
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
 3. Click the Comm button at the bottom of the grid.   
-4. Enter the comments in the dialog opened and submit.
+4. Enter the comments in the dialog opened and submit.    
+    [Top&uarr;](#topics-covered)   
+***
+## Adding Assessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Click the + button at the bottom of the Assessment List grid.
+5. Enter the details on the dialog opened and click submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating Assessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+5. Click the update (pencil) button at the bottom of the grid.
+6. Modify the fields and click the save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Adding IndividualAssessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+There are two ways of adding the IndividualAssessment:
+**Adding Record**  
+Click the + button at the bottom of the IndividualAssessment List grid, enter the details on the dialog opened and click submit.
+**Uploading IndividualAssessment from Assessment**   
+Click the UIA button at the bottom of the Assessment List grid and enter the Individuals.   
+    [Top&uarr;](#topics-covered)   
+***
+## Updating IndividualAssessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+5. Select the IndividualAssessment in the IndividualAssessment List grid.
+6. Click the update (pencil) button at the bottom of the grid.
+7. Modify the fields and click the save button at the bottom of the grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## Setting Assessment Date, Comments and Status for IndividualAssessment
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid. 
+4. Select the Assessment in the Assessment List grid.
+5. Select the IndividualAssessment in the IndividualAssessment List grid.   
+Assessment Date, Comments and Status can be set for IndividualAssessment by clicking the setAD, setComm and setStatus buttons respectively at the bottom of the grid and entering details in the dialog opened and clicking Submit.   
     [Top&uarr;](#topics-covered)   
 ***
