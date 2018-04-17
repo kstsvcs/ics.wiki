@@ -11,7 +11,7 @@ To enable facility management related procedures.
 ***
 ## About the Facility Management Module Structure
 Facilities are grouped under facility groups. For ex., all mridangas can be grouped under a facility group called Mridanga, all halls can be grouped under a facility group called Hall.   
-Each facility group can have one or many unique facilities under it. For ex., the facility group Mridanga can have Mridanga01, Mridanga02 etc.; the facility group Hall can have Hall-101, Hall-102 etc. **A facility has to be under a facility group.**      
+Each facility group can have one or many unique facilities under it. For ex., the facility group Mridanga can have Mridanga01, Mridanga02 etc.; the facility group Hall can have Hall-101, Hall-102 etc. **Each facility has to be under a facility group.**      
 Booking of the facility can then be done.   
 ***
 ## Facility Group 
