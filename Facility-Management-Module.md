@@ -15,13 +15,13 @@ Each facility group can have one or many unique facilities under it. For ex., th
 Booking of the facility can then be done.   
 ***
 ## Facility Group 
-Facility Group can be created by clicking the + button at the bottom of the Facility Group List grid, entering the details on the dialog opened and clicking the Submit button. **The code for the facility group should be unique for each facility group.**    
+Facility Group can be created by clicking the + button at the bottom of the Facility Group List grid, entering the details on the dialog opened and clicking the Submit button. **Each facility group must have a unique code.**    
 A Facility Group can be modified by selecting the facility group and clicking the update (pencil) button at the bottom of the Facility Group List grid, making the modifications and clicking the save button at the bottom of the grid.   
 Similarly, a Facility Group can be deleted by selecting the facility group and clicking the delete (trash can) button at the bottom of the Facility Group List grid.   
 ***
 ## Facility
 Each facility falls under some facility group.   
-A facility can be added by selecting a facility group and then clicking the + button at the bottom of the Facility List grid, entering the details on the opened dialog and clicking the Submit button. **The code for each facility and facility group must be unique.**   
+A facility can be added by selecting a facility group and then clicking the + button at the bottom of the Facility List grid, entering the details on the opened dialog and clicking the Submit button. **Each facility and facility group must have a unique code.**   
 A Facility can be modified by selecting the facility and clicking the update (pencil) button at the bottom of the Facility List grid, making the modifications and clicking the save button at the bottom of the grid.   
 Similarly, a Facility can be deleted by selecting the facility and clicking the delete (trash can) button at the bottom of the Facility List grid.   
 All facilities listed in the Facility List grid can be exported to a csv file by clicking the Export button at the bottom of the Facility List grid.    
