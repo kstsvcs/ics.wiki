@@ -4,7 +4,9 @@
 **About the Course Management Module**   
 **Roles and Rights**   
 **Creating a Department**   
-**Assigning Individual to Role**   
+**Creating Individual Admin and Assigning to Role**   
+**Creating Course Admin by Individual Admin**   
+**Assigning Individual to Course Admin Role by System Admin**
 **Creating a MasterCourse**   
 **Creating a Course**   
 **Adding Instructors for the Course**   
@@ -34,6 +36,8 @@
 **Adding IndividualAssessment**   
 **Updating IndividualAssessment**   
 **Setting Assessment Date, Comments and Status for IndividualAssessment**   
+**Uploading Score Sheet**   
+**Downloading Score Sheet**   
 ***
    
 ## Purpose
@@ -44,6 +48,8 @@ To manage courses and related activities
 MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
    
 The course related activities like creating mastercourse, adding individuals to course, adding the assessment related records are done by the course admin. The individuals are assigned to this role who can then login and perform the activities related to their role.   
+
+The system admin creates an individual and assigns him to the role Individual Admin. The Individual Admin in turn creates all other individuals required. The system admin assigns the individuals to required roles.   
    
 The individuals with the role CourseAdmin may belong to a different departments in the temple for which they can access the course module. For ex., a person in the deity department can access the courses in his own department. Department is created in the system by the system administrator who also creates individuals to use the course module and assigns them to the CourseAdmin role.      
     [Top&uarr;](#topics-covered)   
@@ -60,15 +66,30 @@ CRUD operations on Master Course, Course, Instructor, Content, Assessment, Indiv
 4. Enter the department name and other details on the dialog opened. Select the cost center and submit.   
     [Top&uarr;](#topics-covered)   
 ***
-## Assigning Individual to Role
-First we create an individual and then assign him to the role.
+## Creating Individual Admin and Assigning to Role
+First we create an individual and then assign him to the role.   
+System admin creates Individual Admin. The Individual Admin creates all other required individuals who are then assigned to respective roles by the system admin.   
 1. Login as system admin.
 2. Go to the Individual tab and click on the Create button.
 3. Enter the details of the individual and click Create. The individual will be created.
 4. Go to Role tab.
-5. Select the role CourseAdmin from the Role list 
+5. Select the role IndividualAdmin from the Role list 
 6. Click on the AssignIndividual button at the bottom of the grid.
 7. On the opened 'Add Role to Individual' dialog, enter the Individual created in step #3 above and Department and click the Assign button.
+The individual will be assigned to the role IndividualAdmin and a login id will be given. The individual admin can use this login id and same password to create more individuals for the course module.  
+    [Top&uarr;](#topics-covered)   
+***
+## Creating Course Admin by Individual Admin
+1. Login as Individual Admin.
+2. Click on Individual->Create.
+3. Enter the required details and click the Create button.
+    [Top&uarr;](#topics-covered)   
+***
+## Assigning Individual to Course Admin Role by System Admin
+1. Login as system admin.
+2. Select the role CourseAdmin from the Role list 
+3. Click on the AssignIndividual button at the bottom of the grid.
+4. On the opened 'Add Role to Individual' dialog, enter the Individual created above and Department and click the Assign button.
 The individual will be assigned to the role CourseAdmin and a login id will be given. The course admin can use this login id and same as password to access the course module.   
     [Top&uarr;](#topics-covered)   
 ***
@@ -218,10 +239,13 @@ Events can be added in two ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## Uploading Event Participant from Individual Course
+A. If Individuals for course are selected and Events are also selected, then the selected individuals for course are added to the selected events.   
+B. If Individuals for course are selected and Event is not selected, then the selected individuals for course are added to all the listed events.   
+C. If Individuals for course are not selected and Events are selected, then all the listed individuals for course are added to the selected events.   
+   
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Click the UEP button at the bottom of the grid.   
-4. Select the csv file and upload.   
     [Top&uarr;](#topics-covered)   
 ***
 ## Deleting Event Participant(s)
@@ -320,5 +344,15 @@ Click the UIA button at the bottom of the Assessment List grid and enter the Ind
 4. Select the Assessment in the Assessment List grid.
 5. Select the IndividualAssessment in the IndividualAssessment List grid.   
 Assessment Date, Comments and Status can be set for IndividualAssessment by clicking the setAD, setComm and setStatus buttons respectively at the bottom of the grid and entering details in the dialog opened and clicking Submit.   
+    [Top&uarr;](#topics-covered)   
+***
+## Uploading Score Sheet
+1. Choose csv file with Column Sequence-> IcsId, AssessmentName, Individual, Language, AssessmentDate, Score, ScoreCode, CertificateCode, CertificateComments, Comments, Status, Cert.Issued.
+2. Click the Upload Score button.
+    [Top&uarr;](#topics-covered)   
+***
+## Downloading Score Sheet
+1. Select the Assessment from Assessment grid.
+2. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.
     [Top&uarr;](#topics-covered)   
 ***
