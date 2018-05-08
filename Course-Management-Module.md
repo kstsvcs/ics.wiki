@@ -82,7 +82,7 @@ The individual will be assigned to the role IndividualAdmin and a login id will 
 ## Creating Course Admin by Individual Admin
 1. Login as Individual Admin.
 2. Click on Individual->Create.
-3. Enter the required details and click the Create button.
+3. Enter the required details and click the Create button.   
     [Top&uarr;](#topics-covered)   
 ***
 ## Assigning Individual to Course Admin Role by System Admin
@@ -353,6 +353,6 @@ Assessment Date, Comments and Status can be set for IndividualAssessment by clic
 ***
 ## Downloading Score Sheet
 1. Select the Assessment from Assessment grid.
-2. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.
+2. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.   
     [Top&uarr;](#topics-covered)   
 ***
