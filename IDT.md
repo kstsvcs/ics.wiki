@@ -222,16 +222,7 @@ Donation entries can be made either one by one or in bulk.
 4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.
 5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.   
     [Top&uarr;](#topics-covered)   
-## [Returning a Receipt Book](#returning-a-receipt-book)
-When a collector comes with the collection to the seva office and wants to return the receipt book, the receiver clicks on the QuickReturn button, enters details and clicks on the Return button.   
-The receiptBookIssued status becomes SUBMITTED.   
-In case there is no collection then the receiptBook status becomes BLANK. The receipt book can be re issued to another collector. If there is some collection then the receiptBook status becomes RETURNED.   
-Two copies of the acknowledgement are printed out of which one is signed and given to the collector and signature of the collector is taken on the other and kept in the seva office.    
-The donations are entered on the Bulk Donation page. The AutoReturn check box is checked.   
-   
-If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
-    [Top&uarr;](#topics-covered)   
-***
+
 ## [Creating Scheme](#creating-scheme)
 1. Login with a user with role DonationAdmin.
 2. Click on the Donation tab and click on 'Scheme List' button in the navigation bar.
