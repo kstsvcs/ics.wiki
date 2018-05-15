@@ -18,6 +18,13 @@ The individual will be assigned to the role IndividualAdmin and a login id will 
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating Individuals](#creating-individuals)
+- Create Individual with as many details as you want.   
+- For storing mobile no pls use 'Cellphone' of VoiceContact   
+- For storing email address, pls use 'Personal' of EmailContact   
+- For storing whatsapp no, pls use 'Other' for VoiceContact   
+- For assigning SpiritualMaster, please 'edit' the disciple entry and 'Assign Guru'   
+- Aspiring devotees would be the ones for whom Guru is assigned but 'initiationDate'/'initatedName' is not set    
+Individuals can be created by the Individual Admin by the following methods:   
 ### By uploading csv file
 * User with role Individual Admin can upload csv file for bulk creation of individuals through the individual/list page.
 ### Through UI
