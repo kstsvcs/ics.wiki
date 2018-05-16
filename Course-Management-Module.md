@@ -1,15 +1,15 @@
 # Course Management Module
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
-**About the Course Management Module**   
-**Roles and Rights**   
-**Creating a Department**   
-**Creating Individual Admin and Assigning to Role**   
-**Creating Course Admin by Individual Admin**   
-**Assigning Individual to Course Admin Role by System Admin**
-**Creating a MasterCourse**   
-**Creating a Course**   
-**Adding Instructors for the Course**   
+[About the Course Management Module](#about-the-course-management-module)   
+[Roles and Rights](#roles-and-rights)   
+[Creating a Department](#creating-a-department)   
+[Creating Individual Admin and Assigning to Role](#creating-individual-admin-and-assigning-to-role)   
+[Creating Course Admin by Individual Admin](#creating-course-admin-by-individual-admin)   
+[Assigning Individual to Course Admin Role by System Admin](#assigning-individual-to-course-admin-role-by-system-admin)
+[Creating a MasterCourse](#creating-a-masterCourse)   
+[Creating a Course](#creating-a-course)   
+[Adding Instructors for the Course](#adding-instructors-for-the-course)   
 **Updating Instructors for the course**   
 **Adding Content for the Course**   
 **Updating Content for the Course**   
@@ -44,7 +44,7 @@
 To manage courses and related activities   
     [Top&uarr;](#topics-covered)   
 ***
-## About the Course Management Module
+## [About the Course Management Module](#about-the-course-management-module)
 MasterCourse is the main course under which a course is defined. For ex., IDC can be a master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
    
 The course related activities like creating mastercourse, adding individuals to course, adding the assessment related records are done by the course admin. The individuals are assigned to this role who can then login and perform the activities related to their role.   
@@ -54,19 +54,19 @@ The system admin creates an individual and assigns him to the role Individual Ad
 The individuals with the role CourseAdmin may belong to a different departments in the temple for which they can access the course module. For ex., a person in the deity department can access the courses in his own department. Department is created in the system by the system administrator who also creates individuals to use the course module and assigns them to the CourseAdmin role.      
     [Top&uarr;](#topics-covered)   
 ***
-## Roles and Rights
+## [Roles and Rights](#roles-and-rights)
 ### Course Admin
 CRUD operations on Master Course, Course, Instructor, Content, Assessment, Individual Assessment, Individual for Course, Event for Individual   
     [Top&uarr;](#topics-covered)   
 ***
-## Creating a Department
+## [Creating a Department](#creating-a-department)
 1. Login as system admin.
 2. Go to Centre tab.
 3. Select the centre from the Centre gridlist and click on the '+' button at the bottom of the Department List grid.
 4. Enter the department name and other details on the dialog opened. Select the cost center and submit.   
     [Top&uarr;](#topics-covered)   
 ***
-## Creating Individual Admin and Assigning to Role
+## [Creating Individual Admin and Assigning to Role](#creating-individual-admin-and-assigning-to-role)
 First we create an individual and then assign him to the role.   
 System admin creates Individual Admin. The Individual Admin creates all other required individuals who are then assigned to respective roles by the system admin.   
 1. Login as system admin.
@@ -79,13 +79,13 @@ System admin creates Individual Admin. The Individual Admin creates all other re
 The individual will be assigned to the role IndividualAdmin and a login id will be given. The individual admin can use this login id and same password to create more individuals for the course module.  
     [Top&uarr;](#topics-covered)   
 ***
-## Creating Course Admin by Individual Admin
+## [Creating Course Admin by Individual Admin](#creating-course-admin-by-individual-admin)
 1. Login as Individual Admin.
 2. Click on Individual->Create.
 3. Enter the required details and click the Create button.   
     [Top&uarr;](#topics-covered)   
 ***
-## Assigning Individual to Course Admin Role by System Admin
+## [Assigning Individual to Course Admin Role by System Admin](#assigning-individual-to-course-admin-role-by-system-admin)
 1. Login as system admin.
 2. Select the role CourseAdmin from the Role list 
 3. Click on the AssignIndividual button at the bottom of the grid.
@@ -93,7 +93,7 @@ The individual will be assigned to the role IndividualAdmin and a login id will 
 The individual will be assigned to the role CourseAdmin and a login id will be given. The course admin can use this login id and same as password to access the course module.   
     [Top&uarr;](#topics-covered)   
 ***
-## Creating a MasterCourse
+## [Creating a MasterCourse](#creating-a-masterCourse)
 Master Course can be created in 2 ways:   
 **By Adding Record**
 1. Login with the role Course Admin.
@@ -109,13 +109,13 @@ Master Course can be created in 2 ways:
 5. Click the 'Upload Master Course' button.   
     [Top&uarr;](#topics-covered)   
 ***
-## Creating a Course
+## [Creating a Course](#creating-a-course)
 1. Login with the role Course Admin.
 2. Click on the + button at the bottom of the Course List grid.
 3. Enter the details on the Add Record dialog and click Submit.    
     [Top&uarr;](#topics-covered)   
 ***
-## Adding Instructors for the Course
+## [Adding Instructors for the Course](#adding-instructors-for-the-course)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid.   
