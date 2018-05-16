@@ -1,6 +1,6 @@
 # Course Management Module
 #### [Top](#top)ics covered
-**Purpose**   
+**[Purpose](purpose)**   
 **About the Course Management Module**   
 **Roles and Rights**   
 **Creating a Department**   
@@ -40,7 +40,7 @@
 **Downloading Score Sheet**   
 ***
    
-## Purpose
+## [Purpose](purpose)
 To manage courses and related activities   
     [Top&uarr;](#topics-covered)   
 ***
