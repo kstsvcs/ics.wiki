@@ -287,8 +287,8 @@ insert into centre_role (centre_id,role_id,version,date_created,last_updated) se
  **Individual tab --** It shows Individual list table,data model of this table as follows   
  _Individual List table ::_
   * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.
-  * Legal Name -(String) Individual's real Name.
-  * Initiated Name -(String) initiated name(if any) of an Individual
+  * Legal Name -(String max 127 chars) Individual's real Name.
+  * Initiated Name -(String max 127 chars) initiated name (if any) of an Individual
   * DoB -(Date) date of birth of an individual.
   * Address -(String) Address of an individual.
   * Phone -(String) Mobile No of an individual
