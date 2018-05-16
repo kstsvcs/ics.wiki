@@ -10,19 +10,19 @@
 [Creating a MasterCourse](#creating-a-masterCourse)   
 [Creating a Course](#creating-a-course)   
 [Adding Instructors for the Course](#adding-instructors-for-the-course)   
-**Updating Instructors for the course**   
-**Adding Content for the Course**   
-**Updating Content for the Course**   
-**Adding Individuals for the Course**   
-**Making Payment for the Course**   
-**Exporting Individuals**   
-**Sending SMS/Email to the Individuals for the Course**   
-**Printing the Payments**   
-**Adding Events**   
-**Updating Event**   
-**Deleting Event**   
-**Downloading Attendance Sheet for the Event**   
-**Uploading Attendance Sheet for the Event**   
+[Updating Instructors for the Course](#updating-instructors-for-the-course)   
+[Adding Content for the Course](#adding-content-for-the-course)   
+[Updating Content for the Course](#updating-content-for-the-course)   
+[Adding Individuals for the Course](#adding-individuals-for-the-course)    
+[Making Payment for the Course](#making-payment-for-the-course)   
+[Exporting Individuals](#exporting-individuals)   
+[Sending SMS/Email to the Individuals for the Course](#sending-sms-email-to-the-individuals-for-the-course)   
+[Printing the Payments](#printing-the-payments)   
+[Adding Events](#adding-events)   
+[Updating Event](#updating-event)   
+[Deleting Event](#deleting-event)   
+[Downloading Attendance Sheet for the Event](#downloading-attendance-sheet-for-the-event)   
+[Uploading Attendance Sheet for the Event](#uploading-attendance-sheet-for-the-event)   
 **Uploading Event Participant from Individual Course**   
 **Deleting Event Participant(s)**   
 **Marking the Event Participant(s) as Invited**   
@@ -124,7 +124,7 @@ a. Click the + button at the bottom of the Instructor List grid, add details on 
 b. Click the 'ByRole' button at the bottom of the Instructor List grid, select the role(s) in the dialog opened and click Submit.   
     [Top&uarr;](#topics-covered)   
 ***
-## Updating Instructors for the Course
+## [Updating Instructors for the Course](#updating-instructors-for-the-course)
 1. Click on the MasterCourse link on the Course page.
 2. Select Master Course in the Master Course List grid.
 3. Select the Course in the Course List grid.
@@ -132,14 +132,14 @@ b. Click the 'ByRole' button at the bottom of the Instructor List grid, select t
 4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Adding Content for the Course
+## [Adding Content for the Course](#adding-content-for-the-course)
 1. Click on the MasterCourse link on the Course page.
 2. Select Master Course in the Master Course List grid.
 3. Select the Course in the Course List grid.
 4. Click the + button at the bottom of the Content List grid, add details on the dialog opened and click Submit.   
     [Top&uarr;](#topics-covered)   
 ***
-## Updating Content for the Course
+## [Updating Content for the Course](#updating-content-for-the-course)
 1. Click on the MasterCourse link on the Course page.
 2. Select Master Course in the Master Course List grid.
 3. Select the Course in the Course List grid.
@@ -147,7 +147,7 @@ b. Click the 'ByRole' button at the bottom of the Instructor List grid, select t
 4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Adding Individuals for the Course   
+## [Adding Individuals for the Course](#adding-individuals-for-the-course)   
 Login with the role Course Admin.   
 Individuals attending the course can be added in 5 ways:   
 **Adding record using the + button on the grid**   
@@ -176,30 +176,30 @@ Individuals attending the course can be added in 5 ways:
 3. Click the UploadIndCourse button.   
     [Top&uarr;](#topics-covered)   
 ***
-## Making Payment for the Course
+## [Making Payment for the Course](#making-payment-for-the-course)
 1. Select the course in the 'Course List' grid.
 2. Select the individuals in the 'Individuals Course List' grid and click the Pay button at the bottom of the grid.
 3. Enter the details on the Payment Reference dialog and click the Submit button.   
     [Top&uarr;](#topics-covered)   
 ***
-## Exporting Individuals
+## [Exporting Individuals](#exporting-individuals)
 1. Select the course in the course list grid
 2. Select the individuals in the 'Individuals Course List' grid and click the Export button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Sending SMS/Email to the Individuals for the Course
+## [Sending SMS/Email to the Individuals for the Course](#sending-sms-email-to-the-individuals-for-the-course)
 1. Select the Individuals in the 'Individuals Course List' grid and click on the SMS/EMAIL button.
 2. Enter the details on the dialog opened and click the Send button.   
     [Top&uarr;](#topics-covered)   
 ***
-## Printing the Payments
+## [Printing the Payments](#printing-the-payments)
 1. Select Course from the Course List grid.
 2. Select the Individual from the 'Individuals Course List' grid.
 3. Select the Payment in the Payment(s) List grid.
 4. Click on the Print button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Adding Events
+## [Adding Events](#adding-events)
 Events can be added in two ways:
 **By adding Record**
 1. Select the Course in the Course List grid.
@@ -212,26 +212,26 @@ Events can be added in two ways:
 3. Select the csv file and upload.   
     [Top&uarr;](#topics-covered)   
 ***
-## Updating Event
+## [Updating Event](#updating-event)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Click on the update (pencil) button at the bottom of the grid.
 4. Modify the fields and click the save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Deleting Event
+## [Deleting Event](#deleting-event)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Click on the delete button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Downloading Attendance Sheet for the Event
+## [Downloading Attendance Sheet for the Event](#downloading-attendance-sheet-for-the-event)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Click the DA button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Uploading Attendance Sheet for the Event
+## [Uploading Attendance Sheet for the Event](#uploading-attendance-sheet-for-the-event)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Click the UA button at the bottom of the grid.   
