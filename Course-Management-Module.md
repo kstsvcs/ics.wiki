@@ -34,8 +34,8 @@
 [Adding Assessment](#adding-assessment)   
 [Updating Assessment](#updating-assessment)   
 [Adding IndividualAssessment](#adding-individualassessment)   
-[Updating IndividualAssessment](#updating-individualAssessment)   
-[Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualAssessment)   
+[Updating IndividualAssessment](#updating-individualassessment)   
+[Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualassessment)   
 **Uploading Score Sheet**   
 **Downloading Score Sheet**   
 ***
@@ -327,7 +327,7 @@ Click the + button at the bottom of the IndividualAssessment List grid, enter th
 Click the UIA button at the bottom of the Assessment List grid and enter the Individuals.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Updating IndividualAssessment](#updating-individualAssessment)
+## [Updating IndividualAssessment](#updating-individualassessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
@@ -337,7 +337,7 @@ Click the UIA button at the bottom of the Assessment List grid and enter the Ind
 7. Modify the fields and click the save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualAssessment)
+## [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualassessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
