@@ -37,7 +37,7 @@
 [Updating IndividualAssessment](#updating-individualassessment)   
 [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualassessment)   
 [Uploading Score Sheet](#uploading-score-sheet)   
-[Downloading Score Sheet](#downloading-score-sheet)
+[Downloading Score Sheet](#downloading-score-sheet)   
 [Data Model](#data-model)   
 ***
    
@@ -358,5 +358,18 @@ Assessment Date, Comments and Status can be set for IndividualAssessment by clic
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)
+**Course tab**: It shows the following grids, data models of which are as follows:   
+A. _Course List_: 
+* Name: (String max 255 chars) Course name
+* Description: (String max 255 chars) Course description
+* Type: (String max 255 chars) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
+* Category: (String max 255 chars) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
+* MasterCourse: (MasterCourse) MasterCourse for the course. Selected from the list of master courses while adding the course.
+* StartDate: (DateTime) Date and time when the course starts.
+* EndDate: (DateTime) Date and time when the course ends.
+* Code: (String max 255 chars) Course code.
+* Fees: (Decimal 19.2) Course fees.
+* Fees: (Decimal 19.2) Course fees.
+* Fees: (Decimal 19.2) Course fees.
     [Top&uarr;](#topics-covered)   
 ***
