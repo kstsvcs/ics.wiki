@@ -24,7 +24,7 @@
 [Downloading Attendance Sheet for the Event](#downloading-attendance-sheet-for-the-event)   
 [Uploading Attendance Sheet for the Event](#uploading-attendance-sheet-for-the-event)   
 [Uploading Event Participant from Individual Course](#uploading-event-participant-from-individual-course)   
-[Deleting Event Participant(s)](#deleting-event-participant(s))   
+[Deleting Event Participant(s)](#deleting-event-participants)   
 **Marking the Event Participant(s) as Invited**   
 **Marking the Event Participant(s) as Confirmed**   
 **Marking the Event Participant(s) Apologies**   
