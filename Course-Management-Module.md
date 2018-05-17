@@ -36,8 +36,9 @@
 [Adding IndividualAssessment](#adding-individualassessment)   
 [Updating IndividualAssessment](#updating-individualassessment)   
 [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualassessment)   
-**Uploading Score Sheet**   
-**Downloading Score Sheet**   
+[Uploading Score Sheet](#uploading-score-sheet)   
+[Downloading Score Sheet](#downloading-score-sheet)
+[Data Model](#data-model)   
 ***
    
 ## [Purpose](#purpose)
@@ -346,13 +347,16 @@ Click the UIA button at the bottom of the Assessment List grid and enter the Ind
 Assessment Date, Comments and Status can be set for IndividualAssessment by clicking the setAD, setComm and setStatus buttons respectively at the bottom of the grid and entering details in the dialog opened and clicking Submit.   
     [Top&uarr;](#topics-covered)   
 ***
-## Uploading Score Sheet
+## [Uploading Score Sheet](#uploading-score-sheet)
 1. Choose csv file with Column Sequence-> IcsId, AssessmentName, Individual, Language, AssessmentDate, Score, ScoreCode, CertificateCode, CertificateComments, Comments, Status, Cert.Issued.
-2. Click the Upload Score button.
+2. Click the Upload Score button.   
     [Top&uarr;](#topics-covered)   
 ***
-## Downloading Score Sheet
+## [Downloading Score Sheet](#downloading-score-sheet)
 1. Select the Assessment from Assessment grid.
 2. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Data Model](#data-model)
     [Top&uarr;](#topics-covered)   
 ***
