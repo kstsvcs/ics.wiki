@@ -360,16 +360,24 @@ Assessment Date, Comments and Status can be set for IndividualAssessment by clic
 ## [Data Model](#data-model)
 **Course tab**: It shows the following grids, data models of which are as follows:   
 A. _Course List_: 
-* Name: (String max 255 chars) Course name
-* Description: (String max 255 chars) Course description
-* Type: (String max 255 chars) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
-* Category: (String max 255 chars) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
-* MasterCourse: (MasterCourse) MasterCourse for the course. Selected from the list of master courses while adding the course.
-* StartDate: (DateTime) Date and time when the course starts.
-* EndDate: (DateTime) Date and time when the course ends.
-* Code: (String max 255 chars) Course code.
-* Fees: (Decimal 19.2) Course fees.
-* Fees: (Decimal 19.2) Course fees.
-* Fees: (Decimal 19.2) Course fees.
+* Name: (String max 255 chars, not nullable) Course name
+* Description: (String max 255 chars, not nullable) Course description
+* Type: (String max 255 chars, not nullable) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
+* Category: (String max 255 chars, not nullable) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
+* MasterCourse: (MasterCourse, nullable) MasterCourse for the course. Selected from the list of master courses while adding the course.
+* StartDate: (DateTime, nullable) Date and time when the course starts.
+* EndDate: (DateTime, nullable) Date and time when the course ends.
+* Code: (String max 255 chars, nullable) Course code.
+* Fees: (Decimal 19.2, nullable) Course fees.
+* Charges: (Decimal 19.2, nullable) Charges for the Course. Can be registration charges or any other charges.
+* CourseMaterialCharges: (Decimal 19.2, nullable) Charges for the Course Material.
+* PrasadamCharges: (Decimal 19.2, nullable) Charges for the Prasadam.
+* Total: Total of Fees, Charges, CourseMaterialCharges and PrasadamCharges.
+* PrereqBooks: (Book, nullable) Prerequisite for taking up the course. Selected while adding the course.
+* PrereqCourses: (Course, nullable) Prerequisite for taking up the course. Selected while adding the course.
+* Instructor: (Individual, nullable) Instructor for the course.
+* Status: (String max 255 chars, nullable) Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the course is not yet complete (end date not yet passed). It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete).
+* Department: (Department, nullable) Department of the user who creates the course.
+      
     [Top&uarr;](#topics-covered)   
 ***
