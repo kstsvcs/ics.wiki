@@ -248,7 +248,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 3. Click the UEP button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Deleting Event Participant(s)](#deleting-event-participant(s))
+## [Deleting Event Participant(s)](#deleting-event-participants)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
