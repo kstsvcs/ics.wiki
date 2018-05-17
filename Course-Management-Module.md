@@ -25,11 +25,11 @@
 [Uploading Attendance Sheet for the Event](#uploading-attendance-sheet-for-the-event)   
 [Uploading Event Participant from Individual Course](#uploading-event-participant-from-individual-course)   
 [Deleting Event Participant(s)](#deleting-event-participants)   
-**Marking the Event Participant(s) as Invited**   
-**Marking the Event Participant(s) as Confirmed**   
-**Marking the Event Participant(s) Apologies**   
-**Marking the Event Participant(s) as Attended**   
-**Marking the Event Participant(s) as Absent**   
+[Marking the Event Participant(s) as Invited](#marking-the-event-participants-as-invited)   
+[Marking the Event Participant(s) as Confirmed](#marking-the-event-participants-as-confirmed)   
+[Marking the Event Participant(s) Apologies](#marking-the-event-participants-apologies)   
+[Marking the Event Participant(s) as Attended](#marking-the-event-participants-as-attended)   
+[Marking the Event Participant(s) as Absent](#marking-the-event-participants-as-absent)   
 **Updating Comments for the Event Participant(s)**   
 **Adding Assessment**   
 **Updating Assessment**   
@@ -255,35 +255,35 @@ C. If Individuals for course are not selected and Events are selected, then all 
 3. Click the delete button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Marking the Event Participant(s) as Invited
+## [Marking the Event Participant(s) as Invited](#marking-the-event-participants-as-invited)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
 3. Click the Inv button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Marking the Event Participant(s) as Confirmed
+## [Marking the Event Participant(s) as Confirmed](#marking-the-event-participants-as-confirmed)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
 3. Click the Conf button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Marking the Event Participant(s) Apologies
+## [Marking the Event Participant(s) Apologies](#marking-the-event-participants-apologies)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
 3. Click the Apo button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Marking the Event Participant(s) as Attended
+## [Marking the Event Participant(s) as Attended](#marking-the-event-participants-as-attended)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
 3. Click the Att button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Marking the Event Participant(s) as Absent
+## [Marking the Event Participant(s) as Absent](#marking-the-event-participants-as-absent)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
