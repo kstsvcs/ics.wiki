@@ -33,7 +33,7 @@
 [Updating Comments for the Event Participant(s)](#updating-comments-for-the-event-participants)   
 [Adding Assessment](#adding-assessment)   
 [Updating Assessment](#updating-assessment)   
-[Adding IndividualAssessment](#adding-individualAssessment)   
+[Adding IndividualAssessment](#adding-individualaassessment)   
 [Updating IndividualAssessment](#updating-individualAssessment)   
 [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualAssessment)   
 **Uploading Score Sheet**   
