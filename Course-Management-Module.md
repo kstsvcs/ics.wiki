@@ -30,12 +30,12 @@
 [Marking the Event Participant(s) Apologies](#marking-the-event-participants-apologies)   
 [Marking the Event Participant(s) as Attended](#marking-the-event-participants-as-attended)   
 [Marking the Event Participant(s) as Absent](#marking-the-event-participants-as-absent)   
-**Updating Comments for the Event Participant(s)**   
-**Adding Assessment**   
-**Updating Assessment**   
-**Adding IndividualAssessment**   
-**Updating IndividualAssessment**   
-**Setting Assessment Date, Comments and Status for IndividualAssessment**   
+[Updating Comments for the Event Participant(s)](#updating-comments-for-the-event-participants)   
+[Adding Assessment](#adding-assessment)   
+[Updating Assessment](#updating-assessment)   
+[Adding IndividualAssessment](#adding-individualAssessment)   
+[Updating IndividualAssessment](#updating-individualAssessment)   
+[Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualAssessment)   
 **Uploading Score Sheet**   
 **Downloading Score Sheet**   
 ***
@@ -290,7 +290,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 3. Click the Abs button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Updating Comments for the Event Participant(s)
+## [Updating Comments for the Event Participant(s)](#updating-comments-for-the-event-participants)
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
@@ -298,7 +298,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 4. Enter the comments in the dialog opened and submit.    
     [Top&uarr;](#topics-covered)   
 ***
-## Adding Assessment
+## [Adding Assessment](#adding-assessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
@@ -306,7 +306,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 5. Enter the details on the dialog opened and click submit.   
     [Top&uarr;](#topics-covered)   
 ***
-## Updating Assessment
+## [Updating Assessment](#updating-assessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
@@ -315,7 +315,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 6. Modify the fields and click the save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Adding IndividualAssessment
+## [Adding IndividualAssessment](#adding-individualAssessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
@@ -327,7 +327,7 @@ Click the + button at the bottom of the IndividualAssessment List grid, enter th
 Click the UIA button at the bottom of the Assessment List grid and enter the Individuals.   
     [Top&uarr;](#topics-covered)   
 ***
-## Updating IndividualAssessment
+## [Updating IndividualAssessment](#updating-individualAssessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
@@ -337,7 +337,7 @@ Click the UIA button at the bottom of the Assessment List grid and enter the Ind
 7. Modify the fields and click the save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Setting Assessment Date, Comments and Status for IndividualAssessment
+## [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualAssessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
