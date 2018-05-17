@@ -315,7 +315,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 6. Modify the fields and click the save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Adding IndividualAssessment](#adding-individualAssessment)
+## [Adding IndividualAssessment](#adding-individualassessment)
 1. Click on the MasterCourse link on the Course page.   
 2. Select Master Course in the Master Course List grid.   
 3. Select the Course in the Course List grid. 
