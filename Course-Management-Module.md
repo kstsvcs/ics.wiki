@@ -385,7 +385,7 @@ Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode,
 
 
 
-A. _IndividualCourse List for Course_: 
+B. _IndividualCourse List for Course_: 
 * IcsId: (String max 255 chars, not nullable) IcsId of the Individual.
 * Name: (String max 255 chars, not nullable) Individual name.
       
