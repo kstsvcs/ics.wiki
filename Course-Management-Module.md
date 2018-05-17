@@ -23,8 +23,8 @@
 [Deleting Event](#deleting-event)   
 [Downloading Attendance Sheet for the Event](#downloading-attendance-sheet-for-the-event)   
 [Uploading Attendance Sheet for the Event](#uploading-attendance-sheet-for-the-event)   
-**Uploading Event Participant from Individual Course**   
-**Deleting Event Participant(s)**   
+[Uploading Event Participant from Individual Course](#uploading-event-participant-from-individual-course)   
+[Deleting Event Participant(s)](#deleting-event-participant(s))   
 **Marking the Event Participant(s) as Invited**   
 **Marking the Event Participant(s) as Confirmed**   
 **Marking the Event Participant(s) Apologies**   
@@ -238,7 +238,7 @@ Events can be added in two ways:
 4. Select the csv file and upload.   
     [Top&uarr;](#topics-covered)   
 ***
-## Uploading Event Participant from Individual Course
+## [Uploading Event Participant from Individual Course](#uploading-event-participant-from-individual-course)
 A. If Individuals for course are selected and Events are also selected, then the selected individuals for course are added to the selected events.   
 B. If Individuals for course are selected and Event is not selected, then the selected individuals for course are added to all the listed events.   
 C. If Individuals for course are not selected and Events are selected, then all the listed individuals for course are added to the selected events.   
@@ -248,7 +248,7 @@ C. If Individuals for course are not selected and Events are selected, then all 
 3. Click the UEP button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
-## Deleting Event Participant(s)
+## [Deleting Event Participant(s)](#deleting-event-participant(s))
 1. Select the Course in the Course List grid.
 2. Select Event in the Event List grid.
 3. Select the Event Participant(s) in the Event Participant List grid.
