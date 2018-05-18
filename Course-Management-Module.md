@@ -386,11 +386,18 @@ Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode,
 B. _IndividualCourse List for Course_: 
 * IcsId: (Integer, nullable) IcsId of the Individual.
 * Name: (String max 255 chars, not nullable) Individual name.
-* Gender: (String max 255 chars, not nullable) Individual name.
-* Phone: (String max 255 chars, not nullable) Individual name.
-* Email: (String max 255 chars, not nullable) Individual name.
-* Email: (String max 255 chars, not nullable) Individual name.
-* Email: (String max 255 chars, not nullable) Individual name.
+* Gender: (nullable) Individual Gender.
+* Phone: (String max 255 chars, nullable) Individual Phone.
+* Email: (String max 255 chars, nullable) Individual Email.
+* Ref#: (String max 255 chars, nullable) Individual name.
+* RegDate: (DateTime, nullable) Date and time of registraion.
+* Category: (String max 255 chars, nullable) Individual name.
+* CourseMaterialStatus: (String max 255 chars, nullable) Individual name.
+* PrasadamStatus: (String max 255 chars, nullable) Individual name.
+* PaymentStatus: (String max 255 chars, nullable) Individual name.
+* CompletionStatus: (String max 255 chars, nullable) Individual name.
+* Status: (String max 255 chars, nullable) Individual name.
+* Remarks: (String max 255 chars, nullable) Individual name.
       
     [Top&uarr;](#topics-covered)   
 ***
