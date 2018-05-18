@@ -381,13 +381,16 @@ A. _Course List_:
 * PreReq: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select Books and Courses which are prerequisite for taking up the course.
 * Assign: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select the Course manager and Course coordinator.
 * UploadCourse: (Button) User can upload courses in bulk by clicking on this button. A csv file with data in the following format can be uploaded by the user - File format(.csv) coloumn seuence => 
-Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode, StartDate, EndDate, CourseCode, Fees, Charges, CourseMaterialCharges, PrasadamCharges, PrereqBooks, PrereqBookids, PrereqCourses, PrereqCourseIds, Instructor, InstructorIcsId, Status.
-
-
-
+Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode, StartDate, EndDate, CourseCode, Fees, Charges, CourseMaterialCharges, PrasadamCharges, PrereqBooks, PrereqBookids, PrereqCourses, PrereqCourseIds, Instructor, InstructorIcsId, Status.   
+   
 B. _IndividualCourse List for Course_: 
 * IcsId: (Integer, nullable) IcsId of the Individual.
 * Name: (String max 255 chars, not nullable) Individual name.
+* Gender: (String max 255 chars, not nullable) Individual name.
+* Phone: (String max 255 chars, not nullable) Individual name.
+* Email: (String max 255 chars, not nullable) Individual name.
+* Email: (String max 255 chars, not nullable) Individual name.
+* Email: (String max 255 chars, not nullable) Individual name.
       
     [Top&uarr;](#topics-covered)   
 ***
