@@ -389,15 +389,30 @@ B. _IndividualCourse List for Course_:
 * Gender: (nullable) Individual Gender.
 * Phone: (String max 255 chars, nullable) Individual Phone.
 * Email: (String max 255 chars, nullable) Individual Email.
-* Ref#: (String max 255 chars, nullable) Individual name.
+* Ref#: (String max 255 chars, nullable) ??.
 * RegDate: (DateTime, nullable) Date and time of registraion.
-* Category: (String max 255 chars, nullable) Individual name.
-* CourseMaterialStatus: (String max 255 chars, nullable) Individual name.
-* PrasadamStatus: (String max 255 chars, nullable) Individual name.
-* PaymentStatus: (String max 255 chars, nullable) Individual name.
-* CompletionStatus: (String max 255 chars, nullable) Individual name.
-* Status: (String max 255 chars, nullable) Individual name.
-* Remarks: (String max 255 chars, nullable) Individual name.
+* Category: (String max 255 chars, nullable) Can be STUDENT or TEACHER.
+* CourseMaterialStatus: (String max 255 chars, nullable) Whether the course material is available for the course, and if available, whether the course material is received or not.
+* PrasadamStatus: (String max 255 chars, nullable) Whether prasadam is arranged for the course, and if arranged, whether it is opted by the individual or not.
+* PaymentStatus: (String max 255 chars, nullable) Whether the payment is done, not done or partially done.
+* CompletionStatus: (String max 255 chars, nullable) Whether the individual has completed the course.
+* Status: (String max 255 chars, nullable) Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the individual has registered for the course. It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete) ??.
+* Remarks: (String max 255 chars, nullable) Can be any string.
+* ByIcsid: (Button) Clicking this button opens a dialog through which individuals can be added to the course by icsid.
+* ByRole: (Button) Clicking on this button opens a dialog through which custom role can be selected. Individuals can be assigned to custom roles, selecting which all individuals for that role can get added as individuals for course.
+* ByIndividual: (Button) Clicking this button opens a dialog through which individuals can be added to the course by name / contact number.
+* Pay: (Button) Button for making payment by the individual for the course. Clicking this button opens a dialog through which payment details can be entered and submitted.
+* Status: (Button) Clicking this button opens a dialog through which CourseMaterialStatus, CourseMaterialComments, PrasadamStatus, PrasadamComments, PaymentStatus, PaymentComments, CompletionStatus, CompletionComments, Status and Remarks can be updated for the IndividualCourse.
+* Export: (Button) Clicking this button exports all the records displayed in the grid.
+* SMS: (Button) Clicking this button opens a dialog through which sms can be sent to the selected individuals.
+* EMAIL: (Button) Clicking this button opens a dialog through which email can be sent to the selected individuals.
+   
+C. _Payment(s) for Individual_: 
+* Amount: ()
+* Mode: ()
+* Details: ()
+* Date: ()
+* Reference: ()
       
     [Top&uarr;](#topics-covered)   
 ***
