@@ -57,7 +57,7 @@ For entering data for the IDC course, following steps are followed:
 10. After each event, add the attendance for the event.
 11. After the course is complete, add assessment(s) for the course.  
 12. Add individuals for each assessment for the course.
-13. After the certificates are issued, change the certificate status and completion status for each individual.
+13. After the certificates are issued, change the certificate status and completion status for each individual.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating a Course](#creating-a-course)
