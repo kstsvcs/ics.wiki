@@ -1,4 +1,4 @@
-# Course Management Module
+# Course Management Module for IDC
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Using the Course Management Module for IDC](#using-the-course-management-module-for-idc)   
