@@ -1,6 +1,7 @@
 # Course Management Module
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
+[Using the Course Management Module for IDC](#using-the-course-management-module-for-idc)   
 [Creating a Course](#creating-a-course)   
 [Adding Instructors for the Course](#adding-instructors-for-the-course)   
 [Updating Instructors for the Course](#updating-instructors-for-the-course)   
@@ -36,6 +37,27 @@
    
 ## [Purpose](#purpose)
 To manage IDC courses and related activities   
+    [Top&uarr;](#topics-covered)   
+***
+## [Using the Course Management Module for IDC](#using-the-course-management-module-for-idc)
+MasterCourse is the main course under which a course is defined. For ex., IDC is the master course and 'IDC April' can be a course. The classes held under a course are termed as Events. For ex, the class held on 1st April at 10.00 am is an event under the 'IDC April' course. Individuals registered for the course are listed in the Individual List for the course.    
+   
+The course related activities like creating mastercourse, creating course, adding individuals to course, adding the assessment related records are done by the course admin.   
+
+For entering data for the IDC course, following steps are followed:
+1. Create a mastercourse if it does not exist; in this case, 'IDC'.
+2. Create a course giving relevant data and mastercourse as 'IDC'.
+3. Add individuals to the course.
+4. Add payments for each individual.
+5. Set the statuses for each individual.
+6. Add events for the course.
+7. Add event participants.
+8. Add Instructors for the course, if required.
+9. Add content for the course.
+10. After each event, add the attendance for the event.
+11. After the course is complete, add assessment(s) for the course.  
+12. Add individuals for each assessment for the course.
+13. After the certificates are issued, change the certificate status and completion status for each individual.
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating a Course](#creating-a-course)
