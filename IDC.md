@@ -358,11 +358,22 @@ B. _IndividualCourse List for Course_:
 * EMAIL: (Button) Clicking this button opens a dialog through which email can be sent to the selected individuals.
    
 C. _Payment(s) for Individual_: 
-* Amount: ()
-* Mode: ()
-* Details: ()
-* Date: ()
-* Reference: ()
+* Amount: Amount paid by the individual - as entered on the Payment Reference dialog
+* Mode: Payment mode - as selected on the Payment Reference dialog
+* Details: Details of the payment - as entered on the Payment Reference dialog
+* Date: Payment Date - as entered on the Payment Reference dialog
+* Reference: Payment Reference string - auto generated.
+* Export (button): Clicking this button exports the payments to a zip file
+* UploadPayments (button): Clicking this button opens a dialog on which a csv file with the columns 'IcsId, Individual, Amount, Mode, Details, Date, Reference(if update required)' can be uploaded.
+* Print (button): Click this button to print a selected payment.
+* Update Pay (button): Clicking this button opens a dialog through which the selected payment can be updated.  
+
+D. _Event List for Course_:   
+* Title:
+* Venue:
+* StartDate:
+* EndDate:
+* Contact Person
       
     [Top&uarr;](#topics-covered)   
 ***
