@@ -32,7 +32,7 @@
 [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualassessment)   
 [Uploading Score Sheet](#uploading-score-sheet)   
 [Downloading Score Sheet](#downloading-score-sheet)   
-[Data Model](#data-model)   
+[Data Dictionary](#data-dictionary)   
 ***
    
 ## [Purpose](#purpose)
@@ -307,27 +307,27 @@ Assessment Date, Comments and Status can be set for IndividualAssessment by clic
 2. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Data Model](#data-model)
-**Course tab**: It shows the following grids, data models of which are as follows:   
+## [Data Dictionary](#data-dictionary)
+**Course tab**: It shows the following grids:   
 A. _Course List_: 
-* Name: (String max 255 chars, not nullable) Course name.
-* Description: (String max 255 chars, not nullable) Course description.
-* Type: (String max 255 chars, not nullable) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
-* Category: (String max 255 chars, not nullable) Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
-* MasterCourse: (MasterCourse, nullable) MasterCourse for the course. Selected from the list of master courses while adding the course.
-* StartDate: (DateTime, nullable) Date and time when the course starts.
-* EndDate: (DateTime, nullable) Date and time when the course ends.
-* Code: (String max 255 chars, nullable) Course code.
-* Fees: (Decimal 19.2, nullable) Course fees.
-* Charges: (Decimal 19.2, nullable) Charges for the Course. Can be registration charges or any other charges.
-* CourseMaterialCharges: (Decimal 19.2, nullable) Charges for the Course Material.
-* PrasadamCharges: (Decimal 19.2, nullable) Charges for the Prasadam.
+* Name: Course name - a string which will have the course name and date on which the course is conducted. For ex., IDC_26May18.
+* Description: Course description - a string which can contain more details about the course, for ex., language, venue, instructor of the course. 
+* Type: Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
+* Category: Course category - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
+* MasterCourse: MasterCourse for the course. Selected from the list of master courses while adding the course.
+* StartDate: Date and time when the course starts.
+* EndDate: Date and time when the course ends.
+* Code: Course code - a unique string which can be used to represent the course.
+* Fees: Course fees.
+* Charges: Charges for the Course. Can be registration charges or any other charges.
+* CourseMaterialCharges: Charges for the Course Material.
+* PrasadamCharges: Charges for the Prasadam.
 * Total: Total of Fees, Charges, CourseMaterialCharges and PrasadamCharges.
-* PrereqBooks: (Book, nullable) Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.
-* PrereqCourses: (Course, nullable) Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.
-* Instructor: (Individual, nullable) Instructor for the course.
-* Status: (String max 255 chars, nullable) Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the course is not yet complete (end date not yet passed). It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete).
-* Department: (Department, nullable) Department of the user who creates the course. Automatically populated.
+* PrereqBooks: Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.
+* PrereqCourses: Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.
+* Instructor: Instructor for the course. To be selected from the autocomplete values listed after entering few characters in the name of the instructor.
+* Status: Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the course is not yet complete (end date not yet passed). It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete).
+* Department: Department of the user who creates the course. Automatically populated.
 * PreReq: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select Books and Courses which are prerequisite for taking up the course.
 * Assign: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select the Course manager and Course coordinator.
 * UploadCourse: (Button) User can upload courses in bulk by clicking on this button. A csv file with data in the following format can be uploaded by the user - File format(.csv) coloumn seuence => 
