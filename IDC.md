@@ -369,11 +369,11 @@ C. _Payment(s) for Individual_:
 * Update Pay (button): Clicking this button opens a dialog through which the selected payment can be updated.  
 
 D. _Event List for Course_:   
-* Title:
-* Venue:
-* StartDate:
-* EndDate:
-* Contact Person
+* Title: Title of the event. 
+* Venue: Venue of the event.
+* StartDate: Event start date
+* EndDate: Event end date
+* Contact Person: Contact person for the event.
       
     [Top&uarr;](#topics-covered)   
 ***
