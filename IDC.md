@@ -45,20 +45,20 @@ MasterCourse is the main course under which a course is defined. For ex., IDC is
 The course related activities like creating mastercourse, creating course, adding individuals to course, adding the assessment related records are done by the course admin.   
 
 For entering data for the IDC course, following steps are followed:
-1. Create a mastercourse if it does not exist; in this case, 'IDC'.
-2. Create a course giving relevant data and mastercourse as 'IDC'.
-3. Add individuals to the course.
-4. Add payments for each individual.
-5. Set the statuses for each individual.
-6. Add events for the course.
-7. Add event participants.
-8. Add Instructors for the course, if required.
-9. Add content for the course.
-10. SMS and/or email can be sent to the event participants for inviting them for the event.
-11. After each event, add the attendance for the event.
-12. After the course is complete, add assessment(s) for the course.  
-13. Add individuals for each assessment for the course.
-14. After the certificates are issued, change the certificate issued status to 'yes' and completion status to 'Completed' for each individual.   
+1. Create a mastercourse if it does not exist; in this case, 'IDC'.   
+2. Create a course giving relevant data and mastercourse as 'IDC'.   
+3. Add individuals to the course.   
+4. Add payments for each individual.   
+5. Set the statuses for each individual.   
+6. Add events for the course.   
+7. Add event participants.   
+8. Add Instructors for the course, if required.   
+9. Add content for the course.   
+10. SMS and/or email can be sent to the event participants for inviting them for the event.   
+11. After each event, add the attendance for the event.   
+12. After the course is complete, add assessment(s) for the course.   
+13. Add individuals for each assessment for the course.   
+14. After the certificates are issued, change the certificate issued status to 'yes' and completion status to 'Completed' for each individual.      
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating a Course](#creating-a-course)
@@ -310,70 +310,70 @@ Assessment Date, Comments and Status can be set for IndividualAssessment by clic
 ***
 ## [Data Dictionary](#data-dictionary)
 **Course tab**: It shows the following grids:   
-A. _Course List_: 
-* Name: Course name - a string which will have the course name and date on which the course is conducted. For ex., IDC_26May18.
-* Description: Course description - a string which can contain more details about the course, for ex., language, venue, instructor of the course. 
-* Type: Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
-* Category: Course category - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.
-* MasterCourse: MasterCourse for the course. Selected from the list of master courses while adding the course.
-* StartDate: Date and time when the course starts.
-* EndDate: Date and time when the course ends.
-* Code: Course code - a unique string which can be used to represent the course.
-* Fees: Course fees.
-* Charges: Charges for the Course. Can be registration charges or any other charges.
-* CourseMaterialCharges: Charges for the Course Material.
-* PrasadamCharges: Charges for the Prasadam.
-* Total: Total of Fees, Charges, CourseMaterialCharges and PrasadamCharges.
-* PrereqBooks: Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.
-* PrereqCourses: Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.
-* Instructor: Instructor for the course. To be selected from the autocomplete values listed after entering few characters in the name of the instructor.
-* Status: Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the course is not yet complete (end date not yet passed). It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete).
-* Department: Department of the user who creates the course. Automatically populated.
-* PreReq: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select Books and Courses which are prerequisite for taking up the course.
-* Assign: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select the Course manager and Course coordinator.
+A. _Course List_:    
+* Name: Course name - a string which will have the course name and date on which the course is conducted. For ex., IDC_26May18.   
+* Description: Course description - a string which can contain more details about the course, for ex., language, venue, instructor of the course.    
+* Type: Course type - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.   
+* Category: Course category - user can set a type for the courses, for ex., based on language, location, frequency, instructor etc.   
+* MasterCourse: MasterCourse for the course. Selected from the list of master courses while adding the course.   
+* StartDate: Date and time when the course starts.   
+* EndDate: Date and time when the course ends.   
+* Code: Course code - a unique string which can be used to represent the course.   
+* Fees: Course fees.   
+* Charges: Charges for the Course. Can be registration charges or any other charges.   
+* CourseMaterialCharges: Charges for the Course Material.   
+* PrasadamCharges: Charges for the Prasadam.   
+* Total: Total of Fees, Charges, CourseMaterialCharges and PrasadamCharges.   
+* PrereqBooks: Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.   
+* PrereqCourses: Prerequisite for taking up the course. Can be assigned using the 'PreReq' button at the bottom of the grid after adding the course.   
+* Instructor: Instructor for the course. To be selected from the autocomplete values listed after entering few characters in the name of the instructor.   
+* Status: Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the course is not yet complete (end date not yet passed). It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete).   
+* Department: Department of the user who creates the course. Automatically populated.   
+* PreReq: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select Books and Courses which are prerequisite for taking up the course.   
+* Assign: (Button) Selecting a course from the grid and clicking on this button opens a dialog in which the user can select the Course manager and Course coordinator.   
 * UploadCourse: (Button) User can upload courses in bulk by clicking on this button. A csv file with data in the following format can be uploaded by the user - File format(.csv) coloumn seuence => 
-Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode, StartDate, EndDate, CourseCode, Fees, Charges, CourseMaterialCharges, PrasadamCharges, PrereqBooks, PrereqBookids, PrereqCourses, PrereqCourseIds, Instructor, InstructorIcsId, Status.   
+Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode, StartDate, EndDate, CourseCode, Fees, Charges, CourseMaterialCharges, PrasadamCharges, PrereqBooks, PrereqBookids, PrereqCourses, PrereqCourseIds, Instructor, InstructorIcsId, Status.    
    
-B. _IndividualCourse List for Course_: 
-* IcsId: IcsId of the Individual. Auto-populated on selecting the individual.
-* Name: Individual name.
-* Gender: Gender of the Individual. Auto-populated on selecting the individual.
-* Phone: Individual Phone. Auto-populated on selecting the individual.
-* Email: Individual Email. Auto-populated on selecting the individual.
-* Ref#: ??.
-* RegDate: Date and time of registraion.
-* CourseMaterialStatus: (??) Whether the course material is available for the course, and if available, whether the course material is issued or not.
-* PrasadamStatus: Whether prasadam is arranged for the course (NA if not arranged), required or not required by the individual, and if required, whether it is issued to the individual.
-* PaymentStatus: If there is any payment, then whether it is done, not done or partially done.
-* CompletionStatus: Whether the individual has completed the course or it is ongoing.
-* Status: Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the individual has registered for the course. It is INACTIVE if the individual registered for the course but did not attend a single batch. Can be marked as DELETED (for soft delete if the user enters the individual by mistake, or the individual is entered and later the individual record is merged with another record). 
-* Remarks: Can be any string.
-* ByIcsid: (Button) Clicking this button opens a dialog through which individuals can be added to the course by icsid.
-* ByRole: (Button) Clicking on this button opens a dialog through which custom role can be selected. Individuals can be assigned to custom roles, selecting which all individuals for that role can get added as individuals for course.
-* ByIndividual: (Button) Clicking this button opens a dialog through which individuals can be added to the course by name / contact number.
-* Pay: (Button) Button for making payment by the individual for the course. Clicking this button opens a dialog through which payment details can be entered and submitted.
-* Status: (Button) Clicking this button opens a dialog through which CourseMaterialStatus, CourseMaterialComments, PrasadamStatus, PrasadamComments, PaymentStatus, PaymentComments, CompletionStatus, CompletionComments, Status and Remarks can be updated for the IndividualCourse.
-* Export: (Button) Clicking this button exports all the records displayed in the grid.
-* SMS: (Button) Clicking this button opens a dialog through which sms can be sent to the selected individuals.
-* EMAIL: (Button) Clicking this button opens a dialog through which email can be sent to the selected individuals.
+B. _IndividualCourse List for Course_:    
+* IcsId: IcsId of the Individual. Auto-populated on selecting the individual.   
+* Name: Individual name.   
+* Gender: Gender of the Individual. Auto-populated on selecting the individual.   
+* Phone: Individual Phone. Auto-populated on selecting the individual.   
+* Email: Individual Email. Auto-populated on selecting the individual.   
+* Ref#: .   
+* RegDate: Date and time of registraion.   
+* CourseMaterialStatus: Whether the course material is available for the course, and if available, whether the course material is issued or not.   
+* PrasadamStatus: Whether prasadam is arranged for the course (NA if not arranged), required or not required by the individual, and if required, whether it is issued to the individual.   
+* PaymentStatus: If there is any payment, then whether it is done, not done or partially done.   
+* CompletionStatus: Whether the individual has completed the course or it is ongoing.   
+* Status: Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the individual has registered for the course. It is INACTIVE if the individual registered for the course but did not attend a single batch. Can be marked as DELETED (for soft delete if the user enters the individual by mistake, or the individual is entered and later the individual record is merged with another record).    
+* Remarks: Can be any string.   
+* ByIcsid: (Button) Clicking this button opens a dialog through which individuals can be added to the course by icsid.   
+* ByRole: (Button) Clicking on this button opens a dialog through which custom role can be selected. Individuals can be assigned to custom roles, selecting which all individuals for that role can get added as individuals for course.   
+* ByIndividual: (Button) Clicking this button opens a dialog through which individuals can be added to the course by name / contact number.   
+* Pay: (Button) Button for making payment by the individual for the course. Clicking this button opens a dialog through which payment details can be entered and submitted.   
+* Status: (Button) Clicking this button opens a dialog through which CourseMaterialStatus, CourseMaterialComments, PrasadamStatus, PrasadamComments, PaymentStatus, PaymentComments, CompletionStatus, CompletionComments, Status and Remarks can be updated for the IndividualCourse.   
+* Export: (Button) Clicking this button exports all the records displayed in the grid.   
+* SMS: (Button) Clicking this button opens a dialog through which sms can be sent to the selected individuals.   
+* EMAIL: (Button) Clicking this button opens a dialog through which email can be sent to the selected individuals.   
    
-C. _Payment(s) for Individual_: 
-* Amount: Amount paid by the individual - as entered on the Payment Reference dialog
-* Mode: Payment mode - as selected on the Payment Reference dialog
-* Details: Details of the payment - as entered on the Payment Reference dialog
-* Date: Payment Date - as entered on the Payment Reference dialog
-* Reference: Payment Reference string - auto generated.
-* Export (button): Clicking this button exports the payments to a zip file
-* UploadPayments (button): Clicking this button opens a dialog on which a csv file with the columns 'IcsId, Individual, Amount, Mode, Details, Date, Reference(if update required)' can be uploaded.
-* Print (button): Click this button to print a selected payment.
-* Update Pay (button): Clicking this button opens a dialog through which the selected payment can be updated.  
+C. _Payment(s) for Individual_:    
+* Amount: Amount paid by the individual - as entered on the Payment Reference dialog   
+* Mode: Payment mode - as selected on the Payment Reference dialog   
+* Details: Details of the payment - as entered on the Payment Reference dialog   
+* Date: Payment Date - as entered on the Payment Reference dialog   
+* Reference: Payment Reference string - auto generated.   
+* Export (button): Clicking this button exports the payments to a zip file   
+* UploadPayments (button): Clicking this button opens a dialog on which a csv file with the columns 'IcsId, Individual, Amount, Mode, Details, Date, Reference(if update required)' can be uploaded.   
+* Print (button): Click this button to print a selected payment.   
+* Update Pay (button): Clicking this button opens a dialog through which the selected payment can be updated.    
 
-D. _Event List for Course_:   
-* Title: Title of the event. 
-* Venue: Venue of the event.
-* StartDate: Event start date
-* EndDate: Event end date
-* Contact Person: Contact person for the event.
+D. _Event List for Course_:    
+* Title: Title of the event.    
+* Venue: Venue of the event.   
+* StartDate: Event start date   
+* EndDate: Event end date   
+* Contact Person: Contact person for the event.   
       
     [Top&uarr;](#topics-covered)   
 ***
