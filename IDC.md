@@ -340,15 +340,14 @@ B. _IndividualCourse List for Course_:
 * Gender: Gender of the Individual. Auto-populated on selecting the individual.
 * Phone: Individual Phone. Auto-populated on selecting the individual.
 * Email: Individual Email. Auto-populated on selecting the individual.
-* Ref#: (String max 255 chars, nullable) ??.
-* RegDate: (DateTime, nullable) Date and time of registraion.
-* Category: (String max 255 chars, nullable) Can be STUDENT or TEACHER.
-* CourseMaterialStatus: (String max 255 chars, nullable) Whether the course material is available for the course, and if available, whether the course material is received or not.
-* PrasadamStatus: (String max 255 chars, nullable) Whether prasadam is arranged for the course, and if arranged, whether it is opted by the individual or not.
-* PaymentStatus: (String max 255 chars, nullable) Whether the payment is done, not done or partially done.
-* CompletionStatus: (String max 255 chars, nullable) Whether the individual has completed the course.
-* Status: (String max 255 chars, nullable) Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the individual has registered for the course. It is INACTIVE if the course is completed (end date passed). Can be marked as DELETED (for soft delete) ??.
-* Remarks: (String max 255 chars, nullable) Can be any string.
+* Ref#: ??.
+* RegDate: Date and time of registraion.
+* CourseMaterialStatus: (??) Whether the course material is available for the course, and if available, whether the course material is issued or not.
+* PrasadamStatus: Whether prasadam is arranged for the course (NA if not arranged), required or not required by the individual, and if required, whether it is issued to the individual.
+* PaymentStatus: If there is any payment, then whether it is done, not done or partially done.
+* CompletionStatus: Whether the individual has completed the course or it is ongoing.
+* Status: Status can be one of 'ACTIVE', 'INACTIVE', 'DELETED'. Status is ACTIVE if the individual has registered for the course. It is INACTIVE if the individual registered for the course but did not attend a single batch. Can be marked as DELETED (for soft delete if the user enters the individual by mistake, or the individual is entered and later the individual record is merged with another record). 
+* Remarks: Can be any string.
 * ByIcsid: (Button) Clicking this button opens a dialog through which individuals can be added to the course by icsid.
 * ByRole: (Button) Clicking on this button opens a dialog through which custom role can be selected. Individuals can be assigned to custom roles, selecting which all individuals for that role can get added as individuals for course.
 * ByIndividual: (Button) Clicking this button opens a dialog through which individuals can be added to the course by name / contact number.
