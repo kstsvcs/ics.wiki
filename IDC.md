@@ -101,7 +101,7 @@ b. Click the 'ByRole' button at the bottom of the Instructor List grid, select t
 ***
 ## [Adding Individuals for the Course](#adding-individuals-for-the-course)   
 Login with the role Course Admin.   
-Individuals attending the course can be added in 5 ways:   
+Individuals attending the course can be added in 5 ways (Adding By Individual is recommended):   
 **Adding record using the + button on the grid**   
 1. Select the Course in the Course List grid.
 2. Click on the + button at the bottom of the grid.
@@ -120,7 +120,9 @@ Individuals attending the course can be added in 5 ways:
 **By Individual**   
 1. Select the Course in the Course List grid.
 2. Click on the ByIndividual button at the bottom of the grid.
-3. Enter individual name in the text box on the dialog and click submit.   
+3. Enter individual name or contact number in the text box on the dialog. 
+4. A list of individuals will appear from which the desired individual is to be selected. 
+5. Select the individual and click submit.   
    
 **Bulk Upload**
 1. Click on the Choose File button for 'Bulk Upload IndividualCourse' at the bottom of the page.
