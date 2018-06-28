@@ -54,10 +54,11 @@ For entering data for the IDC course, following steps are followed:
 7. Add event participants.
 8. Add Instructors for the course, if required.
 9. Add content for the course.
-10. After each event, add the attendance for the event.
-11. After the course is complete, add assessment(s) for the course.  
-12. Add individuals for each assessment for the course.
-13. After the certificates are issued, change the certificate status and completion status for each individual.   
+10. SMS and/or email can be sent to the event participants for inviting them for the event.
+11. After each event, add the attendance for the event.
+12. After the course is complete, add assessment(s) for the course.  
+13. Add individuals for each assessment for the course.
+14. After the certificates are issued, change the certificate issued status to 'yes' and completion status to 'Completed' for each individual.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating a Course](#creating-a-course)
@@ -334,11 +335,11 @@ A. _Course List_:
 Id(optional), Name, Description, Type, Category, MasterCourse, MasterCourseCode, StartDate, EndDate, CourseCode, Fees, Charges, CourseMaterialCharges, PrasadamCharges, PrereqBooks, PrereqBookids, PrereqCourses, PrereqCourseIds, Instructor, InstructorIcsId, Status.   
    
 B. _IndividualCourse List for Course_: 
-* IcsId: (Integer, nullable) IcsId of the Individual.
-* Name: (String max 255 chars, not nullable) Individual name.
-* Gender: (nullable) Individual Gender.
-* Phone: (String max 255 chars, nullable) Individual Phone.
-* Email: (String max 255 chars, nullable) Individual Email.
+* IcsId: IcsId of the Individual. Auto-populated on selecting the individual.
+* Name: Individual name.
+* Gender: Gender of the Individual. Auto-populated on selecting the individual.
+* Phone: Individual Phone. Auto-populated on selecting the individual.
+* Email: Individual Email. Auto-populated on selecting the individual.
 * Ref#: (String max 255 chars, nullable) ??.
 * RegDate: (DateTime, nullable) Date and time of registraion.
 * Category: (String max 255 chars, nullable) Can be STUDENT or TEACHER.
