@@ -376,6 +376,29 @@ D. _Event List for Course_:
 * StartDate: Event start date   
 * EndDate: Event end date   
 * Contact Person: Contact person for the event.   
+* UploadEvent (button): Clicking this button opens a dialog through which events can be uploaded in the form of a csv file with the columns 'name, venue, startdate, enddate, contactpersonIcsid, category, type, description'   
+* UEP (button): Event participants can be uploaded from individual list for Course by clicking this button. If no individual for Course is selected, then all the individuals for the selected course are added to the event participant list after confirmation. If no event is selected, then individuals are added for all events after confirmation.   
+* DA (button): Attendance sheet for the selected event is downloaded on clicking this button.   
+* UA (button): Attendance sheet for the selected event can be uploaded on clicking this button and providing the icsids of the attended individuals on the dialog opened.   
+
+E. _Participant List for Event_:    
+* IcsId: IcsId of the Individual.   
+* Name: Individual name.   
+* Gender: Gender of the Individual.   
+* DoB: Date of birth of the Individual.   
+* Family: Family of the Individual.    
+* Counsellor: Counsellor of the Individual.   
+* Invited: Whether the individual has been invited for the event.   
+* Confirmed: Whether the individual has confirmed attendance for the event.   
+* Attended: Whether the individual has attended the event.   
+* Comments: Can be any text.   
+* RegCode:   
+* Role:   
+* RCS:   
+* Inv (button): Clicking this button marks the selected individuals as invited.   
+* Inv (button): Clicking this button marks the selected individuals as invited.   
+* Inv (button): Clicking this button marks the selected individuals as invited.   
+
       
     [Top&uarr;](#topics-covered)   
 ***
