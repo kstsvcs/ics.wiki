@@ -400,7 +400,19 @@ E. _Participant List for Event_:
 * Apo (button): Clicking this button marks the selected individuals as communicated apologies for absence from the selected event participant.   
 * Abs (button): Clicking this button marks the selected individuals as absent for the selected event participant.   
 * Comm (button): Clicking this button opens a dialog through which comments can be updated for the selected event participant.   
- 
+
+F. _Master Course List_:    
+* Name: Name of the Master Course.   
+* Type: User can set a type for the master course.   
+* Category: User can set a category for the master course.   
+* PrereqBooks: Prerequisite books
+* PrereqMasterCourses: Prerequisite Master Courses.   
+* Code: 
+* Description:
+* Status:
+* Department:
+
+
       
     [Top&uarr;](#topics-covered)   
 ***
