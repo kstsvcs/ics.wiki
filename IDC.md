@@ -395,10 +395,12 @@ E. _Participant List for Event_:
 * RegCode:   
 * Role:   
 * RCS:   
-* Inv (button): Clicking this button marks the selected individuals as invited.   
-* Inv (button): Clicking this button marks the selected individuals as invited.   
-* Inv (button): Clicking this button marks the selected individuals as invited.   
-
+* Inv (button): Clicking this button marks the selected individuals as invited for the selected event participant.   
+* Conf (button): Clicking this button marks the selected individuals as confirmed attendance for the selected event participant.   
+* Apo (button): Clicking this button marks the selected individuals as communicated apologies for absence from the selected event participant.   
+* Abs (button): Clicking this button marks the selected individuals as absent for the selected event participant.   
+* Comm (button): Clicking this button opens a dialog through which comments can be updated for the selected event participant.   
+ 
       
     [Top&uarr;](#topics-covered)   
 ***
