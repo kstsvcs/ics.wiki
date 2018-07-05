@@ -365,9 +365,9 @@ _DonationRecord List_ : It shows the Donation Record List, data model for which 
   * Donation Date - Date on which the donation was made   
   * Comments - Comments entered    
   * Payment Details - Details of the payment      
-  * Transaction -    
+  * Transaction - Instrument number in case of normal donation record. In case of ECS donations, it is the transaction number.     
   * Center - Center for which donation was made   
-  * ReceiptReceivedStatus -    
+  * ReceiptReceivedStatus - Can be GENERATED / NOT GENERATED depending upon whether the receipt is generated or not. ACKONLY / ACCEPTED - to be removed.     
   * Creator - Creator of the donation record   
   * RBNO - Receipt book number of the receipt issued   
   * RNO - Receipt number of the receipt issued   
@@ -385,8 +385,8 @@ _ReceiptBookIssued List_ : It shows the Donation Record List, data model for whi
   * Issue Date - Date on which the receipt book was issued   
   * Return Date - Date on which the receipt book was returned   
   * Status - Status of the receipt book    
-  * Cash -    
-  * Cheque -    
+  * Cash - Amount received by cash     
+  * Cheque - Amount received by cheque    
   * Comments - Can be any text    
 
 _Issue ReceiptBook form_ : It shows the Issue ReceiptBook form, data model for which is as follows   
