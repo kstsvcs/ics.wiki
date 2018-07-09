@@ -247,10 +247,10 @@ Department and Scheme with the same name as newly created cost center will also 
 ***
 ## [Creating Scheme](#creating-scheme)   
 1. Login with a user with role DonationAdmin.   
-2. Click on the Advanced tab and click on 'Scheme Master' under 'Master Data Management' in the left menu.   
-3. Click on 'New Scheme' button on the menu bar.   
-4. Enter the details and click on create.    
-_Department and Cost Center both should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
+2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
+3. Click on + button at the bottom of the Scheme List grid.   
+4. Enter the details on the 'Add Record' dialog and click on Submit button.    
+_Cost Center should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Configuration](#configuration)   
