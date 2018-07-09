@@ -17,3 +17,5 @@
 17. Counsellor - Create Relationship Group - ?
 18. ECS Donors tab - +/edit record does not add/edit all fields, Full Export exports blank file
 19. Login as patron care. Central Contacts tab gives error 'Field or property 'R' cannot be found on object of type 'org.springframework.security.web.access.expression.WebSecurityExpressionRoot''.
+20. MB: mb admin has to be created by a different mechanism through icsuser (tenant)   
+by icsadmin (host)
