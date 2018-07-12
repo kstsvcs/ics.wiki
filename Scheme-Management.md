@@ -4,6 +4,7 @@
 [Creating Scheme](#creating-scheme)   
 [Creating Gift for Scheme](#creating-gift-for-scheme)   
 [Issuing Gift to Donor](#issuing-gift-to-donor)   
+[Redeeming a Gift](#rRedeeming-a-gift)   
 ***
 ## [Purpose](#purpose) 
 To manage the donation schemes and gifts.   
@@ -40,9 +41,16 @@ The newly created gift will be displayed in the Gift List for Scheme grid.
 4. Select the gift in the 'Gift List for Scheme' grid.   
 5. Click on Issue button at the bottom of the 'Gift List for Scheme' grid.   
 6. Enter details on the 'Issue Gift' dialog opened and click the Submit button.
-The newly issued gift will be displayed in the 'Gifts Issued for Scheme' grid.
+The newly issued gift will be displayed in the 'Gifts Issued for Scheme' grid and the donor name will be displayed in the 'Donated Individual List for Scheme' grid.   
     [Top&uarr;](#topics-covered)   
 ***
-
-
-
+## [Redeeming a Gift](#rRedeeming-a-gift)   
+1. Login with a user with role DonationAdmin.   
+2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
+3. Select the scheme in the Scheme List grid.   
+4. Select the gift in the 'Gift List for Scheme' grid.   
+5. Select the record in the 'Gifts Issued for Scheme' grid.   
+6. Click on the Redeem button at the bottom of the grid.   
+The status of the gift will be changed from 'APPLIED' to 'USED'.   
+    [Top&uarr;](#topics-covered)   
+***
