@@ -1,20 +1,36 @@
 #### [Top](#top)ics covered
 [Purpose](#purpose)   
 [Roles](#roles)   
-[CRUD Operations on Volunteer](#crud-operations-on-volunteer)   
+[Creating Scheme](#creating-scheme)   
 ***
 ## [Purpose](#purpose) 
 To take care of the human resource issues across various departments of the temple.   
 [Top&uarr;](#top)   
 ***
 ## [Roles](#roles)
-* HR Manager (ROLE_HR_MGR): Handling human resource issues, assign FMA, managing employees like leave record, payment issues etc..   
+* DonationAdmin: CRUD operations on scheme, donation, gift, issuing gift, .   
 [Top&uarr;](#top)   
 ***
-## [CRUD Operations on Volunteer](#crud-operations-on-volunteer)   
-1. Login with a user with role ROLE_HR_MGR.
-2. CRUD operations on volunteer can be done through the buttons below the Volunteer List grid.   
-[Top&uarr;](#top)   
+## [Creating Scheme](#creating-scheme)   
+By default a default cost category and cost center exists.   
+In case if relevant cost category and cost center don't exist then they have to be created through the Accounts module.   
+1. Login with a user with role DonationAdmin.   
+2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
+3. Click on + button at the bottom of the Scheme List grid.   
+4. Enter the details on the 'Add Record' dialog and click on Submit button.    
+The newly created scheme will be displayed in the Scheme List grid and also in the scheme dropdown on Donation entry page when the cost center of the scheme is selected.   
+_Cost Center should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
+    [Top&uarr;](#topics-covered)   
 ***
+## [Creating Gift for Scheme](#creating-gift-for-scheme)   
+1. Login with a user with role DonationAdmin.   
+2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
+3. Select the scheme in the Scheme List grid.
+4. Click on + button at the bottom of the Gift List for Scheme grid.   
+5. Enter the details on the dialog opened and click the Submit button.   
+The newly created gift will be displayed in the Gift List for Scheme grid.   
+    [Top&uarr;](#topics-covered)   
+***
+
 
 
