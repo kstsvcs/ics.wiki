@@ -2,6 +2,8 @@
 [Purpose](#purpose)   
 [Roles](#roles)   
 [Creating Scheme](#creating-scheme)   
+[Creating Gift for Scheme](#creating-gift-for-scheme)   
+[Issuing Gift to Donor](#issuing-gift-to-donor)   
 ***
 ## [Purpose](#purpose) 
 To take care of the human resource issues across various departments of the temple.   
@@ -29,6 +31,16 @@ _Cost Center should be selected if the scheme has to be visible on the DonationR
 4. Click on + button at the bottom of the Gift List for Scheme grid.   
 5. Enter the details on the dialog opened and click the Submit button.   
 The newly created gift will be displayed in the Gift List for Scheme grid.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Issuing Gift to Donor](#issuing-gift-to-donor)   
+1. Login with a user with role DonationAdmin.   
+2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
+3. Select the scheme in the Scheme List grid.   
+4. Select the gift in the 'Gift List for Scheme' grid.   
+5. Click on Issue button at the bottom of the 'Gift List for Scheme' grid.   
+6. Enter details on the 'Issue Gift' dialog opened and click the Submit button.
+The newly issued gift will be displayed in the 'Gifts Issued for Scheme' grid.
     [Top&uarr;](#topics-covered)   
 ***
 
