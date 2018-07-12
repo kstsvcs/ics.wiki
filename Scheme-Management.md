@@ -11,7 +11,7 @@ To manage the donation schemes and gifts.
 [Top&uarr;](#top)   
 ***
 ## [Roles](#roles)
-* DonationAdmin: CRUD operations on scheme, donation, gift, issuing gift, .   
+* DonationAdmin: CRUD operations on scheme, donation, gift, issuing gift.   
 [Top&uarr;](#top)   
 ***
 ## [Creating Scheme](#creating-scheme)   
