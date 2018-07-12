@@ -6,7 +6,7 @@
 [Issuing Gift to Donor](#issuing-gift-to-donor)   
 ***
 ## [Purpose](#purpose) 
-To take care of the human resource issues across various departments of the temple.   
+To manage the donation schemes and gifts.   
 [Top&uarr;](#top)   
 ***
 ## [Roles](#roles)
