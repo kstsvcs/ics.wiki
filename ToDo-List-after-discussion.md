@@ -19,3 +19,4 @@
 19. Login as patron care. Central Contacts tab gives error 'Field or property 'R' cannot be found on object of type 'org.springframework.security.web.access.expression.WebSecurityExpressionRoot''.
 20. MB: mb admin has to be created by a different mechanism through icsuser (tenant)   
 by icsadmin (host)
+21. Mechanism for migration from one server to another should be made.
