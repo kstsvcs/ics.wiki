@@ -408,11 +408,11 @@ B. _IndividualCourse List for Course_:
 * EMAIL: (Button) Clicking this button opens a dialog through which email can be sent to the selected individuals.
    
 C. _Payment(s) for Individual_: 
-* Amount: ()
-* Mode: ()
-* Details: ()
-* Date: ()
-* Reference: ()
+* Amount: (BigDecimal) Amount paid by the selected individual
+* Mode: () Mode of payment - Can be one of 'AgainstDonation', 'Card', 'Cash', 'Cheque', 'DirectDeposit', 'ECS', 'Kind', 'NEFT', 'ONLINE', 'RTGS', 'Transfer'
+* Details: () Details of the payment made
+* Date: () Date of payment
+* Reference: () Auto generated reference number
       
     [Top&uarr;](#topics-covered)   
 ***
