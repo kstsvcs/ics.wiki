@@ -419,5 +419,20 @@ D. _Event List_:
 * StartDate: () Start date and time of the Event   
 * End Date: () End date and time of the Event   
 * Contact Person: () Contact person for the Event   
+   
+E. _Event Participant List_:   
+* IcsId: () IcsId of the Event Participant   
+* Name: () Name of the Event Participant   
+* Gender: () Gender of the Event Participant   
+* DoB: () DoB of the Event Participant   
+* Family: () Family of the Event Participant   
+* Counsellor: () Counsellor of the Event Participant   
+* Invited: () Whether the Event Participant is invited for the Event   
+* Confirmed: () Whether the Event Participant has confirmed his/her attendance for the Event   
+* Attended: () Whether the Event Participant has attended the Event   
+* Comments: () Can be any text   
+* RegCode:   
+* Role:   
+* RCS:   
     [Top&uarr;](#topics-covered)   
 ***
