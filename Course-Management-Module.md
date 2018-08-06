@@ -6,10 +6,11 @@
 [Creating a Department](#creating-a-department)   
 [Creating Individual Admin and Assigning to Role](#creating-individual-admin-and-assigning-to-role)   
 [Creating Course Admin by Individual Admin](#creating-course-admin-by-individual-admin)   
-[Assigning Individual to Course Admin Role by System Admin](#assigning-individual-to-course-admin-role-by-system-admin)
+[Assigning Individual to Course Admin Role by System Admin](#assigning-individual-to-course-admin-role-by-system-admin)   
 [Creating a MasterCourse](#creating-a-masterCourse)   
 [Creating a Course](#creating-a-course)   
 [Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
+[Viewing Course Manager and Course Coordinator for the Course](#viewing-course-manager-and-course-coordinator-for-the-course)   
 [Adding Instructors for the Course](#adding-instructors-for-the-course)   
 [Updating Instructors for the Course](#updating-instructors-for-the-course)   
 [Adding Content for the Course](#adding-content-for-the-course)   
@@ -129,6 +130,30 @@ Course can be created in 2 ways:
 2. Select a course from the Course List grid.
 3. Click on the Assign button at the bottom of the grid.
 4. Enter the Course Manager and Course Coordinator on the dialog opened and click the Assign button on the dialog.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Viewing Course Manager and Course Coordinator for the Course](#viewing-course-manager-and-course-coordinator-for-the-course)   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
+The Course Manager and Course Coordinator will be listed in the 'Instructor List for the Course' grid.      
+    [Top&uarr;](#topics-covered)   
+***
+## [Assigning Coordinators for the Course](#assigning-coordinators-for-the-course)   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select a course from the Course List grid.
+4. Click on the AC button at the bottom of the grid.
+5. On the 'Add Coordinator' dialog opened, select the role(s) and enter the Individual and click the Submit button.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Viewing Coordinators for the Course](#viewing-coordinators-for-the-course)   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
+The Coordinator(s) will be listed in the 'Instructor List for the Course' grid.      
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Instructors for the Course](#adding-instructors-for-the-course)
