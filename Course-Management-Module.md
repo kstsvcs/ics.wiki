@@ -125,6 +125,10 @@ Course can be created in 2 ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
+1. Login with the role Course Admin.   
+2. Select a course from the Course List grid.
+3. Click on the Assign button at the bottom of the grid.
+4. Enter the Course Manager and Course Coordinator on the dialog opened and click the Assign button on the dialog.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Instructors for the Course](#adding-instructors-for-the-course)
