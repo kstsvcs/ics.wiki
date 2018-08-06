@@ -9,6 +9,7 @@
 [Assigning Individual to Course Admin Role by System Admin](#assigning-individual-to-course-admin-role-by-system-admin)
 [Creating a MasterCourse](#creating-a-masterCourse)   
 [Creating a Course](#creating-a-course)   
+[Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
 [Adding Instructors for the Course](#adding-instructors-for-the-course)   
 [Updating Instructors for the Course](#updating-instructors-for-the-course)   
 [Adding Content for the Course](#adding-content-for-the-course)   
@@ -111,9 +112,19 @@ Master Course can be created in 2 ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating a Course](#creating-a-course)
+Course can be created in 2 ways:   
+**By Adding Record**   
 1. Login with the role Course Admin.   
 2. Click on the + button at the bottom of the Course List grid.   
 3. Enter the details on the Add Record dialog and click Submit.    
+   
+**Bulk Upload**   
+1. Login with the role Course Admin.   
+2. Click on the 'UploadCourse' button at the bottom of the Course List grid.   
+3. Select the file and click on the 'Upload' button on the dialog.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Instructors for the Course](#adding-instructors-for-the-course)
