@@ -11,6 +11,8 @@
 [Creating a Course](#creating-a-course)   
 [Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
 [Viewing Course Manager and Course Coordinator for the Course](#viewing-course-manager-and-course-coordinator-for-the-course)   
+[Assigning Coordinators for the Course](#assigning-coordinators-for-the-course)   
+[Viewing Coordinators for the Course](#viewing-coordinators-for-the-course)   
 [Adding Instructors for the Course](#adding-instructors-for-the-course)   
 [Updating Instructors for the Course](#updating-instructors-for-the-course)   
 [Adding Content for the Course](#adding-content-for-the-course)   
