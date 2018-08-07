@@ -261,7 +261,7 @@ Events can be added in two ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Event](#updating-event)
-1. Login with the role Course Admin.
+1. Login with the role Course Admin.   
 2. Select the Course in the Course List grid.   
 3. Select Event in the Event List grid.   
 4. Click on the update (pencil) button at the bottom of the grid.   
@@ -269,7 +269,7 @@ Events can be added in two ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Deleting Event](#deleting-event)
-1. Login with the role Course Admin.
+1. Login with the role Course Admin.   
 2. Select the Course in the Course List grid.   
 3. Select Event in the Event List grid.   
 4. Click on the delete button at the bottom of the grid.   
