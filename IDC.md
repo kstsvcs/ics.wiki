@@ -3,6 +3,10 @@
 [Purpose](#purpose)   
 [Using the Course Management Module for IDC](#using-the-course-management-module-for-idc)   
 [Creating a Course](#creating-a-course)   
+[Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
+[Viewing Course Manager and Course Coordinator for the Course](#viewing-course-manager-and-course-coordinator-for-the-course)   
+[Assigning Coordinators for the Course](#assigning-coordinators-for-the-course)   
+[Viewing Coordinators for the Course](#viewing-coordinators-for-the-course)   
 [Adding Instructors for the Course](#adding-instructors-for-the-course)   
 [Updating Instructors for the Course](#updating-instructors-for-the-course)   
 [Adding Content for the Course](#adding-content-for-the-course)   
@@ -62,45 +66,85 @@ For entering data for the IDC course, following steps are followed:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Creating a Course](#creating-a-course)
-1. Login with the role Course Admin.
-2. Click on the + button at the bottom of the Course List grid.
+Course can be created in 2 ways:   
+**By Adding Record**   
+1. Login with the role Course Admin.   
+2. Click on the + button at the bottom of the Course List grid.   
 3. Enter the details on the Add Record dialog and click Submit.    
+   
+**Bulk Upload**   
+1. Login with the role Course Admin.   
+2. Click on the 'UploadCourse' button at the bottom of the Course List grid.   
+3. Select the file and click on the 'Upload' button on the dialog.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Assigning Course Manager and Course Coordinator for the Course](#assigning-course-manager-and-course-coordinator-for-the-course)   
+1. Login with the role Course Admin.   
+2. Select a course from the Course List grid.
+3. Click on the Assign button at the bottom of the grid.
+4. Enter the Course Manager and Course Coordinator on the dialog opened and click the Assign button on the dialog.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Viewing Course Manager and Course Coordinator for the Course](#viewing-course-manager-and-course-coordinator-for-the-course)   
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid.   
+The Course Manager and Course Coordinator will be listed in the 'Instructor List for the Course' grid.      
+    [Top&uarr;](#topics-covered)   
+***
+## [Assigning Coordinators for the Course](#assigning-coordinators-for-the-course)   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select a course from the Course List grid.
+4. Click on the AC button at the bottom of the grid.
+5. On the 'Add Coordinator' dialog opened, select the role(s) and enter the Individual and click the Submit button.   
+    [Top&uarr;](#topics-covered)   
+***
+## [Viewing Coordinators for the Course](#viewing-coordinators-for-the-course)   
+1. Click on the MasterCourse link on the Course page.   
+2. Select Master Course in the Master Course List grid.   
+3. Select the Course in the Course List grid.   
+The Coordinator(s) will be listed in the 'Instructor List for the Course' grid.      
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Instructors for the Course](#adding-instructors-for-the-course)
-1. Click on the MasterCourse link on the Course page.   
-2. Select 'IDC' in the Master Course List grid.   
-3. Select the Course in the Course List grid.   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select 'IDC' in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
 There are two ways to add instructors:   
 a. Click the + button at the bottom of the Instructor List grid, add details on the 'Add New Instructor' dialog opened and click Submit.
 b. Click the 'ByRole' button at the bottom of the Instructor List grid, select the role(s) in the dialog opened and click Submit.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Instructors for the Course](#updating-instructors-for-the-course)
-1. Click on the MasterCourse link on the Course page.
-2. Select Master Course in the Master Course List grid.
-3. Select the Course in the Course List grid.
-4. Select the Instructor in the Instructor List grid.
-4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.
+3. Select Master Course in the Master Course List grid.
+4. Select the Course in the Course List grid.
+5. Select the Instructor in the Instructor List grid.
+6. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Content for the Course](#adding-content-for-the-course)
-1. Click on the MasterCourse link on the Course page.
-2. Select IDC in the Master Course List grid.
-3. Select the Course in the Course List grid.
-4. Click the + button at the bottom of the Content List grid, add details on the dialog opened and click Submit.   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.
+3. Select IDC in the Master Course List grid.
+4. Select the Course in the Course List grid.
+5. Click the + button at the bottom of the Content List grid, add details on the dialog opened and click Submit.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Content for the Course](#updating-content-for-the-course)
-1. Click on the MasterCourse link on the Course page.
-2. Select IDC in the Master Course List grid.
-3. Select the Course in the Course List grid.
-4. Select the Content in the Content List grid.
-4. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
+1. Login with the role Course Admin.   
+2. Click on the MasterCourse link on the Course page.
+3. Select IDC in the Master Course List grid.
+4. Select the Course in the Course List grid.
+5. Select the Content in the Content List grid.
+6. Click on the Update (pencil) button at the bottom of the grid, make the modifications and click save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Individuals for the Course](#adding-individuals-for-the-course)   
-Login with the role Course Admin.   
+Login with the role Course Admin or Registration Coordinator.   
 Individuals attending the course can be added in 5 ways (Adding By Individual is recommended):   
 **Adding record using the + button on the grid**   
 1. Select the Course in the Course List grid.
@@ -131,9 +175,10 @@ Individuals attending the course can be added in 5 ways (Adding By Individual is
     [Top&uarr;](#topics-covered)   
 ***
 ## [Making Payment for the Course](#making-payment-for-the-course)
-1. Select the course in the 'Course List' grid.
-2. Select the individual in the 'Individuals Course List' grid and click the Pay button at the bottom of the grid.
-3. Enter the details on the Payment Reference dialog and click the Submit button.   
+1. Login with the role Course Admin or Payment Coordinator.   
+2. Select the course in the 'Course List' grid.
+3. Select the individual in the 'Individuals Course List' grid and click the Pay button at the bottom of the grid.
+4. Enter the details on the Payment Reference dialog and click the Submit button.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Exporting Individuals](#exporting-individuals)
@@ -147,13 +192,15 @@ Individuals attending the course can be added in 5 ways (Adding By Individual is
     [Top&uarr;](#topics-covered)   
 ***
 ## [Printing the Payments](#printing-the-payments)
-1. Select Course from the Course List grid.
-2. Select the Individual from the 'Individuals Course List' grid.
-3. Select the Payment in the Payment(s) List grid.
-4. Click on the Print button at the bottom of the grid.   
+1. Login with the role Course Admin or Payment Coordinator.   
+2. Select Course from the Course List grid.
+3. Select the Individual from the 'Individuals Course List' grid.
+4. Select the Payment in the Payment(s) List grid.
+5. Click on the Print button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Events](#adding-events)
+Login with the role Course Admin.   
 Events can be added in two ways:
 **By adding Record**
 1. Select the Course in the Course List grid.
@@ -167,16 +214,18 @@ Events can be added in two ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Event](#updating-event)
-1. Select the Course in the Course List grid.
-2. Select Event in the Event List grid.
-3. Click on the update (pencil) button at the bottom of the grid.
-4. Modify the fields and click the save button at the bottom of the grid.   
+1. Login with the role Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click on the update (pencil) button at the bottom of the grid.   
+5. Modify the fields and click the save button at the bottom of the grid.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Deleting Event](#deleting-event)
-1. Select the Course in the Course List grid.
-2. Select Event in the Event List grid.
-3. Click on the delete button at the bottom of the grid.   
+1. Login with the role Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click on the delete button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Downloading Attendance Sheet for the Event](#downloading-attendance-sheet-for-the-event)
