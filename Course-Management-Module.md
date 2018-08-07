@@ -239,13 +239,15 @@ Individuals attending the course can be added in 5 ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Printing the Payments](#printing-the-payments)
-1. Select Course from the Course List grid.   
-2. Select the Individual from the 'Individuals Course List' grid.   
-3. Select the Payment in the Payment(s) List grid.   
-4. Click on the Print button at the bottom of the grid.   
+1. Login with the role Course Admin or Payment Coordinator.   
+2. Select Course from the Course List grid.   
+3. Select the Individual from the 'Individuals Course List' grid.   
+4. Select the Payment in the Payment(s) List grid.   
+5. Click on the Print button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Events](#adding-events)
+Login with the role Course Admin.   
 Events can be added in two ways:   
 **By adding Record**   
 1. Select the Course in the Course List grid.   
@@ -259,29 +261,33 @@ Events can be added in two ways:
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Event](#updating-event)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Click on the update (pencil) button at the bottom of the grid.   
-4. Modify the fields and click the save button at the bottom of the grid.    
+1. Login with the role Course Admin.
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click on the update (pencil) button at the bottom of the grid.   
+5. Modify the fields and click the save button at the bottom of the grid.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Deleting Event](#deleting-event)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Click on the delete button at the bottom of the grid.   
+1. Login with the role Course Admin.
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click on the delete button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Downloading Attendance Sheet for the Event](#downloading-attendance-sheet-for-the-event)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Click the DA button at the bottom of the grid.    
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click the DA button at the bottom of the grid.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Uploading Attendance Sheet for the Event](#uploading-attendance-sheet-for-the-event)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Click the UA button at the bottom of the grid.   
-4. Select the csv file and upload.   
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click the UA button at the bottom of the grid.   
+5. Select the csv file and upload.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Uploading Event Participant from Individual Course](#uploading-event-participant-from-individual-course)
@@ -289,83 +295,94 @@ A. If Individuals for course are selected and Events are also selected, then the
 B. If Individuals for course are selected and Event is not selected, then the selected individuals for course are added to all the listed events.   
 C. If Individuals for course are not selected and Events are selected, then all the listed individuals for course are added to the selected events.   
    
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Click the UEP button at the bottom of the grid.    
+1. Login with the role Registration Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Click the UEP button at the bottom of the grid.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Deleting Event Participant(s)](#deleting-event-participants)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the delete button at the bottom of the grid.   
+1. Login with the role Registration Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the delete button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Marking the Event Participant(s) as Invited](#marking-the-event-participants-as-invited)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the Inv button at the bottom of the grid.   
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the Inv button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Marking the Event Participant(s) as Confirmed](#marking-the-event-participants-as-confirmed)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the Conf button at the bottom of the grid.   
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the Conf button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Marking the Event Participant(s) Apologies](#marking-the-event-participants-apologies)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the Apo button at the bottom of the grid.   
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the Apo button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Marking the Event Participant(s) as Attended](#marking-the-event-participants-as-attended)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the Att button at the bottom of the grid.   
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the Att button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Marking the Event Participant(s) as Absent](#marking-the-event-participants-as-absent)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the Abs button at the bottom of the grid.    
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the Abs button at the bottom of the grid.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Comments for the Event Participant(s)](#updating-comments-for-the-event-participants)
-1. Select the Course in the Course List grid.   
-2. Select Event in the Event List grid.   
-3. Select the Event Participant(s) in the Event Participant List grid.   
-3. Click the Comm button at the bottom of the grid.   
-4. Enter the comments in the dialog opened and submit.    
+1. Login with the role Attendance Coordinator or Course Admin.   
+2. Select the Course in the Course List grid.   
+3. Select Event in the Event List grid.   
+4. Select the Event Participant(s) in the Event Participant List grid.   
+5. Click the Comm button at the bottom of the grid.   
+6. Enter the comments in the dialog opened and submit.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding Assessment](#adding-assessment)
-1. Click on the MasterCourse link on the Course page.   
-2. Select Master Course in the Master Course List grid.   
-3. Select the Course in the Course List grid.   
-4. Click the + button at the bottom of the Assessment List grid.   
-5. Enter the details on the dialog opened and click submit.   
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
+5. Click the + button at the bottom of the Assessment List grid.   
+6. Enter the details on the dialog opened and click submit.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating Assessment](#updating-assessment)
-1. Click on the MasterCourse link on the Course page.   
-2. Select Master Course in the Master Course List grid.   
-3. Select the Course in the Course List grid.   
-4. Select the Assessment in the Assessment List grid.   
-5. Click the update (pencil) button at the bottom of the grid.   
-6. Modify the fields and click the save button at the bottom of the grid.   
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
+5. Select the Assessment in the Assessment List grid.   
+6. Click the update (pencil) button at the bottom of the grid.   
+7. Modify the fields and click the save button at the bottom of the grid.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Adding IndividualAssessment](#adding-individualassessment)
-1. Click on the MasterCourse link on the Course page.   
-2. Select Master Course in the Master Course List grid.    
-3. Select the Course in the Course List grid.    
-4. Select the Assessment in the Assessment List grid.   
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.    
+4. Select the Course in the Course List grid.    
+5. Select the Assessment in the Assessment List grid.   
 There are two ways of adding the IndividualAssessment:   
 **Adding Record**  
 Click the + button at the bottom of the IndividualAssessment List grid, enter the details on the dialog opened and click submit.   
@@ -374,32 +391,36 @@ Click the UIA button at the bottom of the Assessment List grid and enter the Ind
     [Top&uarr;](#topics-covered)   
 ***
 ## [Updating IndividualAssessment](#updating-individualassessment)
-1. Click on the MasterCourse link on the Course page.   
-2. Select Master Course in the Master Course List grid.   
-3. Select the Course in the Course List grid.   
-4. Select the Assessment in the Assessment List grid.   
-5. Select the IndividualAssessment in the IndividualAssessment List grid.    
-6. Click the update (pencil) button at the bottom of the grid.   
-7. Modify the fields and click the save button at the bottom of the grid.    
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
+5. Select the Assessment in the Assessment List grid.   
+6. Select the IndividualAssessment in the IndividualAssessment List grid.    
+7. Click the update (pencil) button at the bottom of the grid.   
+8. Modify the fields and click the save button at the bottom of the grid.    
     [Top&uarr;](#topics-covered)   
 ***
 ## [Setting Assessment Date, Comments and Status for IndividualAssessment](#setting-assessment-date-comments-and-status-for-individualassessment)
-1. Click on the MasterCourse link on the Course page.   
-2. Select Master Course in the Master Course List grid.   
-3. Select the Course in the Course List grid.   
-4. Select the Assessment in the Assessment List grid.   
-5. Select the IndividualAssessment in the IndividualAssessment List grid.   
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Click on the MasterCourse link on the Course page.   
+3. Select Master Course in the Master Course List grid.   
+4. Select the Course in the Course List grid.   
+5. Select the Assessment in the Assessment List grid.   
+6. Select the IndividualAssessment in the IndividualAssessment List grid.   
 Assessment Date, Comments and Status can be set for IndividualAssessment by clicking the setAD, setComm and setStatus buttons respectively at the bottom of the grid and entering details in the dialog opened and clicking Submit.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Uploading Score Sheet](#uploading-score-sheet)
-1. Choose csv file with Column Sequence-> IcsId, AssessmentName, Individual, Language, AssessmentDate, Score, ScoreCode, CertificateCode, CertificateComments, Comments, Status, Cert.Issued.   
-2. Click the Upload Score button.   
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Choose csv file with Column Sequence-> IcsId, AssessmentName, Individual, Language, AssessmentDate, Score, ScoreCode, CertificateCode, CertificateComments, Comments, Status, Cert.Issued.   
+3. Click the Upload Score button.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Downloading Score Sheet](#downloading-score-sheet)
-1. Select the Assessment from Assessment grid.   
-2. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.     
+1. Login with the role Assessment Coordinator or Course Admin.   
+2. Select the Assessment from Assessment grid.   
+3. Click on the DS button at the bottom of the grid. Score sheet will be displayed for printing.     
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)
