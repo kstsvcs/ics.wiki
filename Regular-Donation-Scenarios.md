@@ -1,4 +1,4 @@
-## Adding the commitment
+## Adding the commitment in ICS
 1. The donor fills a form in which there are following fields:   
 Donor name   
 Address   
