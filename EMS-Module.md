@@ -18,7 +18,7 @@ To manage expenses across various departments of the temple.
 ***
 ## [Roles](#roles)
 * HOD(ROLE_CC_OWNER): HOD running the department raises EAR (Expense Approval Request).
-* VH(ROLE_CG_OWNER): Vertical Head approves / rejects the EAR.
+* VH(ROLE_CG_OWNER): Vertical Head approves / rejects the EAR. Cost category owner creates vertical head.   
 * CostCategoryOwner(ROLE_COSTCAT_OWNER): Configure all costcenters under a cost category.
 * Accounts Admin(ROLE_FINANCE): 
 * Finance Head(ROLE_FINANCE_HEAD): configure everything for all costcategory.   
