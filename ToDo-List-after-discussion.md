@@ -20,4 +20,6 @@
 20. MB: mb admin has to be created by a different mechanism through icsuser (tenant)   
 by icsadmin (host)
 21. Mechanism for migration from one server to another should be made.
-22. Jivadaya - For ackpay, donation record does not get created if donation module is not selected while bootupcentre. Error in challanservice @ line # 494.
+22. Jivadaya - For ackpay, donation record does not get created if donation module is not selected while bootupcentre. Error in challanservice @ line # 494.   
+23. Auto approval of ear. ear and err will get created automatically   
+24. vouchers shd get auto created.
