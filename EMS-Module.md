@@ -2,6 +2,7 @@
 [Purpose](#purpose)   
 [Roles](#roles)  
 [Structure](#structure)   
+[Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Processes](#processes)   
 --[EAR Process](#ear-process)   
 --[ERR Process](#err-process)   
@@ -50,6 +51,28 @@ Cost centers are of three types:
 **A Cost Center is first created in Tally and then in ICS.**   
 [Top&uarr;](#top)   
 ***
+## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
+1. Login with a user with role AccountsAdmin.   
+2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.   
+3. Click on 'New CostCategory' button and create a new cost category.   
+4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.   
+5. Fill in the details and create a cost center.     
+Department and Scheme with the same name as newly created cost center will also be created automatically.    
+    [Top&uarr;](#topics-covered)   
+***
+## Creating Users
+1. Login with the role System Admin.   
+2. Create the following individuals: Vertical head (cost group owner), cost category owner, cost center owner, voucher entry person / accounts user.   
+3. Go to Roles tab and assign the users to the roles as follows:   
+Vertical head (cost group owner) - CostGroupOwner   
+Cost Category Owner - CostCategoryOwner   
+Cost Center Owner - CostCenterOwner   
+Voucher Entry Person / Accounts User - VoucherEntry and AccountsUser   
+4. Login as Cost Category Owner.   
+5. Go to Expense Management.   
+6. Click on the 'VerticalHead/Department' link.   
+7. Click on the 'NewVertical' button at the bottom of the List of Verticals grid.   
+8. Enter the details on the opened dialog and click Submit.   
 ## [Processes](#processes)
 Following is the procedure to get the expense for a department approved:   
 ### [EAR Process](#ear-process)   
