@@ -3,6 +3,7 @@
 [Roles](#roles)  
 [Structure](#structure)   
 [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
+[Creating Users](#creating-users)   
 [Processes](#processes)   
 --[EAR Process](#ear-process)   
 --[ERR Process](#err-process)   
@@ -60,7 +61,7 @@ Cost centers are of three types:
 Department and Scheme with the same name as newly created cost center will also be created automatically.    
     [Top&uarr;](#topics-covered)   
 ***
-## Creating Users
+## [Creating Users](#creating-users)
 1. Login with the role System Admin.   
 2. Create the following individuals: Vertical head (cost group owner), cost category owner, cost center owner, voucher entry person / accounts user.   
 3. Go to Roles tab and assign the users to the roles as follows:   
