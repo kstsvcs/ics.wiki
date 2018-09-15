@@ -54,10 +54,10 @@
 2. Click on the Add New Counsellee button in the menu bar.
 3. On the next page, enter the required details and click on the Add button.
 4. The counsellee will be added in the DQ Pending List.
-5. Login with a user with the roles data clean and nvcc admin.
+5. Login with a user with the roles individual admin + donation admin.
 6. Click on the Pending DQ tab.
 7. Select the counsellee from the DQ Pending List and click on the MatchRecord button.
-8. On the Match Results page, click on the matching individual.
+8. On the Match Results page, click on the matching individual against Unique Matches.
 9. Now login as the CongregationCounselor. The counsellee will appear in the counsellee list.   
 [Top&uarr;](#top)
 ***
