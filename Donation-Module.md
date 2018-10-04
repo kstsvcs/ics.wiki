@@ -26,7 +26,6 @@
 --[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
 [Returning a Receipt Book](#returning-a-receipt-book)   
-[Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Creating Scheme](#creating-scheme)   
 [Configuration](#configuration)   
 --[Creating Dummy Receipt](#creating-dummy-receipt)   
