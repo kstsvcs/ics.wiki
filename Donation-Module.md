@@ -236,15 +236,6 @@ The donations are entered on the Bulk Donation page. The AutoReturn check box is
 If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
     [Top&uarr;](#topics-covered)   
 ***
-## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
-1. Login with a user with role AccountsAdmin.   
-2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.   
-3. Click on 'New CostCategory' button and create a new cost category.   
-4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.   
-5. Fill in the details and create a cost center.     
-Department and Scheme with the same name as newly created cost center will also be created automatically.    
-    [Top&uarr;](#topics-covered)   
-***
 ## [Creating Scheme](#creating-scheme)   
 1. Login with a user with role DonationAdmin.   
 2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
