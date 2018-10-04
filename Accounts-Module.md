@@ -1,6 +1,7 @@
 #### [Top](#top)ics covered   
 [Purpose](#purpose)   
 [Roles](#roles)   
+[Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
 [Cashbox](#cashbox)   
 [Uploading DTR in Tally](#uploading-dtr-in-tally)   
 [Settlement](#settlement)   
@@ -16,6 +17,15 @@ Roles involved in this module:
 2. AccountsManager    
 3. AccountsUser   
 [Top&uarr;](#top)   
+***
+## [Creating Cost Category and Cost Center](#creating-cost-category-and-cost-center)   
+1. Login with a user with role AccountsAdmin.   
+2. Go to 'Cost Center' tab and click on the 'CostCategory List' button on the menu bar.   
+3. Click on 'New CostCategory' button and create a new cost category.   
+4. Go to 'Cost Center' tab and click on the 'New CostCenter' button on the menu bar.   
+5. Fill in the details and create a cost center.     
+Department and Scheme with the same name as newly created cost center will also be created automatically.    
+    [Top&uarr;](#topics-covered)   
 ***
 ## [Cashbox](#cashbox)
 1. Login as AccountsManager(?).   
