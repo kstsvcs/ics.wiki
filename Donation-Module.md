@@ -40,6 +40,7 @@ To receive Laxmi
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
 ## [Accepting Donations](#accepting-donations)   
+If donation is to be given to different cost center, then proper cost category and cost center has to be configured through accounts module.   
 ### Donations can be accepted in seven ways:   
 ### [A. By walk-in donor](#a-by-walk-in-donor)   
 ![Walk-in donors](https://cloudinary.com/console/media_library/asset/image/upload/Donation_Workflow_By_walk-in_donors.jpg "Walk-in donors")   
