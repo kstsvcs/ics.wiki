@@ -244,35 +244,14 @@ If the collector wants to deposit some collection and receipts in the seva offic
 _Cost Center should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
     [Top&uarr;](#topics-covered)   
 ***
-## [Configuration](#configuration)   
-### [Creating Dummy Receipt](#creating-dummy-receipt)   
-Execute the following scripts in the database:   
-insert into receipt_book (book_serial_number, starting_receipt_number, num_pages, creator, updator) values(-1, -1, -1, 'System', 'System');   
-insert into receipt (receipt_book_id, receipt_number, is_blank, creator, updator) values ((select id from receipt_book where book_serial_number = -1 and num_pages = -1), '-1', false, 'System', 'System');   
-### [Creating Dummy Donor for Service Center](#creating-dummy-donor-for-service-center)   
-If cost center is a service center:   
-1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individual.   
-3. Go to role/gridlist page.   
-4. Select the role ACKDONOR and assign the individual created in #2 and the department for which donation record is to be created.    
-### [Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)   
-1. Login as icsadmin.    
-2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'Dummy Donor for daily transactions'.
-### [Creating Default Collector](#creating-default-collector)
-1. Login as icsadmin.   
-2. Advanced tab -> icsUser -> New Individual -> Create an individual with the name 'New Temple Office' if loggedInCentre = null else 'Default Collector'.   
-    [Top&uarr;](#topics-covered)     
-***
-## [Creating users for the Donation module](#creating-users-for-the-donation-module)   
-1. The centre_role domain is used for particular centre. Centre type should be 'MainCentre' in the database. For ex.,<br>
--- mark the Pune centre as MainCentre<br>   
-update centre set type='MainCentre' where name='Pune';    
-2. Write a query so that the roles with cateogry 'System' are seen in the role/gridlist for the logged in centre. <br>
-insert into centre_role (centre_id,role_id,version,date_created,last_updated) select (select id from centre where type='MainCentre'),id,0,'2016-01-01 00:00:00','2016-01-01 00:00:00' from role where category='System';   
-3. Login with a individual with ICS role as ROLE_ADMIN. Create an individual and assign him to the role AdminUser through role/gridlist page. Login id will be assigned to the individual.   
-4. To create all the individuals with their respective roles mentioned below, the roles should be visible in the role/gridlist. For this, the role should have category 'System' in the role table. With the user with ics role as ROLE_ADMIN, under Advanced tab, go to 'Centre Role' and create a centre_role record for the role for the particular centre.   
-5. Login with the above generated login id in #3. Create an individual and from the role/gridlist page assign him to the role 'Receiver'.   
-6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively and assign department to the individual with the role 'Donation Executive'.   
+## [Creating users for the Donation module](#creating-users-for-the-donation-module)    
+1. Login as system admin.   
+2. Create an individual from the Individual tab.   
+3. From ROLE tab, select the role 'Receiver' in the Roles grid.   
+4. Click on the AssignIndividual button at the bottom of the grid.   
+5. On the 'Add Role to Individual' dialog, enter the individual name created in #2 above in the Individual field.   
+6. Select the Centre and Department and click the Assign button. Login id will be assigned to the individual.        
+6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [Data Model](#data-model)   
