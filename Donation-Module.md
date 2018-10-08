@@ -148,7 +148,7 @@ There are two types of stationary in the seva office. One is for printing the 80
     [Top&uarr;](#topics-covered)   
 ***
 ## [IV. Scheme Membership](#scheme-membership)
-Associating schemes with regular donors helps to send reminders and also for issuing gifts to the donors.   
+Associating schemes with regular donors helps to send reminders, for follow up and also for issuing gifts to the donors.   
 See the section [Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor) under [F. ECS Donations](#e-ecs-donations).   
     [Top&uarr;](#topics-covered)   
 ***
