@@ -332,7 +332,7 @@ _Bulk Donation form_ : It shows the Bulk Donation Entry form, data model for whi
   * New Collector - Name of collector in case if the devotee to whom the receipt book is issued in seva office has further given the receipt book to another collector.   
   * Autoreturn receipt book - to be removed   
   * Receipt No - Receipt number in the receipt book   
-  * Receipt Date - ?   
+  * Receipt Date - Date on which receipt was issued      
   * Amount - Donation Amount    
   * Scheme - Scheme under which the donation is received   
   * Donor Name - Name of the donor   
