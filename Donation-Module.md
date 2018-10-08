@@ -27,11 +27,6 @@
 --[Data Entry](#data-entry)     
 [Returning a Receipt Book](#returning-a-receipt-book)   
 [Creating Scheme](#creating-scheme)   
-[Configuration](#configuration)   
---[Creating Dummy Receipt](#creating-dummy-receipt)   
---[Creating Dummy Donor for Service Center](#creating-dummy-donor-for-service-center)   
---[Creating Dummy Donor for DonationRecord](#creating-dummy-donor-for-donationrecord)   
---[Creating Default Collector](#creating-default-collector)   
 [Creating users for the Donation module](#creating-users-for-the-donation-module)   
 [Data Model](#data-model)   
 ***
