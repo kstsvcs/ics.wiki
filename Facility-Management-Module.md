@@ -30,6 +30,9 @@ All facilities listed in the Facility List grid can be exported to a csv file by
 A facility booking can be done by selecting the facility group first, then selecting a facility and clicking on the + button at the bottom of the Facility Booking List grid.   
 In case if some more facilities are to be added to the existing booking, they can be added by selecting the facility group first, then selecting a facility and clicking on the Add button and entering the Facility Group and Facility Code on the dialog opened and clicking the Submit button.   
 ***
+## Returning a Facility
+
+***   
 ## Facility Rate (Future Enhancement)
 Rate may or may not be applicable for a facility. In case rate is applicable, it can be added by selecting the facility group first, then selecting a facility and clicking on the + button at the bottom of the FacilityRate List grid.   
 In case if the same facility has different rates on different days, for ex., a hall may have some rate on weekdays and another rate on weekends. In that case, 2 records with different rates can be added for FacilityRate. The category field for the first record can be 'WeekDays' and that for the other can be 'WeekEnds'. ValidFrom and ValidTo fields contain the Validity dates for the rates. If the rate is still applicable then the ValidTo field can be kept blank.     
