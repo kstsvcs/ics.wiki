@@ -16,19 +16,20 @@
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
 --[G. Hundi Collection](#g-hundi-collection)   
 [III. Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
-[IV. Reports](#reports)   
-[V. EDTR](#edtr)   
-[VI. Roles and Rights](#roles-and-rights)   
-[VII. Receipt Book Management](#receipt-book-management)   
+[IV. Scheme Membership][#scheme-membership]   
+[V. Reports](#reports)   
+[VI. EDTR](#edtr)   
+[VII. Roles and Rights](#roles-and-rights)   
+[VIII. Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
 --[Issue](#issue)   
 --[Return](#return)   
 --[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
-[VIII. Returning a Receipt Book](#returning-a-receipt-book)   
-[IX. Creating Scheme](#creating-scheme)   
-[X. Creating users for the Donation module](#creating-users-for-the-donation-module)   
-[XI. Data Model](#data-model)   
+[IX. Returning a Receipt Book](#returning-a-receipt-book)   
+[X. Creating Scheme](#creating-scheme)   
+[XI. Creating users for the Donation module](#creating-users-for-the-donation-module)   
+[XII. Data Model](#data-model)   
 ***
 ## [I. Purpose](#purpose)   
 To receive Laxmi   
@@ -146,14 +147,19 @@ There are two types of stationary in the seva office. One is for printing the 80
 4. In case a donor misplaces 80G receipt and wants it again, insert the stationary for non-80G receipt in the printer and click on the RePrintTaxReceipt button.    
     [Top&uarr;](#topics-covered)   
 ***
-## [IV. Reports](#reports)   
+## [IV. Scheme Membership][#scheme-membership]
+Associating schemes with regular donors helps to send reminders and also for issuing gifts to the donors.   
+See the section [Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor) under [F. ECS Donations](#e-ecs-donations).   
+    [Top&uarr;](#topics-covered)   
+***
+## [V. Reports](#reports)   
 Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.   
 1. Go to Reports tab.  
 2. Click on 'Daily Transaction Report' link.   
 3. On the 'Daily Transaction Report' page, enter the details and click Report.   
     [Top&uarr;](#topics-covered)   
 ***
-## [V. EDTR](#edtr)   
+## [VI. EDTR](#edtr)   
 As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations and a print out of the EDTR taken through report are handed over to funds receiver in the accounts office. Each receiver bundles his own cash and cheque collection and hands over to the funds receiver who in the accounts office who cross checks the sum of the Laxmi and entries in the EDTR. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ If the EDTR is ACCEPTED then the funds receiver segregates the Laxmi according to the cost centers.   
 The Laxmi is deposited by the funds depositor to different bank accounts according to the collections of different cost centers.   
 For VOICE, the Laxmi is deposited in the common VOICE account in the bank and distributed next month to each cost center as their budget according to the donations received by each cost center.   
@@ -162,7 +168,7 @@ Login with a user with role AccountsAdmin -> Expense Management tab -> Configura
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
-## [VI. Roles and Rights](#roles-and-rights)   
+## [VII. Roles and Rights](#roles-and-rights)   
 ### Donation Admin   
 Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books.   
 ### Donation Manager   
@@ -183,7 +189,7 @@ Collects funds for the temple. Receipt books can be issued only to individuals w
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
-## [VII. Receipt Book Management](#receipt-book-management)   
+## [VIII. Receipt Book Management](#receipt-book-management)   
 ### [Creation](#creation)   
 1. Login as Donation Admin   
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu.  
@@ -224,7 +230,7 @@ Donation entries can be made either one by one or in bulk.
 4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.   
 5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.   
     [Top&uarr;](#topics-covered)   
-## [VIII. Returning a Receipt Book](#returning-a-receipt-book)   
+## [IX. Returning a Receipt Book](#returning-a-receipt-book)   
 When a collector comes with the collection to the seva office and wants to return the receipt book, the receiver clicks on the QuickReturn button, enters details and clicks on the Return button.   
 The receiptBookIssued status becomes SUBMITTED.   
 In case there is no collection then the receiptBook status becomes BLANK. The receipt book can be re issued to another collector. If there is some collection then the receiptBook status becomes RETURNED.   
@@ -234,7 +240,7 @@ The donations are entered on the Bulk Donation page. The AutoReturn check box is
 If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
     [Top&uarr;](#topics-covered)   
 ***
-## [IX. Creating Scheme](#creating-scheme)   
+## [X. Creating Scheme](#creating-scheme)   
 1. Login with a user with role DonationAdmin.   
 2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
 3. Click on + button at the bottom of the Scheme List grid.   
@@ -242,7 +248,7 @@ If the collector wants to deposit some collection and receipts in the seva offic
 _Cost Center should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
     [Top&uarr;](#topics-covered)   
 ***
-## [X. Creating users for the Donation module](#creating-users-for-the-donation-module)    
+## [XI. Creating users for the Donation module](#creating-users-for-the-donation-module)    
 1. Login as system admin.   
 2. Create an individual from the Individual tab.   
 3. From ROLE tab, select the role 'Receiver' in the Roles grid.   
@@ -252,7 +258,7 @@ _Cost Center should be selected if the scheme has to be visible on the DonationR
 6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
     [Top&uarr;](#topics-covered)   
 ***
-## [XI. Data Model](#data-model)   
+## [XII. Data Model](#data-model)   
  **Individual tab --** It shows Individual list table,data model of this table as follows     
  _Individual List table ::_   
   * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.   
