@@ -16,7 +16,7 @@
 ----[Uploading ECS Donations](#uploading-ecs-donations)   
 --[G. Hundi Collection](#g-hundi-collection)   
 [III. Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
-[IV. Scheme Membership][#scheme-membership]   
+[IV. Scheme Membership](#scheme-membership)   
 [V. Reports](#reports)   
 [VI. EDTR](#edtr)   
 [VII. Roles and Rights](#roles-and-rights)   
@@ -147,7 +147,7 @@ There are two types of stationary in the seva office. One is for printing the 80
 4. In case a donor misplaces 80G receipt and wants it again, insert the stationary for non-80G receipt in the printer and click on the RePrintTaxReceipt button.    
     [Top&uarr;](#topics-covered)   
 ***
-## [IV. Scheme Membership][#scheme-membership]
+## [IV. Scheme Membership](#scheme-membership)
 Associating schemes with regular donors helps to send reminders and also for issuing gifts to the donors.   
 See the section [Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor) under [F. ECS Donations](#e-ecs-donations).   
     [Top&uarr;](#topics-covered)   
