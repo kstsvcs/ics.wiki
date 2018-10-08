@@ -1,5 +1,5 @@
 #### [Top](#top)ics covered
-[Purpose](#purpose)   
+I. [Purpose](#purpose)   
 [Accepting Donations](#accepting-donations)   
 --[A. By walk-in donor](#a-by-walk-in-donor)   
 --[B. Collected by collector](#b-collected-by-collector)    
@@ -30,7 +30,7 @@
 [Creating users for the Donation module](#creating-users-for-the-donation-module)   
 [Data Model](#data-model)   
 ***
-## [Purpose](#purpose)   
+## I. [Purpose](#purpose)   
 To receive Laxmi   
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
 ***
