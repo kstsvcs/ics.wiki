@@ -17,19 +17,21 @@
 --[G. Hundi Collection](#g-hundi-collection)   
 [III. Issuing Receipt to walk-in donor](#issuing-receipt-to-walk-in-donor)   
 [IV. Scheme Membership](#scheme-membership)   
-[V. Reports](#reports)   
-[VI. EDTR](#edtr)   
-[VII. Roles and Rights](#roles-and-rights)   
-[VIII. Receipt Book Management](#receipt-book-management)   
+[V. FollowUp](#followup)   
+[VI. Reports](#reports)   
+[VII. EDTR](#edtr)   
+[VIII. Roles and Rights](#roles-and-rights)   
+[IX. Creating users for the Donation module](#creating-users-for-the-donation-module)   
+[X. Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
 --[Issue](#issue)   
 --[Return](#return)   
 --[QuickReturn](#quickreturn)   
 --[Data Entry](#data-entry)     
-[IX. Returning a Receipt Book](#returning-a-receipt-book)   
-[X. Creating Scheme](#creating-scheme)   
-[XI. Creating users for the Donation module](#creating-users-for-the-donation-module)   
-[XII. Data Model](#data-model)   
+[XI. Returning a Receipt Book](#returning-a-receipt-book)   
+[XII. Creating Scheme](#creating-scheme)   
+[XIII. Life Patron Card](#life-patron-card)   
+[XIV. Data Model](#data-model)   
 ***
 ## [I. Purpose](#purpose)   
 To receive Laxmi   
@@ -84,9 +86,9 @@ The concerned person keeps downloading the bank statements periodically to check
 7. If individual does not exist, go to the Donation Entry page.   
 8. Enter the donation details and create donation.   
     [Top&uarr;](#topics-covered)   
-### [E. By Donation Executive or Patron Care](#d-by-donation-executive-patron-care)   
+### [E. By Donation Executive or Patron Care](#e-by-donation-executive-patron-care)   
 **Donation executive** is the person in every department (for ex., Kitchen, Jivadaya etc.) who is responsible for collecting donations given for that particular department. S/he can collect donations for only her/his department.   
-**Patron Care** person is a person who cultivates people into devotion. People may give her/him donations. It is necessary that a person is approached by only one person from ISKCON for donations and not pestered by many devotees. Patron care person is the contact point of the people whom s/he is cultivating.   
+**Patron Care** person is a person who cultivates people for giving donations. It is necessary that a person is approached by only one person from ISKCON for donations and not pestered by many devotees. Patron care person is the contact point of the people whom s/he is cultivating.   
 Every department has a cost center to maintain budget/expense related transactions. There are schemes under which donations are accepted for each department. For example, there may be a scheme in the Jivadaya department under which there is a discount on the Bhagavad Gita during book distribution marathon.      
 _Donation executive can collect donations under the schemes under his own cost center whereas patron care person can collect donations under any scheme under any cost center._   
 Donation Executive and Patron Care person can create only Donation Records which is later on converted into a Donation by the Donation Admin.   
@@ -111,7 +113,7 @@ When the donation executive / patron care person receives a donation, he follows
 1. Click on the MatchDonor button on the 'Show Donation' page.   
 2. Matching individuals, if any, will be displayed in the list of matching individual(s). Select if any matching individual and click on 'Link to Selected Individual' button. If no matching individuals are listed or if the donor is not one of the listed individuals, then click on the 'Create and Link' button to create the individual and link to the donation.       
     [Top&uarr;](#topics-covered)   
-### [F. ECS Donations](#e-ecs-donations)   
+### [F. ECS Donations](#f-ecs-donations)   
 Donations can be given via ecs by the donors. Accepting ecs donations is done by the following process:   
 #### [Creating user and assigning role](#creating-user-and-assigning-role)   
 1. Login as icsadmin.    
@@ -130,7 +132,7 @@ Click on 'Process Data' and click Ok on the confirmation dialog.
 2. 'Processing DonationRecord' page will be displayed. If the data under Details column in the table is displayed on a white background, then click on 'Upload Data'. Else correct the data in the csv file according to the message in the data under Details column and upload the file again.   
 3. DonationRecord Upload Message will be displayed. If file is uploaded successfully, 'DonationRecord List' link can be clicked to view the donation record and 'CREATE DONATION' link can be clicked to convert the donation record into a donation.   
     [Top&uarr;](#topics-covered)   
-### [G. Hundi Collection](#f-hundi-collection)   
+### [G. Hundi Collection](#g-hundi-collection)   
 If in the donation collected by collector, the donor information is insufficient and donation amount is less, then the donation is marked as Hundi Collection.   
     [Top&uarr;](#topics-covered)   
 ***
@@ -152,14 +154,21 @@ Associating schemes with regular donors helps to send reminders, for follow up a
 See the section [Associating scheme and commitment to the ecs donor](#associating-scheme-and-commitment-to-the-ecs-donor) under [F. ECS Donations](#e-ecs-donations).   
     [Top&uarr;](#topics-covered)   
 ***
-## [V. Reports](#reports)   
+## [V. FollowUp](#followup)
+1. Login as patronCare.   
+2. Go to the Followup tab.   
+3. Click on the 'New Followup' button on the navigation bar.   
+4. Enter the details and click Create.    
+    [Top&uarr;](#topics-covered)   
+***
+## [VI. Reports](#reports)   
 Daily Transaction Report is the report which gives the details of funds received by a receiver in a given date range.   
 1. Go to Reports tab.  
 2. Click on 'Daily Transaction Report' link.   
 3. On the 'Daily Transaction Report' page, enter the details and click Report.   
     [Top&uarr;](#topics-covered)   
 ***
-## [VI. EDTR](#edtr)   
+## [VII. EDTR](#edtr)   
 As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations and a print out of the EDTR taken through report are handed over to funds receiver in the accounts office. Each receiver bundles his own cash and cheque collection and hands over to the funds receiver who in the accounts office who cross checks the sum of the Laxmi and entries in the EDTR. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ If the EDTR is ACCEPTED then the funds receiver segregates the Laxmi according to the cost centers.   
 The Laxmi is deposited by the funds depositor to different bank accounts according to the collections of different cost centers.   
 For VOICE, the Laxmi is deposited in the common VOICE account in the bank and distributed next month to each cost center as their budget according to the donations received by each cost center.   
@@ -168,7 +177,7 @@ Login with a user with role AccountsAdmin -> Expense Management tab -> Configura
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
-## [VII. Roles and Rights](#roles-and-rights)   
+## [VIII. Roles and Rights](#roles-and-rights)   
 ### Donation Admin   
 Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books.   
 ### Donation Manager   
@@ -189,7 +198,17 @@ Collects funds for the temple. Receipt books can be issued only to individuals w
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
-## [VIII. Receipt Book Management](#receipt-book-management)   
+## [IX. Creating users for the Donation module](#creating-users-for-the-donation-module)    
+1. Login as system admin.   
+2. Create an individual from the Individual tab.   
+3. From ROLE tab, select the role 'Receiver' in the Roles grid.   
+4. Click on the AssignIndividual button at the bottom of the grid.   
+5. On the 'Add Role to Individual' dialog, enter the individual name created in #2 above in the Individual field.   
+6. Select the Centre and Department and click the Assign button. Login id will be assigned to the individual.        
+6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
+    [Top&uarr;](#topics-covered)   
+***
+## [X. Receipt Book Management](#receipt-book-management)   
 ### [Creation](#creation)   
 1. Login as Donation Admin   
 2. Click on Advanced tab, then click on ReceiptBookMaster link under 'Master Data Management' in the left menu.  
@@ -230,7 +249,7 @@ Donation entries can be made either one by one or in bulk.
 4. On the 'Create Bulk Donations for Receipt Book' page, enter the receipt book and click Next.   
 5. On the 'Bulk Entry of Donations for Receipt Book', enter the details for the receipt and click Create.   
     [Top&uarr;](#topics-covered)   
-## [IX. Returning a Receipt Book](#returning-a-receipt-book)   
+## [XI. Returning a Receipt Book](#returning-a-receipt-book)   
 When a collector comes with the collection to the seva office and wants to return the receipt book, the receiver clicks on the QuickReturn button, enters details and clicks on the Return button.   
 The receiptBookIssued status becomes SUBMITTED.   
 In case there is no collection then the receiptBook status becomes BLANK. The receipt book can be re issued to another collector. If there is some collection then the receiptBook status becomes RETURNED.   
@@ -240,7 +259,7 @@ The donations are entered on the Bulk Donation page. The AutoReturn check box is
 If the collector wants to deposit some collection and receipts in the seva office and wants to take the receipt book back for further collection, then the donations are entered on the Bulk Donation page with the AutoReturn check box unchecked.   
     [Top&uarr;](#topics-covered)   
 ***
-## [X. Creating Scheme](#creating-scheme)   
+## [XII. Creating Scheme](#creating-scheme)   
 1. Login with a user with role DonationAdmin.   
 2. Click on the Donation tab and click on 'Scheme List' button on the navigation bar.   
 3. Click on + button at the bottom of the Scheme List grid.   
@@ -248,17 +267,11 @@ If the collector wants to deposit some collection and receipts in the seva offic
 _Cost Center should be selected if the scheme has to be visible on the DonationRecord create page with DonationExecutive login. In case if Cost Center and Cost Category do not exist, default Cost Category and Cost Center are created when the first scheme is created and they are assigned to the scheme._   
     [Top&uarr;](#topics-covered)   
 ***
-## [XI. Creating users for the Donation module](#creating-users-for-the-donation-module)    
-1. Login as system admin.   
-2. Create an individual from the Individual tab.   
-3. From ROLE tab, select the role 'Receiver' in the Roles grid.   
-4. Click on the AssignIndividual button at the bottom of the grid.   
-5. On the 'Add Role to Individual' dialog, enter the individual name created in #2 above in the Individual field.   
-6. Select the Centre and Department and click the Assign button. Login id will be assigned to the individual.        
-6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
+## [XIII. Life Patron Card](#life-patron-card)   
+When the donor desires to become a life member, the patronCare devotee gets a form filled by the donor. The form is submitted to donation admin. The donation admin sends the form to Juhu. The form is processed and the card is sent to the center. The donation admin receives the card which he/she sends to the patronCare devotee. The patronCare devotee hands over the card to the donor and gets the acknowledgement signed.   
     [Top&uarr;](#topics-covered)   
 ***
-## [XII. Data Model](#data-model)   
+## [XIV. Data Model](#data-model)   
  **Individual tab --** It shows Individual list table,data model of this table as follows     
  _Individual List table ::_   
   * IcsId -(Long) Its a system generated unique id given to the Individuals when one be a part of ICS.   
