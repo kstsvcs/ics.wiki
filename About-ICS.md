@@ -10,3 +10,8 @@ Users can login into ICS through the login page. The page with appropriate menu 
 5. Forgot Password: Click this button if you have forgotten the password. Enter details on the opened dialog and a link to set a new password will be sent to you.   
 6. Forgot Username: Click this button if you have forgotten the username. Enter details on the opened dialog and your username will be sent to you.  
    
+## Other pages
+There are three icons at the top right corner of every page.   
+1. Logout: Clicking this icon logs the user out of ICS.   
+2. Change Password: Clicking this icon takes the user to the Change Password page.   
+3. Profile: Clicking this icon takes the user to the Update Profile page.   
