@@ -34,7 +34,8 @@ Facility Sets are a set of facilities which are likely to be booked together. Fo
 Each facility falls under some facility group.   
 ### Adding a Facility   
 1. Login as Facility Admin.   
-2. 
+2. Select a facility group in the  Facility Group List grid under which the facility is to be added.   
+3. Enter the details on the dialog opened and click the Submit button.  **Each facility and facility group must have a unique code.**   
 A facility can be added by selecting a facility group and then clicking the + button at the bottom of the Facility List grid, entering the details on the opened dialog and clicking the Submit button. **Each facility and facility group must have a unique code.**   
 A Facility can be modified by selecting the facility and clicking the update (pencil) button at the bottom of the Facility List grid, making the modifications and clicking the save button at the bottom of the grid.   
 Similarly, a Facility can be deleted by selecting the facility and clicking the delete (trash can) button at the bottom of the Facility List grid.   
