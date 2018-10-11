@@ -13,14 +13,28 @@ To enable facility management related procedures.
 Facilities are grouped under facility groups. For ex., all mridangas can be grouped under a facility group called Mridanga, all halls can be grouped under a facility group called Hall.   
 Each facility group can have one or many unique facilities under it. For ex., the facility group Mridanga can have Mridanga01, Mridanga02 etc.; the facility group Hall can have Hall-101, Hall-102 etc. **Each facility has to be under a facility group.**      
 Booking of the facility can then be done.   
+Facility Sets are a set of facilities which are likely to be booked together. For ex., there is a likelihood that karatal, mridanga, sound system and mat are booked together for kirtan / lecture. These facilities can come under a facility set.   
 ***
 ## Facility Group 
-Facility Group can be created by clicking the + button at the bottom of the Facility Group List grid, entering the details on the dialog opened and clicking the Submit button. **Each facility group must have a unique code.**    
-A Facility Group can be modified by selecting the facility group and clicking the update (pencil) button at the bottom of the Facility Group List grid, making the modifications and clicking the save button at the bottom of the grid.   
-Similarly, a Facility Group can be deleted by selecting the facility group and clicking the delete (trash can) button at the bottom of the Facility Group List grid.   
+### Creating a Facility Group   
+1. Login as Facility Admin.   
+2. Click on the + button at the bottom of the Facility Group List grid.   
+3. Enter the details on the dialog opened and click the Submit button. **Each facility group must have a unique code.**      
+### Modifying a Facility Group   
+1. Login as Facility Admin.   
+2. Select the facility group in the Facility Group List grid.   
+3. Click the update (pencil) button at the bottom of the grid.   
+4. Make the modifications and click the save button at the bottom of the grid.   
+### Deleting a Facility Group   
+1. Login as Facility Admin.   
+2. Select the facility group in the Facility Group List grid.   
+3. Click the delete (trash can) button at the bottom of the grid.   
 ***
 ## Facility
 Each facility falls under some facility group.   
+### Adding a Facility   
+1. Login as Facility Admin.   
+2. 
 A facility can be added by selecting a facility group and then clicking the + button at the bottom of the Facility List grid, entering the details on the opened dialog and clicking the Submit button. **Each facility and facility group must have a unique code.**   
 A Facility can be modified by selecting the facility and clicking the update (pencil) button at the bottom of the Facility List grid, making the modifications and clicking the save button at the bottom of the grid.   
 Similarly, a Facility can be deleted by selecting the facility and clicking the delete (trash can) button at the bottom of the Facility List grid.   
