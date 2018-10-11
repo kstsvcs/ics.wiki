@@ -50,12 +50,14 @@ Each facility falls under some facility group.
 Click the Export button at the bottom of the Facility List grid to export the facilities to a csv file.   
 ***
 ## Facility Booking
-
-A facility booking can be done by selecting the facility group first, then selecting a facility and clicking on the + button at the bottom of the Facility Booking List grid.   
-In case if some more facilities are to be added to the existing booking, they can be added by selecting the facility group first, then selecting a facility and clicking on the Add button and entering the Facility Group and Facility Code on the dialog opened and clicking the Submit button.   
+1. Login as Facility Admin.   
+2. Click on the + button at the bottom of the Facility Booking List grid.   
+3. Enter the details on the dialog opened and click the Submit button.   
 ***
 ## Returning a Facility
-
+1. Login as Facility Admin.   
+2. Select the Facility Booking in the Facility Booking List grid.   
+3. Click the Return button at the bottom of the grid.   
 ***   
 ## Facility Rate (Future Enhancement)
 Rate may or may not be applicable for a facility. In case rate is applicable, it can be added by selecting the facility group first, then selecting a facility and clicking on the + button at the bottom of the FacilityRate List grid.   
