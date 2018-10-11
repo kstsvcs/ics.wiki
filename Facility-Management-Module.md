@@ -36,12 +36,21 @@ Each facility falls under some facility group.
 1. Login as Facility Admin.   
 2. Select a facility group in the  Facility Group List grid under which the facility is to be added.   
 3. Enter the details on the dialog opened and click the Submit button.  **Each facility and facility group must have a unique code.**   
-A facility can be added by selecting a facility group and then clicking the + button at the bottom of the Facility List grid, entering the details on the opened dialog and clicking the Submit button. **Each facility and facility group must have a unique code.**   
-A Facility can be modified by selecting the facility and clicking the update (pencil) button at the bottom of the Facility List grid, making the modifications and clicking the save button at the bottom of the grid.   
-Similarly, a Facility can be deleted by selecting the facility and clicking the delete (trash can) button at the bottom of the Facility List grid.   
-All facilities listed in the Facility List grid can be exported to a csv file by clicking the Export button at the bottom of the Facility List grid.    
+### Modifying a Facility   
+1. Login as Facility Admin.   
+2. Select a facility in the Facility List grid.   
+3. Click the update (pencil) button at the bottom of the grid.   
+4. Make the modifications and click the save button at the bottom of the grid.   
+### Deleting a Facility    
+1. Login as Facility Admin.   
+2. Select the facility in the Facility List grid.   
+3. Click the delete (trash can) button at the bottom of the grid.   
+***
+### Exporting Facilities
+Click the Export button at the bottom of the Facility List grid to export the facilities to a csv file.   
 ***
 ## Facility Booking
+
 A facility booking can be done by selecting the facility group first, then selecting a facility and clicking on the + button at the bottom of the Facility Booking List grid.   
 In case if some more facilities are to be added to the existing booking, they can be added by selecting the facility group first, then selecting a facility and clicking on the Add button and entering the Facility Group and Facility Code on the dialog opened and clicking the Submit button.   
 ***
