@@ -1,43 +1,43 @@
 #### [Top](#top)ics covered   
-Purpose     
-About the Facility Management Module Structure   
-Facility Group   
+I. Purpose     
+II. About the Facility Management Module Structure   
+III. Facility Group   
 --Creating a Facility Group   
 --Modifying a Facility Group   
 --Deleting a Facility Group   
-Facility   
+IV. Facility   
 --Adding a Facility   
 --Modifying a Facility   
 --Deleting a Facility    
 --Exporting Facilities   
-Facility Booking   
+V. Facility Booking   
 --Adding a Facility Booking   
 --Modifying a Facility Booking   
 --Deleting a Facility Booking   
 --Returning a Facility   
-FacilityRate   
+VI. FacilityRate   
 --Adding Rate to Facility   
 --Modifying Facility Rate   
 --Deleting Facility Rate   
-Payment(s)   
+VII. Payment(s)   
 --Adding a Payment   
 --Modifying a Payment   
 --Deleting a Payment   
 --Printing a Payment Receipt   
-Facility Sets   
+VIII. Facility Sets   
 --Creating a Facility Set   
 --Issuing from Set   
 ***
-## Purpose 
+## I. Purpose 
 To enable facility management related procedures.   
 ***
-## About the Facility Management Module Structure
+## II. About the Facility Management Module Structure
 Facilities are grouped under facility groups. For ex., all mridangas can be grouped under a facility group called Mridanga, all halls can be grouped under a facility group called Hall.   
 Each facility group can have one or many unique facilities under it. For ex., the facility group Mridanga can have Mridanga01, Mridanga02 etc.; the facility group Hall can have Hall-101, Hall-102 etc. **Each facility has to be under a facility group.**      
 Booking of the facility can then be done.   
 Facility Sets are a set of facilities which are likely to be booked together. For ex., there is a likelihood that karatal, mridanga, sound system and mat are booked together for kirtan / lecture. These facilities can come under a facility set.   
 ***
-## Facility Group 
+## III. Facility Group 
 ### Creating a Facility Group   
 1. Login as Facility Admin.   
 2. Click on the + button at the bottom of the Facility Group List grid.   
@@ -52,7 +52,7 @@ Facility Sets are a set of facilities which are likely to be booked together. Fo
 2. Select the facility group in the Facility Group List grid.   
 3. Click the delete (trash can) button at the bottom of the grid.   
 ***
-## Facility
+## IV. Facility
 Each facility falls under some facility group.   
 ### Adding a Facility   
 1. Login as Facility Admin.   
@@ -71,7 +71,7 @@ Each facility falls under some facility group.
 ### Exporting Facilities   
 Click the Export button at the bottom of the Facility List grid to export the facilities to a csv file.   
 ***
-## Facility Booking
+## V. Facility Booking
 ### Adding a Facility Booking   
 1. Login as Facility Admin.   
 2. Click on the + button at the bottom of the Facility Booking List grid.   
@@ -97,7 +97,7 @@ Click the Export button at the bottom of the Facility List grid to export the fa
 2. Select the Facility Booking in the Facility Booking List grid.   
 3. Click the Return button at the bottom of the grid.   
 ***   
-## Facility Rate
+## VI. Facility Rate
 Rate may or may not be applicable for a facility.   
 In case if the same facility has different rates on different days, for ex., a hall may have some rate on weekdays and another rate on weekends. In that case, 2 records with different rates can be added for FacilityRate. The category field for the first record can be 'WeekDays' and that for the other can be 'WeekEnds'. ValidFrom and ValidTo fields contain the Validity dates for the rates. If the rate is still applicable then the ValidTo field can be kept blank.     
 ### Adding Rate to Facility   
@@ -122,7 +122,7 @@ In case if the same facility has different rates on different days, for ex., a h
 4. Select the rate in the FacilityRate List grid.   
 5. Click the delete (trash can) button at the bottom of the grid.   
 ***      
-## Payment(s)
+## VII. Payment(s)
 Payments can be added to the Facility Booking.   
 ### Adding a Payment   
 1. Login as Facility Admin.   
@@ -158,7 +158,7 @@ Payments can be added to the Facility Booking.
 6. Click the Print button at the bottom of the Payment(s) grid.   
 7. Click the Print button on the 'Print Payment Receipt' dialog.   
 ***
-## Facility Sets
+## VIII. Facility Sets
 ### Creating a Facility Set
 1. Login as Facility Admin.   
 2. Click the FacilitySet button in the navigation bar.   
