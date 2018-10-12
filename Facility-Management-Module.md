@@ -166,7 +166,7 @@ Payments can be added to the Facility Booking.
 4. On the 'Add to Facility Set' dialog opened, enter the details and click the Save button.   
 ***
 ### Issuing from Set
-1. 1. Login as Facility Admin.   
+1. Login as Facility Admin.   
 2. Click the IssueFromSet button in the navigation bar or on the 'Facility Sets List' tab.   
 3. On the 'Issue Facility Set List' tab opened, enter the data in the fields and click Submit.   
 ***
