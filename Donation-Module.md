@@ -196,7 +196,7 @@ Collects funds for the temple. Receipt books can be issued only to individuals w
 4. Click on the AssignIndividual button at the bottom of the grid.   
 5. On the 'Add Role to Individual' dialog, enter the individual name created in #2 above in the Individual field.   
 6. Select the Centre and Department and click the Assign button. Login id will be assigned to the individual.        
-6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
+7. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
     [Top&uarr;](#topics-covered)   
 ***
 ## [IX. EDTR](#edtr)   
