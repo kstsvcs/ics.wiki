@@ -16,7 +16,7 @@ The process by which the Laxmi collected for the day is deposited in the bank.
 ***   
 ## II. Overview
 The users with the roles 'Receiver', 'Funds Receiver' and 'Funds Depositor' are involved.   
-EDTR gets automatically populated as donations are entered. The EDTR is initially in PENDING state.   
+EDTR gets automatically populated as donations are entered. The EDTR is initially in PENDING state. At the end of the day, the receiver marks the EDTR as 'SUBMITTED'. The receiver takes the print out of EDTR and hands it over to the funds receiver in the accounts office along with the Laxmi received for the day. The Funds receiver checks the total Laxmi against the entries in the EDTR and marks the EDTR as 'ACCEPTED' or 'REJECTED'. If the EDTR is ACCEPTED then the Laxmi is handed over to the funds depositor who deposits it in the bank.       
 ***   
 ## III. Roles and Rights
 ### Receiver   
