@@ -19,9 +19,9 @@
 [IV. Scheme Membership](#scheme-membership)   
 [V. FollowUp](#followup)   
 [VI. Reports](#reports)   
-[VII. EDTR](#edtr)   
-[VIII. Roles and Rights](#roles-and-rights)   
-[IX. Creating users for the Donation module](#creating-users-for-the-donation-module)   
+[VII. Roles and Rights](#roles-and-rights)   
+[VIII. Creating users for the Donation module](#creating-users-for-the-donation-module)   
+[IX. EDTR](#edtr)   
 [X. Receipt Book Management](#receipt-book-management)   
 --[Creation](#creation)   
 --[Issue](#issue)   
@@ -168,16 +168,7 @@ Daily Transaction Report is the report which gives the details of funds received
 3. On the 'Daily Transaction Report' page, enter the details and click Report.   
     [Top&uarr;](#topics-covered)   
 ***
-## [VII. EDTR](#edtr)   
-As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations and a print out of the EDTR taken through report are handed over to funds receiver in the accounts office. Each receiver bundles his own cash and cheque collection and hands over to the funds receiver who in the accounts office who cross checks the sum of the Laxmi and entries in the EDTR. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ If the EDTR is ACCEPTED then the funds receiver segregates the Laxmi according to the cost centers.   
-The Laxmi is deposited by the funds depositor to different bank accounts according to the collections of different cost centers.   
-For VOICE, the Laxmi is deposited in the common VOICE account in the bank and distributed next month to each cost center as their budget according to the donations received by each cost center.   
-   
-Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-    
-***   
-## [VIII. Roles and Rights](#roles-and-rights)   
+## [VII. Roles and Rights](#roles-and-rights)   
 ### Donation Admin   
 Master data configuration, corrections in the donation, donation entry, donation record entry, convert donation record to donation, creating and linking donor, matching donor, issuing receipt books.   
 ### Donation Manager   
@@ -198,7 +189,7 @@ Collects funds for the temple. Receipt books can be issued only to individuals w
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
     [Top&uarr;](#topics-covered)   
 ***
-## [IX. Creating users for the Donation module](#creating-users-for-the-donation-module)    
+## [VIII. Creating users for the Donation module](#creating-users-for-the-donation-module)    
 1. Login as system admin.   
 2. Create an individual from the Individual tab.   
 3. From ROLE tab, select the role 'Receiver' in the Roles grid.   
@@ -208,6 +199,15 @@ Collects funds for the temple. Receipt books can be issued only to individuals w
 6. Similarly create five more individuals and assign them to the roles 'DonationManager', 'FundsREceiver', 'FundsDepositer', 'PatronCare' and 'Donation Executive' respectively.   
     [Top&uarr;](#topics-covered)   
 ***
+## [IX. EDTR](#edtr)   
+As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets populated which is in 'PENDING' state. After the data entry is done, at the end of the day the receiver marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab. The receipt books with donations and a print out of the EDTR taken through report are handed over to funds receiver in the accounts office. Each receiver bundles his own cash and cheque collection and hands over to the funds receiver who in the accounts office who cross checks the sum of the Laxmi and entries in the EDTR. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED'. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._ If the EDTR is ACCEPTED then the funds receiver segregates the Laxmi according to the cost centers.   
+The Laxmi is deposited by the funds depositor to different bank accounts according to the collections of different cost centers.   
+For VOICE, the Laxmi is deposited in the common VOICE account in the bank and distributed next month to each cost center as their budget according to the donations received by each cost center.   
+   
+Login with a user with role AccountsAdmin -> Expense Management tab -> Configurations -> Locks -> Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
+    <div align="right"> [Top&uarr;](#topics-covered) </div>   
+    
+***   
 ## [X. Receipt Book Management](#receipt-book-management)   
 ### [Creation](#creation)   
 1. Login as Donation Admin   
