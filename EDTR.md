@@ -1,14 +1,27 @@
-## Purpose
+#### [Top](#top)ics covered
+I. Purpose   
+II. Overview   
+III. Roles and Rights   
+IV. Configuration   
+--Creating users   
+--Lock   
+V. Usage   
+--Receiver   
+--Funds Receiver   
+--Funds Depositor   
+VI. FAQs
+***
+## I. Purpose
 The process by which the Laxmi collected for the day is deposited in the bank.   
 ***   
-## Overview
+## II. Overview
 The users with the roles 'Receiver', 'Funds Receiver' and 'Funds Depositor' are involved.   
 EDTR gets automatically populated as donations are entered. The EDTR is initially in PENDING state. 
    
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
-## Roles and Rights
+## III. Roles and Rights
 ### Receiver   
 Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing   
 ### FundsReceiver   
@@ -19,7 +32,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 ***   
-## Configuration   
+## IV. Configuration   
 ### Creating users   
 1. Login as system admin.   
 2. Create an individual from the Individual tab.   
@@ -36,7 +49,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 *** 
-## Usage
+## V. Usage
 ### Receiver
 1. As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets automatically populated which is in 'PENDING' state.   
 2. After the data entry is done, at the end of the day the user with the role 'receiver' marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab.   
@@ -54,7 +67,7 @@ For VOICE, the Laxmi is deposited in the common VOICE account in the bank and di
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
     
 *** 
-## FAQs
+## VI. FAQs
 1. What if the EDTR is marked REJECTED by the funds receiver?   
 -> The receiver marks it PENDING and tallies the entries. He then makes the necessary corrections and again marks the EDTR as 'SUBMITTED'.    
     <div align="right"> [Top&uarr;](#topics-covered) </div>   
