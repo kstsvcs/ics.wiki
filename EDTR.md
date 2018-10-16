@@ -16,10 +16,7 @@ The process by which the Laxmi collected for the day is deposited in the bank.
 ***   
 ## II. Overview
 The users with the roles 'Receiver', 'Funds Receiver' and 'Funds Depositor' are involved.   
-EDTR gets automatically populated as donations are entered. The EDTR is initially in PENDING state. 
-   
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-    
+EDTR gets automatically populated as donations are entered. The EDTR is initially in PENDING state.   
 ***   
 ## III. Roles and Rights
 ### Receiver   
@@ -28,9 +25,6 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 (Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)   
 ### FundsDepositor   
 (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
-   
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-    
 ***   
 ## IV. Configuration   
 ### Creating users   
@@ -41,13 +35,11 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 5. On the 'Add Role to Individual' dialog, enter the individual name created in #2 above in the Individual field.   
 6. Select the Centre and Department and click the Assign button. Login id will be assigned to the individual.        
 7. Similarly create five more individuals and assign them to the roles  'FundsREceiver' and 'FundsDepositer' respectively.   
-
+   
 ### Lock
 1. Login with a user with role AccountsAdmin.   
 2. Got to Expense Management tab -> Configurations -> Locks.  
 3. Set the DMS_EDTR lock to 'Yes' so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-    
 *** 
 ## V. Usage
 ### Receiver
@@ -64,12 +56,8 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 ### Funds Depositor
 1. The funds depositor deposits the Laxmi to different bank accounts according to the collections of different cost centers.   
 For VOICE, the Laxmi is deposited in the common VOICE account in the bank and distributed next month to each cost center as their budget according to the donations received by each cost center.   
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-    
 *** 
 ## VI. FAQs
 1. What if the EDTR is marked REJECTED by the funds receiver?   
 -> The receiver marks it PENDING and tallies the entries. He then makes the necessary corrections and again marks the EDTR as 'SUBMITTED'.    
-    <div align="right"> [Top&uarr;](#topics-covered) </div>   
-    
 *** 
