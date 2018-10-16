@@ -59,5 +59,5 @@ For VOICE, the Laxmi is deposited in the common VOICE account in the bank and di
 *** 
 ## VI. FAQs
 1. What if the EDTR is marked REJECTED by the funds receiver?   
--> The receiver marks it PENDING and tallies the entries. He then makes the necessary corrections and again marks the EDTR as 'SUBMITTED'.    
+-> The receiver marks the EDTR as 'PENDING' and tallies the entries with the Laxmi received. He then makes the necessary corrections and again marks the EDTR as 'SUBMITTED'.    
 *** 
