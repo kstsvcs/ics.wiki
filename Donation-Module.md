@@ -201,7 +201,7 @@ Collects funds for the temple. Receipt books can be issued only to individuals w
 ***
 ## [IX. EDTR](#edtr)   
 Here is the process by which the Laxmi collected for the day is deposited in the bank.   
-The users with the roles 'Receiver', 'Funds Receiver' and 'Funds Depositor' are involved. Users using the system can be assigned the roles by the system admin as given in the above section.
+The users with the roles 'Receiver', 'Funds Receiver' and 'Funds Depositor' are involved. Users using the system can be assigned the roles by the system admin as given in the above section.   
 1. As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets automatically populated which is in 'PENDING' state.   
 2. After the data entry is done, at the end of the day the user with the role 'receiver' marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab.   
 3. The receipt books with donations and a print out of the EDTR taken through report are handed over by the receiver to user with the role 'funds receiver' in the accounts office.   
