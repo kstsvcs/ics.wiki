@@ -33,7 +33,7 @@ Donation Entry, Donation Record creation, convert donation record to donation, R
 3. From ROLE tab, select the role 'Receiver' in the Roles grid.   
 4. Click on the AssignIndividual button at the bottom of the grid.   
 5. On the 'Add Role to Individual' dialog, enter the individual name created in #2 above in the Individual field.   
-6. Similarly create five more individuals and assign them to the roles  'FundsREceiver' and 'FundsDepositer' respectively.   
+6. Similarly create more individuals and assign them to the roles  'FundsREceiver' and 'FundsDepositer' respectively.   
    
 ### Lock
 Set the lock so that the receiver will not be able to enter any donations once he has submitted the EDTR for the day.   
