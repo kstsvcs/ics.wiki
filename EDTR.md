@@ -20,11 +20,13 @@ EDTR gets automatically populated as donations are entered. The EDTR is initiall
 ***   
 ## III. Roles and Rights
 ### Receiver   
-Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing   
+Accepts the donations from donors and collections from collectors in the seva office.
+Rights and duties: Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing   
 ### FundsReceiver   
-(Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)   
+Renders services in the accounts office   
+Rights and duties: (Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)   
 ### FundsDepositor   
-(Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
+Rights and duties: (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
 ***   
 ## IV. Configuration   
 ### Creating users   
@@ -44,12 +46,13 @@ Set the lock so that the receiver will not be able to enter any donations once h
 ## V. Usage
 ### Receiver
 1. As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets automatically populated which is in 'PENDING' state.   
-2. After the data entry is done, at the end of the day the user with the role 'receiver' marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab.   
-3. The receipt books with donations (cash and cheque) and a print out of the EDTR taken through report are handed over by each receiver to user with the role 'funds receiver' in the accounts office.   
+2. Denominations are entered for the EDTR.   
+3. After the data entry is done, at the end of the day the user with the role 'receiver' marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab.   
+4. The receipt books with donations (cash and cheque) and a print outs of the EDTR and denomination are taken through report are handed over by each receiver to user with the role 'funds receiver' in the accounts office.   
    
 ### Funds Receiver
-1. The funds receiver in the accounts office cross checks the sum of the Laxmi and entries in the EDTR for each receiver.   
-2. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED' based on if the sum of the Laxmi matches with the entries in the EDTR or not. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._   
+1. The funds receiver in the accounts office cross checks the sum of the Laxmi and denominations and entries in the EDTR for each receiver.   
+2. The funds receiver marks the EDTR as 'ACCEPTED' or 'REJECTED' based on if the sum of the Laxmi matches with the denominations and entries in the EDTR or not. _If it is rejected then the receiver marks it as 'PENDING' and tallies the entries._   
 3. If the EDTR is ACCEPTED then the funds receiver segregates the Laxmi according to the cost centers.   
 4. The Laxmi is handed over to the user with the role 'funds depositor'.   
 
