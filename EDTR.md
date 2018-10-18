@@ -12,7 +12,7 @@ V. Usage
 VI. FAQs
 ***
 ## I. Purpose
-The process by which the Laxmi collected for the day is deposited in the bank.   
+The process by which the Laxmi collected for the day is verified with the denominations and daily transaction report for each receiver and is deposited in the bank.   
 ***   
 ## II. Overview
 The users with the roles 'Receiver', 'Funds Receiver' and 'Funds Depositor' are involved.   
@@ -46,7 +46,7 @@ Set the lock so that the receiver will not be able to enter any donations once h
 ## V. Usage
 ### Receiver
 1. As the donations are entered in Donation table, EDTR (E Daily Transaction Report) gets automatically populated which is in 'PENDING' state.   
-2. Denominations are entered for the EDTR.   
+2. Go to ETRD tab -> Pending DTR. Denominations are entered for the EDTR by clicking on Denomination button at the bottom of the Batch List grid.    
 3. After the data entry is done, at the end of the day the user with the role 'receiver' marks the EDTR as 'SUBMITTED' through the Daily Transactions Report tab.   
 4. The receipt books with donations (cash and cheque) and a print outs of the EDTR and denomination are taken through report are handed over by each receiver to user with the role 'funds receiver' in the accounts office.   
    
