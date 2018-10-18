@@ -21,12 +21,12 @@ EDTR gets automatically populated as donations are entered. The EDTR is initiall
 ## III. Roles and Rights
 ### Receiver   
 Accepts the donations from donors and collections from collectors in the seva office.
-Rights and duties: Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing   
+Rights and Responsibilites: Donation Entry, Donation Record creation, convert donation record to donation, Receipt book issuing   
 ### FundsReceiver   
 Renders services in the accounts office   
-Rights and duties: (Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)   
+Rights and Responsibilites: (Accepts the Laxmi and cheques from seva office,) Accept/Reject EDTR(, hands over the Laxmi and cheques to Funds Depositor)   
 ### FundsDepositor   
-Rights and duties: (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
+Rights and Responsibilites: (Deposits Laxmi and cheques to the bank,) Enters acknowlegdment number given by the bank in the system   
 ***   
 ## IV. Configuration   
 ### Creating users   
