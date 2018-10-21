@@ -11,7 +11,7 @@ Key Features:
   - SMS/EMAIL ack sent
 - Data entry of donations collected by the devotees using receipt books
   -  SMS/EMAIL ack sent 
-- eDTR
+- eDTR (e - Daily Transaction Report): Funds received are tallied at the end of the day and deposited in bank.   
 - Auto account entry
 - Scheme management - list key features   
 - Tracking of gifts issued   
