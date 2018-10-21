@@ -59,6 +59,7 @@ Key features:
  - Creation of campaigns
  - Adjust book rates according to campaigns   
  - Block book distributors   
+    
 Reports
  - Maintenance of book distributions scores
  - Pending challans for book distributors
