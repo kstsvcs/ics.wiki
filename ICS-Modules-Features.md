@@ -11,13 +11,6 @@ Key Features:
   - SMS/EMAIL ack sent
 - Data entry of donations collected by the devotees using receipt books
   -  SMS/EMAIL ack sent 
-- eDTR (e - Daily Transaction Report): Tallying of funds received at the end of the day and deposit in bank.   
-- Auto account entry
-- Scheme management   
-  - Adding schemes cost center wise
-  - Accepting donations under schemes  
-  - Associating members to schemes
-- Tracking of gifts issued   
 - Record donations of all types:   
 **a. Walk-in donors**   
 **b. Collected by collectors**   
@@ -26,6 +19,15 @@ Key Features:
 **e. By Donation Executive or Patron Care**   
 **f. ECS Donations**    
 **g. Hundi Collection**   
+- eDTR (e - Daily Transaction Report): Tallying of funds received at the end of the day and deposit in bank.   
+- Auto account entry
+- Recipt book management
+- Tracking of issue and return of receipt books
+- Scheme management   
+  - Adding schemes cost center wise
+  - Accepting donations under schemes  
+  - Associating members to schemes
+- Tracking of gifts issued   
 - Life Membership Card Management   
 
 ## Facility Management System
@@ -52,6 +54,7 @@ Key features:
  - Maintenance of Book stock
  - Creation of challans
  - Issue of books
+ - Tracking of payments received
  - Accept returned books
  - Settlement of challans
  - Send sms to book distributor and his/her counsellor about pending challans
@@ -73,7 +76,16 @@ Key features:
  - Arranging boy-girl meet
  - Arranging parents meet
  - Dashboard for Marriage Board management members
- - Sending sms/email to candidates taking no action
+ - Sending sms/email to candidates taking no action   
+   
+## Expense Management System
+Key features:
+  - Maintenance of cost categories, cost centers
+  - Assigning vertical heads and HODs
+  - Budgeting
+  - Raising EAR and ERR
+  - Approval / Rejection of EAR and ERR
+  
 
 
 
