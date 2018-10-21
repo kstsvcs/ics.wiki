@@ -13,7 +13,10 @@ Key Features:
   -  SMS/EMAIL ack sent 
 - eDTR (e - Daily Transaction Report): Funds received are tallied at the end of the day and deposited in bank.   
 - Auto account entry
-- Scheme management - list key features   
+- Scheme management   
+  - Adding schemes cost center wise
+  - Accepting donations under schemes  
+  - Associating members to schemes
 - Tracking of gifts issued   
 - Record donations of all types:   
 **a. Walk-in donors**   
@@ -40,5 +43,26 @@ Key features:
  - search on all params ie issued facilities, available facilities, facilities with a person, etc
  - Most/Least frequently used facility TBD
  - Most/Least frequently user of facility TBD 
- - Payments received
+ - Payments received  
+
+## Jivadaya Module
+Key features:
+ - Maintenance of Book Master
+ - Maintenance of Book stock
+ - Creation of challans
+ - Issue of books
+ - Accept returned books
+ - Settlement of challans
+ - Send sms to book distributor and his/her counsellor about pending challans
+ - Accepting donations
+ - Adjustment of settlement according to donations collected
+ - Creation of campaigns
+ - Adjust book rates according to campaigns
+Reports
+ - Maintenance of book distributions scores
+ - Pending challans for book distributors
+
+## Marriage Board
+
+
 
