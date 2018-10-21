@@ -15,7 +15,7 @@ Key Features:
 - Auto account entry
 - Scheme management - list key features   
 - Tracking of gifts issued   
-- Record donations of all types:
+- Record donations of all types:   
 **a. Walk-in donors**   
 **b. Collected by collectors**   
 **c. Online Donations**   
