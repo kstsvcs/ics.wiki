@@ -57,12 +57,21 @@ Key features:
  - Accepting donations
  - Adjustment of settlement according to donations collected
  - Creation of campaigns
- - Adjust book rates according to campaigns
+ - Adjust book rates according to campaigns   
+ - Block book distributors   
 Reports
  - Maintenance of book distributions scores
  - Pending challans for book distributors
 
 ## Marriage Board
+Key features:
+ - Registration of candidates
+ - Assigning candidates to marriage board management members
+ - Showing bio data of prospects to candidates
+ - Arranging boy-girl meet
+ - Arranging parents meet
+ - Dashboard for Marriage Board management members
+ - Sending sms/email to candidates taking no action
 
 
 
