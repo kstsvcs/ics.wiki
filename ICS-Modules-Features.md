@@ -85,7 +85,7 @@ Key features:
   - Budgeting
   - Raising EAR and ERR
   - Approval / Rejection of EAR and ERR
-  
+  - Creation of vouchers
 
 
 
