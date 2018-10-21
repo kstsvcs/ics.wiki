@@ -11,7 +11,7 @@ Key Features:
   - SMS/EMAIL ack sent
 - Data entry of donations collected by the devotees using receipt books
   -  SMS/EMAIL ack sent 
-- eDTR (e - Daily Transaction Report): Funds received are tallied at the end of the day and deposited in bank.   
+- eDTR (e - Daily Transaction Report): Tallying of funds received at the end of the day and deposit in bank.   
 - Auto account entry
 - Scheme management   
   - Adding schemes cost center wise
@@ -38,8 +38,9 @@ Key features:
 - Fee/Charge on usage of facilities
 - Accepting payment
   - with auto linkage to Donation Module TBD
-  - receipt printing (GST/nonGST TBD)
-- Reports
+  - receipt printing (GST/nonGST TBD)   
+   
+Reports
  - search on all params ie issued facilities, available facilities, facilities with a person, etc
  - Most/Least frequently used facility TBD
  - Most/Least frequently user of facility TBD 
