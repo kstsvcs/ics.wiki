@@ -10,7 +10,7 @@ Key Features:
 - System generated donation receipts i.e. accept donations from the donor..
   - SMS/EMAIL ack sent
 - Data entry of donations collected by the devotees using receipt books
- -  SMS/EMAIL ack sent 
+  -  SMS/EMAIL ack sent 
 - eDTR
 - Auto account entry
 - Scheme management - list key features   
