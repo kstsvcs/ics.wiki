@@ -275,34 +275,34 @@ Reports
  - CRUD of categories can be done. Color codes can be assigned to categories.   
  - CRUD of items can be done by clicking on 'Item Management' tab.   
  - Menu Management   
-  - Meal   
-    - Takes care of when to cook.   
-    - Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc.   
-    - CRUD of meals can be done.   
-  -  Individual Category   
-    - Category of individuals having meals in the temple. For ex. Bramhacharis, Congregation etc.   
-    - CRUD for Individual Category can be performed.   
-    - Schedule of the meals for individual categories can be added/modified.   
-  - Consumption   
-    - Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of 
+   - Meal   
+     - Takes care of when to cook.   
+     - Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc.   
+     - CRUD of meals can be done.   
+   - Individual Category   
+     - Category of individuals having meals in the temple. For ex. Bramhacharis, Congregation etc.   
+     - CRUD for Individual Category can be performed.   
+     - Schedule of the meals for individual categories can be added/modified.   
+   - Consumption   
+     - Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of 
 khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.   
-    - Consumption is to be specified for each recipe by editing a recipe.   
-    - Consumption for individual categories can also be uploaded as a csv file through the same page.   
-  - IndividualCategory MealCount   
-    - Contributes towards deciding how much to cook when.   
-    - Meal date, individual category, meal and number of persons for each individual category can be CRUD.   
-  - Menu Chart   
-    - Takes care of what to cook on a particular date   
-    - Weekly view display of Menu Chart   
-    - **Items **for meals can be added for a particular date in a menu chart   
-    - Menu chart for ekadashis highlighted   
-    - Freehand cooking: User can add a recipe on the fly. This recipe can then be used to populate the menu chart sheet   
-    - Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets   
-    - Reset Sheet: A menu chart can be reset by clicking the reset button   
-    - Blank menu charts can be added from date to date   
-    - Meal Count: The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee     
-    - Print Menu Chart   
-    - Total Items: The total items and price per item required for each recipe in each meal for the menu chart can be viewed. Total price for each meal and the grand total for the day are also displayed   
+     - Consumption is to be specified for each recipe by editing a recipe.   
+     - Consumption for individual categories can also be uploaded as a csv file through the same page.   
+   - IndividualCategory MealCount   
+     - Contributes towards deciding how much to cook when.   
+     - Meal date, individual category, meal and number of persons for each individual category can be CRUD.   
+   - Menu Chart   
+     - Takes care of what to cook on a particular date   
+     - Weekly view display of Menu Chart   
+     - **Items **for meals can be added for a particular date in a menu chart   
+     - Menu chart for ekadashis highlighted   
+     - Freehand cooking: User can add a recipe on the fly. This recipe can then be used to populate the menu chart sheet   
+     - Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets   
+     - Reset Sheet: A menu chart can be reset by clicking the reset button   
+     - Blank menu charts can be added from date to date   
+     - Meal Count: The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee     
+     - Print Menu Chart   
+     - Total Items: The total items and price per item required for each recipe in each meal for the menu chart can be viewed. Total price for each meal and the grand total for the day are also displayed   
     
 Reports   
  - Consumption Report: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result   
