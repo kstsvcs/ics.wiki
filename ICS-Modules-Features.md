@@ -1,10 +1,10 @@
 ## Overall ICS feature (ie common to various/all modules):
-Secured/Web based - can be accessed from a web brower (dektop / tablet / smartphone..TBD some pages are yet to be made responsive)
-User profile mgmt - contact update, pwd update, forgot pwd
-Role based access
-Decentralised management via Departmental structure
-Single version of truth 
-
+Secured/Web based - can be accessed from a web brower (dektop / tablet / smartphone..TBD some pages are yet to be made responsive)   
+User profile mgmt - contact update, pwd update, forgot pwd   
+Role based access   
+Decentralised management via Departmental structure   
+Single version of truth    
+   
 ## Donation Module
 Key Features:
 - System generated donation receipts i.e. accept donations from the donor..
@@ -65,13 +65,14 @@ Key features:
  - Block book distributors   
     
 Reports
- - Maintenance of book distributions scores
+ - Maintenance of book distribution scores
  - Pending challans for book distributors
 
 ## Marriage Board
 Key features:
  - Registration of candidates
  - Assigning candidates to marriage board management members
+ - Search of prospects based on criteria   
  - Showing bio data of prospects to candidates
  - Arranging boy-girl meet
  - Arranging parents meet
@@ -79,13 +80,17 @@ Key features:
  - Sending sms/email to candidates taking no action   
    
 ## Expense Management System
-Key features:
+Key features:   
   - Maintenance of cost categories, cost centers
   - Assigning vertical heads and HODs
   - Budgeting
   - Raising EAR and ERR
   - Approval / Rejection of EAR and ERR
-  - Creation of vouchers
+  - Creation of vouchers   
+   
+## Course Management
+Key features:   
+  - 
 
 
 
