@@ -5,6 +5,7 @@ Role based access
 Decentralised management via Departmental structure   
 Single version of truth    
 Locks to control access to some functionalities   
+SMS / Email capabilities   
 ***
    
 ## Donation Module
