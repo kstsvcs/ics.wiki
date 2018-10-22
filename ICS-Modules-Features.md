@@ -31,8 +31,12 @@ Key Features:
   - Accepting donations under schemes  
   - Associating members to schemes
   - Tracking of donations under schemes for scheme members
-- Tracking of gifts issued   
+- Gifts management 
+  - Maintenance of Gift Master
+  - e-gift option (e-gift code sent to donors via sms/email showing which they get gifts when they visit the temple)
+  - Tracking of gifts issued   
 - Life Membership Card Management   
+- Auto data entry of receipt vouchers in Tally accounting system   
 ***
    
 ## Facility Management System
@@ -58,15 +62,15 @@ Reports
 Key features:
  - Maintenance of Book Master
  - Maintenance of Book stock
- - Add suppliers
- - Creation of challans
+ - Maintenance of suppliers
+ - Creation of books on credit to distributors
  - Issue of books
  - Tracking of payments received
  - Print bill
- - Accept returned books
+ - Accept surplus unsold books
  - Settlement of challans
  - Exchange of books
- - Send challans between centers
+ - Purchases can be centralised and stock transfer can be done from main center to extended center so that the extended center doesn't have to deal with supplier and they get the benefits of the system
  - Send sms to book distributor and his/her counsellor about pending challans
  - Accepting donations
  - Adjustment of settlement according to donations collected
@@ -90,7 +94,7 @@ Reports
    
 ## Marriage Board
 Key features:
- - Registration of candidates
+ - Online Self Registration of candidates
  - Profile Management
  - Assigning candidates to marriage board management members
  - Search of prospects based on criteria   
@@ -141,8 +145,9 @@ Dashboard
 ## HR Management
   - Maintenance of Volunteers records
   - Maintenance of Leave records
-  - Maintenance of FMA records
+  - Maintenance of FMA / salary records
   - Maintenance of Advance Payment records   
+  - Payroll processing including PF, ESI, PT   
 ***
    
 ## Course Management   
@@ -163,7 +168,7 @@ Key features:
   - Multiple groups under counsellor
   - Add family members of counsellees
   - Transfer of counsellees between counsellors
-  - Maintain local contacts
+  - Maintain local contacts (contacts not present in central contacts but personal contacts of the counsellors)
   - Maintain data about sevas by each counsellee
   - Add meetings (event management)
   - Send sms and emails to counsellees
