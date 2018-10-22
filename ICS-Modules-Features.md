@@ -29,6 +29,7 @@ Key Features:
   - Adding schemes cost center wise
   - Accepting donations under schemes  
   - Associating members to schemes
+  - Tracking of donations under schemes for scheme members
 - Tracking of gifts issued   
 - Life Membership Card Management   
 ***
