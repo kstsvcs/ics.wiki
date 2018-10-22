@@ -92,9 +92,8 @@ Key features:
 Key features:   
   - Maintain Master Course
   - Maintain Courses   
-  - Add Participants, RegistrationCoordinator, PaymentCoordinator, AttendanceCoordinator, AssessmentCoordinator, RegistrationCoordinator, events to courses   
+  - Add Participants, Instructors, Content, Assessment, RegistrationCoordinator, PaymentCoordinator, AttendanceCoordinator, AssessmentCoordinator, RegistrationCoordinator, events to courses   
   - Make payments, print receipts   
-  - Assessment for each course   
   - Invite, Confirm attendance, mark attendance, mark absent the participants for events
 
 ## Congregation Management 
