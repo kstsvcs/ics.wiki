@@ -52,21 +52,34 @@ Reports
 Key features:
  - Maintenance of Book Master
  - Maintenance of Book stock
+ - Add suppliers
  - Creation of challans
  - Issue of books
  - Tracking of payments received
+ - Print bill
  - Accept returned books
  - Settlement of challans
+ - Exchange of books
+ - Send challans between centers
  - Send sms to book distributor and his/her counsellor about pending challans
  - Accepting donations
  - Adjustment of settlement according to donations collected
- - Creation of campaigns
+ - Campaign Management
  - Adjust book rates according to campaigns   
  - Block objectionable book distributors   
     
 Reports
  - Maintenance of book distribution scores
  - Pending challans for book distributors
+ - Profit report
+ - Payment report
+ - Books sold report
+ - Book stock report
+ - Daily settlement report
+ - All Distributor report
+ - All Blocked Distributor report
+ - All Supplier report
+ - Campaign Summary
 
 ## Marriage Board
 Key features:
