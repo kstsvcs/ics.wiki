@@ -62,7 +62,7 @@ Key features:
  - Adjustment of settlement according to donations collected
  - Creation of campaigns
  - Adjust book rates according to campaigns   
- - Block book distributors   
+ - Block objectionable book distributors   
     
 Reports
  - Maintenance of book distribution scores
@@ -88,9 +88,17 @@ Key features:
   - Approval / Rejection of EAR and ERR
   - Creation of vouchers   
    
-## Course Management
+## Course Management   
 Key features:   
-  - 
+  - Maintain Master Course
+  - Maintain Courses   
+  - Add Participants, RegistrationCoordinator, PaymentCoordinator, AttendanceCoordinator, AssessmentCoordinator, RegistrationCoordinator, events to courses   
+  - Make payments, print receipts   
+  - Assessment for each course   
+  - Invite, Confirm attendance, mark attendance, mark absent the participants for events
+
+## Congregation Management 
+Key features:   
 
 
 
