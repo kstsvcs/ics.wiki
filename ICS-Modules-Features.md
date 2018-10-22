@@ -156,6 +156,7 @@ Key features:
 ## Congregation Management 
 Key features:   
   - Assign Counsellor
+  - Assign Secretary and Donation Coordinator t ocounsellor
   - Add counsellees to counsellor
   - Add family members of counsellees
   - Transfer of counsellees between counsellors
@@ -163,8 +164,15 @@ Key features:
   - Maintain data about sevas by each counsellee
   - Add meetings (event management)
   - Send sms and emails to counsellees
-  - Maintain minutes of meeting
-  - Dashboard for counsellor   
+  - Maintain minutes of meeting   
+   
+Dashboard
+  - Number of Prabhujis/Matajis counselees
+  - Number of Instation/Outstation counselees
+  - Number of Married/Unmarried counselees
+  - Number of Initiated/Uninitiated counselees
+  - Last 5 Counselee Meetings
+  - Upcoming Events Summary   
    
 Reports
   - Book distribution report of counsellees
