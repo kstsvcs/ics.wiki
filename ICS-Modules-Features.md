@@ -4,7 +4,8 @@ User profile mgmt - contact update, pwd update, forgot pwd
 Role based access   
 Decentralised management via Departmental structure   
 Single version of truth    
-Locks   
+Locks to control access to some functionalities   
+***
    
 ## Donation Module
 Key Features:
@@ -30,7 +31,8 @@ Key Features:
   - Associating members to schemes
 - Tracking of gifts issued   
 - Life Membership Card Management   
-
+***
+   
 ## Facility Management System
 Key features:
 - Manage the list of facilities 
@@ -48,7 +50,8 @@ Reports
  - Most/Least frequently used facility TBD
  - Most/Least frequently user of facility TBD 
  - Payments received  
-
+***
+   
 ## Jivadaya Module
 Key features:
  - Maintenance of Book Master
@@ -81,22 +84,42 @@ Reports
  - All Blocked Distributor report
  - All Supplier report
  - Campaign Summary
-
+***
+   
 ## Marriage Board
 Key features:
  - Registration of candidates
+ - Profile Management
  - Assigning candidates to marriage board management members
  - Search of prospects based on criteria   
  - Showing bio data of prospects to candidates
  - Arranging boy-girl meet
  - Arranging parents meet
- - Dashboard for Marriage Board management members
  - Sending sms/email to candidates taking no action   
+   
+Dashboard
+ - Pending Approval
+ - Unassigned Candidates
+ - Candidates to whom no profiles have been sent till date...
+ - Profile Stats
+ - Currently Proposed
+ - Proposal Agreed
+ - Prospect Count
+ - Candidates Workflow Status
+ - Candidates Assigned to Me
+ - Latest Activity
+ - Recent Logins
+ - Watch List
+ - Requesting Full Profile List
+ - Declined Prospect List
+ - Need More Prospects List
+ - Inactivity List
    
 Reports 
  - Workflow Status report
  - Rejection reason report
  - Candidate salient features report
+***
    
 ## Expense Management System
 Key features:   
@@ -111,12 +134,14 @@ Dashboard
   - Expense Summary
   - Budget Summary
   - Monthwise Year Budget   
+***
    
 ## HR Management
   - Maintenance of Volunteers records
   - Maintenance of Leave records
   - Maintenance of FMA records
   - Maintenance of Advance Payment records   
+***
    
 ## Course Management   
 Key features:   
@@ -126,6 +151,7 @@ Key features:
   - Make payments, print receipts   
   - Send emails and sms to event participants   
   - Invite, Confirm attendance, mark attendance, mark absent the participants for events
+***
 
 ## Congregation Management 
 Key features:   
@@ -144,6 +170,6 @@ Reports
   - Book distribution report of counsellees
   - Donation report of counsellees
   - Receipt book issued report of counsellees
- 
+*** 
 
 
