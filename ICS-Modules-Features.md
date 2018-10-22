@@ -36,26 +36,23 @@ Key Features:
   - e-gift option (e-gift code sent to donors via sms/email showing which they get gifts when they visit the temple)
   - Tracking of gifts issued   
 - Life Membership Card Management   
+  - Tracking the life cycle of life membership card from application to delivery
 - Auto data entry of receipt vouchers in Tally accounting system   
 ***
    
-## Facility Management System
-Key features:
-- Manage the list of facilities 
-- Booking of facilities
-- Issue of facilities
-- Return of facilities
-- Auto Reminder for overdue facilities
-- Fee/Charge on usage of facilities
-- Accepting payment
-  - with auto linkage to Donation Module TBD
-  - receipt printing (GST/nonGST TBD)   
+## Expense Management System
+Key features:   
+  - Maintenance of cost categories, cost centers
+  - Assigning vertical heads and HODs
+  - Budgeting
+  - Raising Expense Approval Request (EAR) and Expense Reimbursement Request (ERR) 
+  - Approval / Rejection of EAR and ERR
+  - Creation of vouchers   
    
-Reports
- - search on all params ie issued facilities, available facilities, facilities with a person, etc
- - Most/Least frequently used facility TBD
- - Most/Least frequently user of facility TBD 
- - Payments received  
+Dashboard
+  - Expense Summary
+  - Budget Summary
+  - Monthwise Year Budget   
 ***
    
 ## Jivadaya Module
@@ -90,6 +87,65 @@ Reports
  - All Blocked Distributor report
  - All Supplier report
  - Campaign Summary
+***
+   
+## Congregation Management 
+Key features:   
+  - Assign Counsellor
+  - Assign Secretary and Donation Coordinator to counsellor
+  - Add counsellees to counsellor
+  - Multiple groups under counsellor
+  - Add family members of counsellees
+  - Transfer of counsellees between counsellors
+  - Maintain local contacts (contacts not present in central contacts but personal contacts of the counsellors)
+  - Maintain data about sevas by each counsellee
+  - Add meetings (event management)
+  - Send sms and emails to counsellees
+  - Maintain minutes of meeting   
+   
+Dashboard
+  - Number of Prabhujis/Matajis counselees
+  - Number of Instation/Outstation counselees
+  - Number of Married/Unmarried counselees
+  - Number of Initiated/Uninitiated counselees
+  - Last 5 Counselee Meetings
+  - Upcoming Events Summary   
+   
+Reports
+  - Book distribution report of counsellees
+  - Donation report of counsellees
+  - Receipt book issued report of counsellees
+*** 
+   
+## Pos Module
+ - Master list of items
+ - Purchase from vendors
+ - Payment gateway
+ - centralized purchase of items
+ - Internal transfer of items to various departments (sale)   
+ - Can be used in gift shop for sale to customers
+*** 
+   
+## Guest Management
+ - Maintenance Visitors list   
+ - Maintenance of topics of interest for visitors   
+ - Connect the visitors to different programs according to their topics of interest    
+*** 
+   
+## Assessment module   
+ - In charge defines list of multi choice questions
+ - Language choice available   
+ - Invite online self registrations   
+ - Payment gateway connection 
+ - Online quiz
+***
+   
+## HR Management
+  - Maintenance of Volunteers records
+  - Maintenance of Leave records
+  - Maintenance of FMA / salary records
+  - Maintenance of Advance Payment records   
+  - Payroll processing including PF, ESI, PT   
 ***
    
 ## Marriage Board
@@ -127,29 +183,6 @@ Reports
  - Candidate salient features report
 ***
    
-## Expense Management System
-Key features:   
-  - Maintenance of cost categories, cost centers
-  - Assigning vertical heads and HODs
-  - Budgeting
-  - Raising Expense Approval Request (EAR) and Expense Reimbursement Request (ERR) 
-  - Approval / Rejection of EAR and ERR
-  - Creation of vouchers   
-   
-Dashboard
-  - Expense Summary
-  - Budget Summary
-  - Monthwise Year Budget   
-***
-   
-## HR Management
-  - Maintenance of Volunteers records
-  - Maintenance of Leave records
-  - Maintenance of FMA / salary records
-  - Maintenance of Advance Payment records   
-  - Payroll processing including PF, ESI, PT   
-***
-   
 ## Course Management   
 Key features:   
   - Maintain Master Course
@@ -159,75 +192,99 @@ Key features:
   - Send emails and sms to event participants   
   - Invite, Confirm attendance, mark attendance, mark absent the participants for events
 ***
-
-## Congregation Management 
-Key features:   
-  - Assign Counsellor
-  - Assign Secretary and Donation Coordinator to counsellor
-  - Add counsellees to counsellor
-  - Multiple groups under counsellor
-  - Add family members of counsellees
-  - Transfer of counsellees between counsellors
-  - Maintain local contacts (contacts not present in central contacts but personal contacts of the counsellors)
-  - Maintain data about sevas by each counsellee
-  - Add meetings (event management)
-  - Send sms and emails to counsellees
-  - Maintain minutes of meeting   
    
-Dashboard
-  - Number of Prabhujis/Matajis counselees
-  - Number of Instation/Outstation counselees
-  - Number of Married/Unmarried counselees
-  - Number of Initiated/Uninitiated counselees
-  - Last 5 Counselee Meetings
-  - Upcoming Events Summary   
+## Facility Management System
+Key features:
+- Manage the list of facilities 
+- Booking of facilities
+- Issue of facilities
+- Return of facilities
+- Auto Reminder for overdue facilities
+- Fee/Charge on usage of facilities
+- Accepting payment
+  - with auto linkage to Donation Module TBD
+  - receipt printing (GST/nonGST TBD)   
    
 Reports
-  - Book distribution report of counsellees
-  - Donation report of counsellees
-  - Receipt book issued report of counsellees
-*** 
-
+ - search on all params ie issued facilities, available facilities, facilities with a person, etc
+ - Most/Least frequently used facility TBD
+ - Most/Least frequently user of facility TBD 
+ - Payments received  
+***
+   
 ## Seva Management
-Allows hod to define services   
-Time slot   
-Devotee community knows which sevas are available   
+ - Allows head of departments to define services available in their departments   
+ - Enter time slot in which the services can be rendered   
+ - Devotee community knows which services are available   
+ - Devotees can enroll for desired services   
+ - Any changes in services / timings / reminders can be communicated to devotees via sms/email    
+***
    
 ## Event Management
-Isolated / Related to course   
-accommodation, prasadam, travel   
-
+ - Events can be independent events or related to course
+ - Accommodation, prasadam, travel can be taken care of     
+***
+   
 ## Library Management
-Keeping master list of books   
-Issuing of books    
-Followup, reminders   
-Returning books   
-
-## Guest mgmt
-Visitors list   
-Topics interested   
-Connect to different programs   
-
-## Assessment module   
-Incharge defines list of multi choice questions
-Multiple languages   
-invite online self registrations   
-payment gateway 
-online quiz
-
-## Life membership   
-## Pos
-Masterlist of items
-Purchase from vendors
-Payment gateway
-centralised purchase of items
-Internal transfer of items to various departments (sale)   
-Can be used in matchless gifts shops
-
-##Voice mgmt
-Decentralised mgmt of various schools and colleges by giving self service features to maintain list of students in their particular centers along with their courses, assessment etc.   
-
+ - Maintenance of Book Master
+ - Issuing of books to members    
+ - Followup, reminders to members   
+ - Returning of books   
+***
+   
+## Voice Management
+ - Decentralized management of various schools and colleges by giving self service features to maintain list of students in their particular centers along with their courses, assessment etc.   
+***
+   
 ## Individual module   
-fuzzy search   
-match individuals   
-merge individuals   
+ - Maintenance of Individual records
+ - Fuzzy search    
+ - Match individuals based on name, email, phone number, address etc.  
+ - Merge individuals in case of duplicate entry   
+***
+   
+## Kitchen Management
+ - Takes care of what, when, how and how much to cook.
+ - Recipes can be uploaded, edited, deleted and printed.
+ - A recipe can belong to one or many categories. A category can have multiple recipes.
+ - CRUD of categories can be done. Color codes can be assigned to categories.
+ - CRUD of items can be done by clicking on 'Item Management' tab.
+ - Menu Management
+  - Meal
+    - Takes care of when to cook.
+    - Various meals are served in the temple at different times of the day - for ex. breakfast, lunch, dinner etc.
+    - CRUD of meals can be done.
+  -  Individual Category
+    - Category of individuals having meals in the temple. For ex. Bramhacharis, Congreggation etc.
+    - CRUD for Individual Category can be performed.
+    - Schedule of the meals for individual categories can be added/modified.
+  - Consumption
+    - Refers to the consumption of a particular item (for ex. khichadi) by an individual categroy. For ex., how much of 
+khichadi is consumed by a bramhachari. Contributes towards deciding how much to cook.
+    - Consumption is to be specified for each recipe by editing a recipe.
+    - Consumption for individual categories can also be uploaded as a csv file through the same page.
+  - IndividualCategory MealCount
+    - Contributes towards deciding how much to cook when.
+    - Meal date, individual category, meal and number of persons for each individual category can be CRUD.
+  - Menu Chart
+    - Takes care of what to cook on a particular date.
+    - Weekly view display of Menu Chart
+    - **Items **for meals can be added for a particular date in a menu chart
+    - Menu chart for ekadashis highlighted
+    - Freehand cooking: User can add a recipe on the fly. This recipe can then be used to populate the menu chart sheet.
+    - Default extra items: Create a menu chart with the date 11-11-1111. All the items addded to this menu chart sheet are the default extra items for all sheets.
+    - Reset Sheet: A menu chart can be reset by clicking the reset button.
+    - Blank menu charts can be added from date to date.
+    - Meal Count: The quantity for each individual category and the total quantity of each item is calculated depending on the values of number of devotees and item per devotee  
+    - Print Menu Chart
+    - Total Items: The total items and price per item required for each recipe in each meal for the menu chart can be viewed. Total price for each meal and the grand total for the day are also displayed
+    
+Reports
+ - Consumption Report: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result.   
+ - Item Count Report: Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report.
+***
+
+
+
+
+
