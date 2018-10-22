@@ -4,6 +4,7 @@ User profile mgmt - contact update, pwd update, forgot pwd
 Role based access   
 Decentralised management via Departmental structure   
 Single version of truth    
+Locks   
    
 ## Donation Module
 Key Features:
@@ -92,14 +93,30 @@ Key features:
  - Dashboard for Marriage Board management members
  - Sending sms/email to candidates taking no action   
    
+Reports 
+ - Workflow Status report
+ - Rejection reason report
+ - Candidate salient features report
+   
 ## Expense Management System
 Key features:   
   - Maintenance of cost categories, cost centers
   - Assigning vertical heads and HODs
   - Budgeting
-  - Raising EAR and ERR
+  - Raising Expense Approval Request (EAR) and Expense Reimbursement Request (ERR) 
   - Approval / Rejection of EAR and ERR
   - Creation of vouchers   
+   
+Dashboard
+  - Expense Summary
+  - Budget Summary
+  - Monthwise Year Budget   
+   
+## HR Management
+  - Maintenance of Volunteers records
+  - Maintenance of Leave records
+  - Maintenance of FMA records
+  - Maintenance of Advance Payment records   
    
 ## Course Management   
 Key features:   
