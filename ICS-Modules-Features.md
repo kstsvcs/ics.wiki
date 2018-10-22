@@ -94,10 +94,26 @@ Key features:
   - Maintain Courses   
   - Add Participants, Instructors, Content, Assessment, RegistrationCoordinator, PaymentCoordinator, AttendanceCoordinator, AssessmentCoordinator, RegistrationCoordinator, events to courses   
   - Make payments, print receipts   
+  - Send emails and sms to event participants   
   - Invite, Confirm attendance, mark attendance, mark absent the participants for events
 
 ## Congregation Management 
 Key features:   
-
+  - Assign Counsellor
+  - Add counsellees to counsellor
+  - Add family members of counsellees
+  - Transfer of counsellees between counsellors
+  - Maintain local contacts
+  - Maintain data about sevas by each counsellee
+  - Add meetings (event management)
+  - Send sms and emails to counsellees
+  - Maintain minutes of meeting
+  - Dashboard for counsellor   
+   
+Reports
+  - Book distribution report of counsellees
+  - Donation report of counsellees
+  - Receipt book issued report of counsellees
+ 
 
 
