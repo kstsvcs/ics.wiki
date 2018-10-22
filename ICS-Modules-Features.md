@@ -157,8 +157,9 @@ Key features:
 ## Congregation Management 
 Key features:   
   - Assign Counsellor
-  - Assign Secretary and Donation Coordinator t ocounsellor
+  - Assign Secretary and Donation Coordinator to counsellor
   - Add counsellees to counsellor
+  - Multiple groups under counsellor
   - Add family members of counsellees
   - Transfer of counsellees between counsellors
   - Maintain local contacts
@@ -181,4 +182,46 @@ Reports
   - Receipt book issued report of counsellees
 *** 
 
+## Seva Management
+Allows hod to define services   
+Time slot   
+Devotee community knows which sevas are available   
+   
+## Event Management
+Isolated / Related to course   
+accommodation, prasadam, travel   
 
+## Library Management
+Keeping master list of books   
+Issuing of books    
+Followup, reminders   
+Returning books   
+
+## Guest mgmt
+Visitors list   
+Topics interested   
+Connect to different programs   
+
+## Assessment module   
+Incharge defines list of multi choice questions
+Multiple languages   
+invite online self registrations   
+payment gateway 
+online quiz
+
+## Life membership   
+## Pos
+Masterlist of items
+Purchase from vendors
+Payment gateway
+centralised purchase of items
+Internal transfer of items to various departments (sale)   
+Can be used in matchless gifts shops
+
+##Voice mgmt
+Decentralised mgmt of various schools and colleges by giving self service features to maintain list of students in their particular centers along with their courses, assessment etc.   
+
+## Individual module   
+fuzzy search   
+match individuals   
+merge individuals   
