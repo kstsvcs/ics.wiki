@@ -175,43 +175,43 @@ Reports
    
 ## Marriage Board   
 Key features:   
- - Online Self Registration of candidates   
- - Profile Management   
- - Assigning candidates to marriage board management members   
- - Search of prospects based on criteria   
- - Showing bio data of prospects to candidates   
- - Arranging boy-girl meet   
- - Arranging parents meet   
- - Sending sms/email to candidates taking no action   
+  - Online Self Registration of candidates   
+  - Profile Management   
+  - Assigning candidates to marriage board management members   
+  - Search of prospects based on criteria   
+  - Showing bio data of prospects to candidates   
+  - Arranging boy-girl meet   
+  - Arranging parents meet   
+  - Sending sms/email to candidates taking no action   
    
 Dashboard   
- - Pending Approval   
- - Unassigned Candidates   
- - Candidates to whom no profiles have been sent till date   
- - Profile Stats   
- - Currently Proposed   
- - Proposal Agreed   
- - Prospect Count   
- - Candidates Workflow Status   
- - Candidates Assigned to Me   
- - Latest Activity   
- - Recent Logins   
- - Watch List   
- - Requesting Full Profile List   
- - Declined Prospect List   
- - Need More Prospects List   
- - Inactivity List   
+  - Pending Approval   
+  - Unassigned Candidates   
+  - Candidates to whom no profiles have been sent till date   
+  - Profile Stats   
+  - Currently Proposed   
+  - Proposal Agreed   
+  - Prospect Count   
+  - Candidates Workflow Status   
+  - Candidates Assigned to Me   
+  - Latest Activity   
+  - Recent Logins   
+  - Watch List   
+  - Requesting Full Profile List   
+  - Declined Prospect List   
+  - Need More Prospects List   
+  - Inactivity List   
    
 Reports    
- - Workflow Status report   
- - Rejection reason report   
- - Candidate salient features report   
+  - Workflow Status report   
+  - Rejection reason report   
+  - Candidate salient features report   
 ***
    
 ## Course Management   
 Key features:   
-  - Maintain Master Course   
-  - Maintain Courses   
+  - Maintenance of Master Course   
+  - Maintenance of Courses   
   - Add Participants, Instructors, Content, Assessment, RegistrationCoordinator, PaymentCoordinator, AttendanceCoordinator, AssessmentCoordinator, RegistrationCoordinator, events (classes) to courses   
   - Make payments, print receipts   
   - Send emails and sms to event participants   
@@ -220,21 +220,21 @@ Key features:
    
 ## Facility Management System   
 Key features:   
-- Manage the list of facilities    
-- Booking of facilities   
-- Issue of facilities   
-- Return of facilities   
-- Auto Reminder for overdue facilities   
-- Fee/Charge on usage of facilities   
-- Accepting payment   
-  - with auto linkage to Donation Module TBD   
-  - receipt printing (GST/nonGST TBD)   
+  - Manage the list of facilities    
+  - Booking of facilities   
+  - Issue of facilities   
+  - Return of facilities   
+  - Auto Reminder for overdue facilities   
+  - Fee/Charge on usage of facilities   
+  - Accepting payment   
+    - with auto linkage to Donation Module TBD   
+    - receipt printing (GST/nonGST TBD)   
    
 Reports   
- - search on all params ie issued facilities, available facilities, facilities with a person, etc.   
- - Most/Least frequently used facility TBD   
- - Most/Least frequently user of facility TBD    
- - Payments received     
+  - search on all params ie issued facilities, available facilities, facilities with a person, etc.   
+  - Most/Least frequently used facility TBD   
+  - Most/Least frequently user of facility TBD    
+  - Payments received     
 ***
    
 ## Seva Management   
@@ -305,11 +305,7 @@ khichadi is consumed by a bramhachari. Contributes towards deciding how much to 
      - Total Items: The total items and price per item required for each recipe in each meal for the menu chart can be viewed. Total price for each meal and the grand total for the day are also displayed   
     
 Reports   
- - Consumption Report: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result   
- - Item Count Report: Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report   
+  - Consumption Report: Consumption of each recipe by the specified individual category from the specified date to the specified date are displayed as the report result   
+  - Item Count Report: Total quantity and total price of each item required and also the grand total price from the specified date to the specified date are displayed as the result of this report   
 ***
-
-
-
-
 
