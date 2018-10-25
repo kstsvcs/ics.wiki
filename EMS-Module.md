@@ -41,7 +41,7 @@ To manage expenses across various departments of the temple.
 >             |            ...        |              |      ....  |               |   ...  |     ..  |
 >              \          |          /                \          /                 \       |        /  
 >                   Center(Temple)                    Center(Temple)                 Center(Temple)                 
-> **cc -> cost centre   
+>     **cc -> cost centre   
    
 * Cost Category: Typically a bank account is related to every cost category   
 * Cost Center: Typically refers to department. Every cost center / department has a Head of Department (HOD) who raises Expense Approval Request (EAR) for any expense. The EAR has to be approved by Vertical Head (VH). Vertical head is a person who has one or more departments under him.   
