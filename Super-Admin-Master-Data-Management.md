@@ -15,4 +15,11 @@ BY FINANCE ADMIN
 Sale of Books 
 ==============
 This donation type is configured for schemes via ExpenseManagement Dashboard -> ConfigDonationCollectionType
-http://localhost:8080/ics/project/setCollectionTypeToScheme 
+http://localhost:8080/ics/project/setCollectionTypeToScheme   
+***
+   
+## Donation Receipt
+Receipt format can be customised. (DonationController->printentry)   
+icsadmin can configure the attribute   
+sysadmin can create template   
+***
