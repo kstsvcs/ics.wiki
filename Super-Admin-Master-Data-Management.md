@@ -23,3 +23,7 @@ Receipt format can be customised. (DonationController->printentry)
 icsadmin can configure the attribute   
 sysadmin can create template   
 ***
+   
+## Donation Record - Using actual donor name instead of dummy donor
+A flag has to be set.   
+Functionality yet to be implemented, but can be done if the person entering the donation record is experienced enough.   
