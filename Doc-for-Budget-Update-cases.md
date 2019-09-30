@@ -7,10 +7,11 @@
 Donation controller -> financeService.updateProfitCenterBudget
                     -> financeService.updateBalance
 
-## case2 : Donation cancel
+## case3 : Donation cancel
 
-Donation controller ->financeService.saveCompleteReject.delete
+Project controller ->financeService.saveCompleteReject.delete
 
-## case2 : Donation cancel
+## case4 : Donation cancel
 
-Donation controller ->
+Donation Record controller -> donationrecordcontroller.donationrecorddata
+                           ->Donationrecordcontroller.printDREntry
