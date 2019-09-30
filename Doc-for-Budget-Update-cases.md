@@ -1,4 +1,4 @@
-Case1 : ### Donation Entry
+Case1 : ## Donation Entry
 `Donation controller ->` **financeService.updateProfitCenterBudget**
 
 case2: 
