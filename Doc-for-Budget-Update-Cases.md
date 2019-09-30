@@ -21,3 +21,5 @@ browser link: http://localhost:8080/ics/donationRecord/list
 
 Donation controller -> matchdummydonor.matchdummydonor
                     ->
+## case6 : JV/Contra-updateBudget
+`controller : Voucher ->` **budgetUpdate**
