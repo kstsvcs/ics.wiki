@@ -6,7 +6,7 @@ link: http://localhost:8080/ics/donation/entry
 
 Donation controller -> financeService.updateProfitCenterBudget
                     -> financeService.updateBalance
-
+http://localhost:8080/ics/donation/index
 ## case3 : Donation cancel
 
 Project controller ->financeService.saveCompleteReject.delete
