@@ -1,17 +1,17 @@
 # Responsive module list -
-**Individual** : _Very few pages have been made responsive_
-**Donation** :  _Very few pages have been made responsive_
-**Assessment** : _Done_
-**Event** : _Very few pages have been made responsive_
-**POS** : _Most of the pages are done_
-**Course** : _Done_
-**Facility** : _Done_
-**Subscription** : _Done_
-**Visitor** : _Done_
-**Kitchen** : _Done_
-**Library** : _Done but library page not working_
-**Farm** : _Done_
-**VS** : _Done with vue layout_
+1. **Individual** : _Very few pages have been made responsive_
+2. **Donation** :  _Very few pages have been made responsive_
+3. **Assessment** : _Done_
+4. **Event** : _Very few pages have been made responsive_
+5. **POS** : _Most of the pages are done_
+6. **Course** : _Done_
+7. **Facility** : _Done_
+8. **Subscription** : _Done_
+9. **Visitor** : _Done_
+10. **Kitchen** : _Done_
+11. **Library** : _Done but library page not working_
+12. **Farm** : _Done_
+13. **VS** : _Done with vue layout_
 
 ***
 
