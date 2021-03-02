@@ -1,6 +1,6 @@
 **Over view :** This portal gives you the facility to order your daily need products online. cash on delivery, online payment both are available.
 
-**POS shop set up from ICS : **
+**POS shop set up from ICS :**
 Create a department, an admin individual and assign roles: PoSAdmin, PoSItemAdmin, PoSAppAdmin, PoSShopOwner . 
 SendUserDataToFireBase (the shop owner)
 From the new user login, create items and then ‘send’ them to the App
