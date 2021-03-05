@@ -19,6 +19,8 @@ Add preference by admin not working properly but by devotees its working.
 
 In App 'Prepare final chart' shows current month result only.
 
+'Add preference' in app need to be rectified as the data is coming from FB, no link is there to send seva from ICS
+
 
 
 
