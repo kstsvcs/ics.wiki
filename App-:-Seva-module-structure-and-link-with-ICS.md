@@ -15,5 +15,10 @@ For the Chart we are using some hard code value :   type ->'SEVA_CHART', categor
 
 Some assumptions : When we create a chart and chart Items(seva slot) it creates a default seva Instance for the particular chartItem where category-'DEFAULT' which will be visible in app for giving preference by the devotees.
 
+Add preference by admin not working properly but by devotees its working.
+
+In App 'Prepare final chart' shows current month result only.
+
+
 
 
