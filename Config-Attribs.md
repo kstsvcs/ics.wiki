@@ -16,3 +16,6 @@ attribute name used for eDTR pending  reminder : 'ENABLE_PENDING_EDTR_REMINDER'
      Category ---- System
 
 then refresh the page and choose a centre and set attrvalue to 'Yes'
+
+-- Donor Address Mandatory 
+     Attribute.findByNameAndDomainClassNameAndCategoryAndType('DONOR_ADDR_MUST','Centre','System','System')
