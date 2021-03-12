@@ -6,6 +6,7 @@ Configuration for enabling extra items in coupon :
   attrName : ENABLE_COUPON_EXTRA_ITEMS
   attr type : System
 then , set attrval to Yes/No.
+(todo: this should be in dep config page not @ centre level)
 
 Donation Module:
 attribute name used for eDTR pending  reminder : 'ENABLE_PENDING_EDTR_REMINDER'
