@@ -1,1 +1,1 @@
-Hare Krishna
+Scheme Member : to update schemeMembershiplevel one has to login having role schemeOwner and other respective role. go to individual/show page -> schemeMemberships panel -> click on USML btn -> choose scheme for which u want to update -> update all schemeMemberships for the chosen scheme and Individual.
