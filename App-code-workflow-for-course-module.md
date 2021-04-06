@@ -1,6 +1,6 @@
 Login to App with CourseAdmin role.
 goto event&Course module -> select course button for your department-> click on '+' button right bottom of the page to create a new course -> give course details and save.
-As per FQRoles it will show data.
+As per FQRoles it will show data :- For Course admion role it will give (Course,Events,camps) link for each department, EventAdmin only can see all events for the department. MasterCourseAdmin can see all mastercourses and topic for the department he belongs to.
  Course can have multiple events. 
  Events can have multiple objectives.
  
@@ -19,7 +19,14 @@ Click on 'events' link gives events from fireBase 'Events' collection, if course
 
 Events By Me will be visible only if logged in user having role of HQA || CVA || LVA || Counsellor||EventAdmin
 
+'My Courses' - will show one tab--
+--My Course registrations - that is from firebase `Users/${uid}/MyCourseRegistrations`).doc('AllCourses')
 
+Courses By Me will be visible only if logged in user having role of HQA || CVA || LVA || Counsellor||EventAdmin
+
+'My Camps'- will show
+-- My course registration - that is from  firebase `EventRegistrations`).where('userId', '==', uid)
+Camp By Me will be visible only if logged in user having role of HQA || CVA || LVA || Counsellor||EventAdmin
 
 
 
